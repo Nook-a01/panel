@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T00:35:15.904Z",
+ "actualizado": "2026-11-29T17:47:16.367Z",
  "timezone": "America/Argentina/Buenos_Aires",
  "feeds": [
   {
@@ -60,7 +60,7 @@
    "ruta": null,
    "liga": null,
    "total": 10,
-   "proximos": 3
+   "proximos": 2
   },
   {
    "id": "ufc",
@@ -564,7 +564,7 @@
    "visitante": null,
    "logoLocal": null,
    "logoVisitante": null,
-   "finalizado": false,
+   "finalizado": true,
    "marcador": null,
    "horaConfirmada": true,
    "id": "f1-2026-22",
