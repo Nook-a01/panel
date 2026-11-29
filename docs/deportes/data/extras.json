@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T00:35:15.904Z",
+ "actualizado": "2026-11-29T08:43:34.803Z",
  "feeds": {
   "boca": {
    "compitiendo": [
@@ -353,9 +353,8 @@
      "posCorta": "D",
      "edad": 27,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/-ayrton-costa.jpg/330px--ayrton-costa.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "400357",
@@ -472,7 +471,7 @@
      "dorsal": "15",
      "posicion": "Midfielder",
      "posCorta": "M",
-     "edad": 25,
+     "edad": 26,
      "pais": "Chile",
      "foto": null,
      "lesionado": false
@@ -642,9 +641,8 @@
      "posCorta": "F",
      "edad": 30,
      "pais": "Colombia",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Sebastian-villa.webp/330px-Sebastian-villa.webp?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "252629",
@@ -793,9 +791,16 @@
    ],
    "noticias": [
     {
+     "titulo": "Palmeiras' Libertadores triumph cements Brazil's dominance in South America",
+     "resumen": "Palmeiras' fourth Copa Libertadores title marks an eighth consecutive triumph for Brazilian clubs, leaving the rest of South America searching for answers.",
+     "fecha": "2026-11-29T02:10:08Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1129/r1752740_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50626687/palmeiras-copa-libertadores-brazil-dominance"
+    },
+    {
      "titulo": "Ramón Sosa scores the winner as Palmeiras secure fourth Copa Libertadores crown",
      "resumen": "A surprise starter delivered the winner as Palmeiras beat Estudiantes 1-0 to claim their fourth Copa Libertadores title.",
-     "fecha": "2026-11-28T23:58:25Z",
+     "fecha": "2026-11-29T01:39:10Z",
      "imagen": "https://a.espncdn.com/photo/2026/1128/r1752731_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/50626826/ramon-sosa-palmeiras-copa-libertadores-crown"
     },
@@ -833,13 +838,6 @@
      "fecha": "2026-05-30T01:50:14Z",
      "imagen": "https://a.espncdn.com/photo/2026/0530/r1665593_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/48915325/world-cup-winner-nicolas-otamendi-signs-boyhood-club-river-plate"
-    },
-    {
-     "titulo": "Laurens: Neymar's situation 'really sad'",
-     "resumen": "Julien Laurens reacts to Neymar's current form and discusses his chances of making Brazil's World Cup squad.",
-     "fecha": "2026-04-24T01:01:22Z",
-     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/0423/dm_260423_COM_SOC_ANALYSIS_Laurens_Neymars_situation_really_sad_2026_4_23/dm_260423_COM_SOC_ANALYSIS_Laurens_Neymars_situation_really_sad_2026_4_23.jpg",
-     "link": "https://www.espn.com/video/clip?id=48575188"
     },
     {
      "titulo": "Boca Juniors plans Bombonera expansion to 80,000 seats",
@@ -1225,8 +1223,9 @@
      "posCorta": "F",
      "edad": 23,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Giuliano_Simeone_Argentina_v_Spain_19_July_2026-268.jpg/330px-Giuliano_Simeone_Argentina_v_Spain_19_July_2026-268.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "311743",
@@ -1598,8 +1597,9 @@
      "posCorta": "D",
      "edad": 25,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/15/Inter_Miami_CF_0-3_Orlando_City_SC_%2818_May_2025%29_134_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "231241",
@@ -1697,8 +1697,9 @@
      "posCorta": "D",
      "edad": 21,
      "pais": "Dominican Republic",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg/330px-Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "401415",
@@ -1943,6 +1944,27 @@
    ],
    "noticias": [
     {
+     "titulo": "Portland Timbers vs. FC Dallas - Game Highlights",
+     "resumen": "Watch the Game Highlights from Portland Timbers vs. FC Dallas, 11/28/2026",
+     "fecha": "2026-11-29T06:33:11Z",
+     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/9b3f7a5c-6b8d-46ce-a3d3-c46447e18826/9b3f7a5c-6b8d-46ce-a3d3-c46447e18826.jpg",
+     "link": "https://www.espn.com/video/clip/_/id/50630197/portland-timbers-vs-fc-dallas-game-highlights"
+    },
+    {
+     "titulo": "LAFC vs. St. Louis CITY SC - Game Highlights",
+     "resumen": "Watch the Game Highlights from LAFC vs. St. Louis CITY SC, 11/28/2026",
+     "fecha": "2026-11-29T03:43:26Z",
+     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/128058b6-ac26-4ddf-b3a4-91ca1e7aacce/128058b6-ac26-4ddf-b3a4-91ca1e7aacce.jpg",
+     "link": "https://www.espn.com/video/clip/_/id/50629108/lafc-vs-st-louis-city-sc-game-highlights"
+    },
+    {
+     "titulo": "FC Cincinnati vs. Nashville SC - Game Highlights",
+     "resumen": "Watch the Game Highlights from FC Cincinnati vs. Nashville SC, 11/28/2026",
+     "fecha": "2026-11-29T01:50:05Z",
+     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/87faeca0-67bf-4c6d-ba5b-952ef16b6ff1/87faeca0-67bf-4c6d-ba5b-952ef16b6ff1.jpg",
+     "link": "https://www.espn.com/video/clip/_/id/50628015/fc-cincinnati-vs-nashville-sc-game-highlights"
+    },
+    {
      "titulo": "Philadelphia Union vs. New England Revolution - Game Highlights",
      "resumen": "Watch the Game Highlights from Philadelphia Union vs. New England Revolution, 11/28/2026",
      "fecha": "2026-11-29T00:20:19Z",
@@ -1962,27 +1984,6 @@
      "fecha": "2026-11-28T19:49:15Z",
      "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1128/89b3a36a-23cb-4671-a216-3176a95c2c40/89b3a36a-23cb-4671-a216-3176a95c2c40.jpg",
      "link": "https://www.espn.com/video/clip/_/id/50623994/charlotte-fc-vs-chicago-fire-fc-game-highlights"
-    },
-    {
-     "titulo": "Real Salt Lake vs. Vancouver Whitecaps - Game Highlights",
-     "resumen": "Watch the Game Highlights from Real Salt Lake vs. Vancouver Whitecaps, 11/27/2026",
-     "fecha": "2026-11-28T13:12:12Z",
-     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1128/5afc8e0b-51fb-4cb8-886e-e7c7d7943132/5afc8e0b-51fb-4cb8-886e-e7c7d7943132.jpg",
-     "link": "https://www.espn.com/video/clip/_/id/50619114/real-salt-lake-vs-vancouver-whitecaps-game-highlights"
-    },
-    {
-     "titulo": "Lionel Messi, Inter Miami's failure to retain MLS Cup due to lack of identity",
-     "resumen": "Inter Miami's bid to retain MLS Cup ended on Round 1 of the playoffs after a season of multiple coaching changes and an over-reliance on Lionel Messi.",
-     "fecha": "2026-11-28T12:05:20Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1128/r1752377_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50620427/lionel-messi-inter-miami-mls-cup"
-    },
-    {
-     "titulo": "Every eliminated MLS team: What worked and what didn't in 2026, what needs improving in 2027?",
-     "resumen": "After every team in MLS is eliminated from postseason contention, ESPN details the best and worst of their seasons, and their priorities for 2027.",
-     "fecha": "2026-11-28T11:21:39Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1128/r1752364_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50388883/every-eliminated-mls-team-worked-didnt-2026-needs-improving-2027"
     },
     {
      "titulo": "St. Louis GK Bürki stretchered off after collision in Open Cup final",
@@ -2707,13 +2708,6 @@
     {
      "titulo": "Stirling's superstar ascension continues with Prochazka KO",
      "resumen": "New Zealand's Navajo Stirling floors Jiri Prochazka with a devastating right hand in Round 2 at UFC Qatar to extend his unbeaten record to 12-0.",
-     "fecha": "2026-11-21T23:14:55Z",
-     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1121/dm_261121_UFC_Highlight_Stirlings_superstar_ascension_continues_with_Prochazka_KO_20261122_AUS_ONLY/dm_261121_UFC_Highlight_Stirlings_superstar_ascension_continues_with_Prochazka_KO_20261122_AUS_ONLY.jpg",
-     "link": "https://www.espn.com/video/clip/_/id/50555180/stirling-superstar-ascension-continues-prochazka-ko"
-    },
-    {
-     "titulo": "Stirling's superstar ascension continues with Prochazka KO",
-     "resumen": "New Zealand's Navajo Stirling floors Jiri Prochazka with a devastating right hand in Round 2 at UFC Qatar to extend his unbeaten record to 12-0.",
      "fecha": "2026-11-21T23:09:55Z",
      "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1121/dm_261121_UFC_Highlight_Stirlings_superstar_ascension_continues_with_Prochazka_KO_20261122_PH_ONLY/dm_261121_UFC_Highlight_Stirlings_superstar_ascension_continues_with_Prochazka_KO_20261122_PH_ONLY.jpg",
      "link": "https://www.espn.com/video/clip/_/id/50555143/stirling-superstar-ascension-continues-prochazka-ko"
@@ -2724,6 +2718,13 @@
      "fecha": "2026-11-21T21:57:01Z",
      "imagen": "https://a.espncdn.com/photo/2026/1121/r1749161_600x400_3-2.jpg",
      "link": "https://www.espn.com/mma/ufc/story/_/id/50553944/navajo-stirling-kos-another-ex-champ-jiri-prochazka"
+    },
+    {
+     "titulo": "UFC fighter Manon Fiorot banned for 3 months for violating anti-doping policy",
+     "resumen": "UFC fighter Manon Fiorot of France has been banned for three months for violating its anti-doping policy, the mixed martial arts competition said.",
+     "fecha": "2026-11-20T12:13:10Z",
+     "imagen": "https://a.espncdn.com/photo/2026/0825/r1706727_600x400_3-2.jpg",
+     "link": "https://www.espn.com/mma/story/_/id/50540039/ufc-fighter-manon-fiorot-banned-3-months-doping"
     }
    ],
    "resultados": [
