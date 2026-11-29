@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T18:54:51.249Z",
+ "actualizado": "2026-11-29T00:35:15.904Z",
  "timezone": "America/Argentina/Buenos_Aires",
  "feeds": [
   {
@@ -35,7 +35,7 @@
    "color": "#f7b5cd",
    "ruta": "soccer",
    "liga": "usa.1",
-   "total": 20,
+   "total": 19,
    "proximos": 15
   },
   {
@@ -76,28 +76,6 @@
   }
  ],
  "eventos": [
-  {
-   "id": "espn-761908",
-   "miLado": "local",
-   "idEspn": "761908",
-   "liga": "usa.1",
-   "ruta": "soccer",
-   "feedId": "intermiami",
-   "feedLabel": "Inter Miami",
-   "sport": "futbol",
-   "emoji": "🩷",
-   "titulo": "Inter Miami CF vs FC Cincinnati",
-   "inicio": "2026-10-28T23:30Z",
-   "horaConfirmada": true,
-   "competicion": "MLS",
-   "sede": "Nu Stadium",
-   "local": "Inter Miami CF",
-   "visitante": "FC Cincinnati",
-   "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/20232.png",
-   "logoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/18267.png",
-   "finalizado": true,
-   "marcador": "2 - 2"
-  },
   {
    "feedId": "f1",
    "feedLabel": "Fórmula 1",
@@ -759,7 +737,7 @@
    "sport": "ufc",
    "emoji": "🥊",
    "titulo": "UFC Fight Night: Rodriguez vs. Garcia",
-   "inicio": "2027-01-16T23:00Z",
+   "inicio": "2027-01-16T22:00Z",
    "horaConfirmada": true,
    "competicion": "Ultimate Fighting Championship",
    "sede": "American Airlines Center",
@@ -780,8 +758,8 @@
    "feedLabel": "UFC",
    "sport": "ufc",
    "emoji": "🥊",
-   "titulo": "UFC Fight Night: Bonfim vs. Brady",
-   "inicio": "2027-01-23T23:00Z",
+   "titulo": "UFC Fight Night: Brady vs. Bonfim",
+   "inicio": "2027-01-23T22:00Z",
    "horaConfirmada": true,
    "competicion": "Ultimate Fighting Championship",
    "sede": "Meta APEX",
@@ -847,7 +825,7 @@
    "sport": "ufc",
    "emoji": "🥊",
    "titulo": "UFC Fight Night: Pyfer vs. Nickal",
-   "inicio": "2027-02-13T23:00Z",
+   "inicio": "2027-02-13T20:00Z",
    "horaConfirmada": true,
    "competicion": "Ultimate Fighting Championship",
    "sede": "Rocket Arena",
@@ -891,7 +869,7 @@
    "sport": "ufc",
    "emoji": "🥊",
    "titulo": "UFC 337",
-   "inicio": "2027-02-20T23:00Z",
+   "inicio": "2027-02-20T22:00Z",
    "horaConfirmada": true,
    "competicion": "Ultimate Fighting Championship",
    "sede": "Kia Center",

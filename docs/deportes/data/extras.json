@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T18:54:51.249Z",
+ "actualizado": "2026-11-29T00:35:15.904Z",
  "feeds": {
   "boca": {
    "compitiendo": [
@@ -293,9 +293,8 @@
      "posCorta": "D",
      "edad": 22,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Di_lollo.webp/330px-Di_lollo.webp?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "290542",
@@ -367,9 +366,8 @@
      "posCorta": "D",
      "edad": 20,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Jagger.png/330px-Jagger.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "403948",
@@ -644,8 +642,9 @@
      "posCorta": "F",
      "edad": 30,
      "pais": "Colombia",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Sebastian-villa.webp/330px-Sebastian-villa.webp?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "252629",
@@ -794,6 +793,13 @@
    ],
    "noticias": [
     {
+     "titulo": "Ramón Sosa scores the winner as Palmeiras secure fourth Copa Libertadores crown",
+     "resumen": "A surprise starter delivered the winner as Palmeiras beat Estudiantes 1-0 to claim their fourth Copa Libertadores title.",
+     "fecha": "2026-11-28T23:58:25Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1128/r1752731_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50626826/ramon-sosa-palmeiras-copa-libertadores-crown"
+    },
+    {
      "titulo": "Can Argentina's Estudiantes stop Brazil's Libertadores juggernaut?",
      "resumen": "Brazilian clubs have won the last seven Copa Libertadores titles, but Argentina's Estudiantes de La Plata are determined to keep that streak from reaching eight.",
      "fecha": "2026-10-14T06:49:51Z",
@@ -862,13 +868,6 @@
      "fecha": "2025-12-15T10:25:55Z",
      "imagen": "https://a.espncdn.com/photo/2025/1211/r1588024_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/47264818/worlds-weirdest-soccer-leagues-8-champions-points-losing"
-    },
-    {
-     "titulo": "Flamengo lift Copa Libertadores, but Brazil's players look exhausted",
-     "resumen": "Originally billed as the \"final of the century,\" Saturday's Libertadores decider was a war of attrition -- mainly because Brazil's two top clubs are struggling to contend with a ridiculous match schedule.",
-     "fecha": "2025-11-30T01:14:56Z",
-     "imagen": "https://a.espncdn.com/photo/2025/1130/r1582556_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/47143318/flamengo-lift-copa-libertadores-brazils-players-look-exhausted"
     }
    ],
    "resultados": null,
@@ -950,9 +949,8 @@
      "posCorta": "G",
      "edad": 32,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Juan_Musso_Argentina_v_Spain_19_July_2026-261.jpg/330px-Juan_Musso_Argentina_v_Spain_19_July_2026-261.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "167192",
@@ -975,9 +973,8 @@
      "posCorta": "G",
      "edad": 34,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Emiliano_Martinez_Argentina_v_Egypt_7_July_2026-093_%28cropped%29.jpg/330px-Emiliano_Martinez_Argentina_v_Egypt_7_July_2026-093_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "233945",
@@ -1036,9 +1033,8 @@
      "posCorta": "D",
      "edad": 28,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg/330px-Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "119289",
@@ -1121,9 +1117,8 @@
      "posCorta": "M",
      "edad": 30,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Giovani_Lo_Celso_Argentina_v_Spain_19_July_2026-058.jpg/330px-Giovani_Lo_Celso_Argentina_v_Spain_19_July_2026-058.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "228393",
@@ -1170,9 +1165,8 @@
      "posCorta": "M",
      "edad": 27,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Alexis_Mac_Allister_Argentina_v_Spain_19_July_2026-162_%28cropped%29.jpg/330px-Alexis_Mac_Allister_Argentina_v_Spain_19_July_2026-162_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "285450",
@@ -1183,9 +1177,8 @@
      "posCorta": "M",
      "edad": 25,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Enzo_Fernandez_Argentina_v_Spain_19_July_2026-161_%28cropped%29.jpg/330px-Enzo_Fernandez_Argentina_v_Spain_19_July_2026-161_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "277206",
@@ -1232,9 +1225,8 @@
      "posCorta": "F",
      "edad": 23,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Giuliano_Simeone_Argentina_v_Spain_19_July_2026-268.jpg/330px-Giuliano_Simeone_Argentina_v_Spain_19_July_2026-268.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "311743",
@@ -1257,9 +1249,8 @@
      "posCorta": "F",
      "edad": 29,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Lautaro_Martinez_Argentina_v_Spain_19_July_2026-049_%28cropped%29.jpg/330px-Lautaro_Martinez_Argentina_v_Spain_19_July_2026-049_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     }
    ],
    "noticias": [
@@ -1582,8 +1573,9 @@
      "posCorta": "G",
      "edad": 24,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg/330px-Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "231059",
@@ -1618,8 +1610,9 @@
      "posCorta": "D",
      "edad": 29,
      "pais": "Spain",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Sergio_Reguil%C3%B3n_2018.jpg/330px-Sergio_Reguil%C3%B3n_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "285473",
@@ -1630,8 +1623,9 @@
      "posCorta": "D",
      "edad": 27,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/11/Facundo_Mura.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "402696",
@@ -1690,8 +1684,9 @@
      "posCorta": "D",
      "edad": 29,
      "pais": "Uruguay",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg/330px-Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "359239",
@@ -1948,6 +1943,27 @@
    ],
    "noticias": [
     {
+     "titulo": "Philadelphia Union vs. New England Revolution - Game Highlights",
+     "resumen": "Watch the Game Highlights from Philadelphia Union vs. New England Revolution, 11/28/2026",
+     "fecha": "2026-11-29T00:20:19Z",
+     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1128/44fd8ebf-91fc-4078-b53e-0146f1c93b49/44fd8ebf-91fc-4078-b53e-0146f1c93b49.jpg",
+     "link": "https://www.espn.com/video/clip/_/id/50626629/philadelphia-union-vs-new-england-revolution-game-highlights"
+    },
+    {
+     "titulo": "Houston Dynamo vs. San Jose Earthquakes - Game Highlights",
+     "resumen": "Watch the Game Highlights from Houston Dynamo vs. San Jose Earthquakes, 11/28/2026",
+     "fecha": "2026-11-28T21:43:21Z",
+     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1128/e177e5b4-25d7-4b98-be85-2a9e79fc3d32/e177e5b4-25d7-4b98-be85-2a9e79fc3d32.jpg",
+     "link": "https://www.espn.com/video/clip/_/id/50625251/houston-dynamo-vs-san-jose-earthquakes-game-highlights"
+    },
+    {
+     "titulo": "Charlotte FC vs. Chicago Fire FC - Game Highlights",
+     "resumen": "Watch the Game Highlights from Charlotte FC vs. Chicago Fire FC, 11/28/2026",
+     "fecha": "2026-11-28T19:49:15Z",
+     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1128/89b3a36a-23cb-4671-a216-3176a95c2c40/89b3a36a-23cb-4671-a216-3176a95c2c40.jpg",
+     "link": "https://www.espn.com/video/clip/_/id/50623994/charlotte-fc-vs-chicago-fire-fc-game-highlights"
+    },
+    {
      "titulo": "Real Salt Lake vs. Vancouver Whitecaps - Game Highlights",
      "resumen": "Watch the Game Highlights from Real Salt Lake vs. Vancouver Whitecaps, 11/27/2026",
      "fecha": "2026-11-28T13:12:12Z",
@@ -1967,27 +1983,6 @@
      "fecha": "2026-11-28T11:21:39Z",
      "imagen": "https://a.espncdn.com/photo/2026/1128/r1752364_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/50388883/every-eliminated-mls-team-worked-didnt-2026-needs-improving-2027"
-    },
-    {
-     "titulo": "Messi tracker: Goals, assists, key moments in 2026",
-     "resumen": "ESPN provides game-by-game analysis of Lionel Messi's performances for Inter Miami and Argentina.",
-     "fecha": "2026-11-28T04:17:12Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1011/r1729118_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/47978642/lionel-messi-2026-tracker-inter-miami-argentina-games-goals-assists-stats"
-    },
-    {
-     "titulo": "Crew eliminate defending champion Inter Miami, Messi from playoffs",
-     "resumen": "Santiago Rodríguez scored two minutes into stoppage time and Patrick Schulte finished off a clean sheet as the Columbus Crew knocked defending champions Inter Miami out of the MLS Cup playoffs with a 1-0 victory Friday night.",
-     "fecha": "2026-11-28T04:03:00Z",
-     "imagen": "https://s.espncdn.com/stitcher/sports/soccer/usa.1/events/401933727.png?templateId=espn.applewatch.awayhome.1",
-     "link": "http://www.espn.com/soccer/report/_/gameId/401933727"
-    },
-    {
-     "titulo": "Columbus Crew SC vs. Inter Miami CF - Game Highlights",
-     "resumen": "Watch the Game Highlights from Columbus Crew SC vs. Inter Miami CF, 11/27/2026",
-     "fecha": "2026-11-28T03:21:09Z",
-     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1128/3f6bc2f9-5063-481f-a9cd-b42446a3f9fd/3f6bc2f9-5063-481f-a9cd-b42446a3f9fd.jpg",
-     "link": "https://www.espn.com/video/clip/_/id/50617937/columbus-crew-sc-vs-inter-miami-cf-game-highlights"
     },
     {
      "titulo": "St. Louis GK Bürki stretchered off after collision in Open Cup final",
@@ -2101,7 +2096,7 @@
     }
    ],
    "posiciones": {
-    "titulo": "Temporada 2026 · tras 21 carreras",
+    "titulo": "Temporada 2026 · tras 22 carreras",
     "tipo": "f1",
     "filas": [
      {
@@ -2228,10 +2223,9 @@
       "color": "#00327D",
       "numero": "6",
       "driverId": "hadjar",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Isack_Hadjar_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8749%29_%28cropped%29.jpg/330px-Isack_Hadjar_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8749%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "foto": null,
       "logo": null,
-      "mio": false,
-      "fotoDeWiki": true
+      "mio": false
      },
      {
       "pos": 9,
@@ -2293,10 +2287,9 @@
       "color": "#FFF500",
       "numero": "43",
       "driverId": "colapinto",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Franco_Colapinto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8698%29_cropped.jpg/330px-Franco_Colapinto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8698%29_cropped.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "foto": null,
       "logo": null,
-      "mio": false,
-      "fotoDeWiki": true
+      "mio": false
      },
      {
       "pos": 13,
@@ -2326,10 +2319,9 @@
       "color": "#FF2D00",
       "numero": "5",
       "driverId": "bortoleto",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Gabriel_Bortoleto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8581%29_cropped.jpg/330px-Gabriel_Bortoleto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8581%29_cropped.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "foto": null,
       "logo": null,
-      "mio": false,
-      "fotoDeWiki": true
+      "mio": false
      },
      {
       "pos": 15,
@@ -2635,6 +2627,34 @@
    "plantel": null,
    "noticias": [
     {
+     "titulo": "Russell happy to be on pole after 'fantastic' qualifying session for Qatar GP",
+     "resumen": "Mercedes' George Russell reacts to claiming pole position for the Qatar Grand Prix.",
+     "fecha": "2026-11-28T23:26:07Z",
+     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1128/dm_261128_COM_F1_Analysis_Russell_happy_to_be_on_p1106/dm_261128_COM_F1_Analysis_Russell_happy_to_be_on_p1106.jpg",
+     "link": "https://www.espn.com/video/clip/_/id/50626368/russell-happy-pole-fantastic-qualifying-session-qatar-gp"
+    },
+    {
+     "titulo": "George Russell dominates Qatar Grand Prix qualifying with Kimi Antonelli behind",
+     "resumen": "George Russell took an imperious pole position for Mercedes at the Qatar Grand Prix after topping all three qualifying sessions.",
+     "fecha": "2026-11-28T22:39:47Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1128/r1752570_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/f1/story/_/id/50603973/george-russell-qualifying-qatar-grand-prix-formula-1"
+    },
+    {
+     "titulo": "Kimi Antonelli pushes Qatar GP qualifying review after Q3 request not granted",
+     "resumen": "An unhappy Kimi Antonelli demanded answers from his Mercedes team following qualifying at the Qatar Grand Prix after his request not to be the first car on track for the final run in Q3 went unfulfilled.",
+     "fecha": "2026-11-28T21:30:38Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1128/r1752608_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/f1/story/_/id/50603974/kimi-antonelli-mercedes-george-russell-qatar-grand-prix-formula-1"
+    },
+    {
+     "titulo": "Qatar Grand Prix 2026: Race start time, how to watch, full schedule, predictions",
+     "resumen": "Formula 1 heads to Qatar for the second leg of its final triple header of the 2026 season.",
+     "fecha": "2026-11-28T20:03:22Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1121/r1748880_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/f1/story/_/id/50530095/qatar-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions"
+    },
+    {
      "titulo": "Kimi Antonelli completes practice clean sweep ahead of Qatar GP qualifying",
      "resumen": "Kimi Antonelli has put himself in prime position ahead of qualifying for the Qatar Grand Prix after completing a clean sweep of all three practice sessions.",
      "fecha": "2026-11-28T15:57:24Z",
@@ -2647,34 +2667,6 @@
      "fecha": "2026-11-28T14:56:49Z",
      "imagen": "https://a.espncdn.com/photo/2026/1128/r1752369_1296x729_16-9.jpg",
      "link": "https://www.espn.com/f1/story/_/id/50620305/george-russell-max-verstappen-feud-f1-lewis-hamilton"
-    },
-    {
-     "titulo": "Williams F1 boss admits 'shocking year' and explains budget cap breach",
-     "resumen": "Williams team principal James Vowles has labelled 2026 as an \"absolutely shocking year\" for his team, but believes the recent pain was necessary to lay groundwork for long-term progress.",
-     "fecha": "2026-11-28T12:41:41Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1127/r1752152_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/50603963/williams-budget-cap-breach-qatar-grand-prix-formula-1"
-    },
-    {
-     "titulo": "Qatar Grand Prix 2026: Race start time, how to watch, full schedule, predictions",
-     "resumen": "Formula 1 heads to Qatar for the second leg of its final triple header of the 2026 season.",
-     "fecha": "2026-11-28T11:49:09Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1121/r1748880_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/50530095/qatar-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions"
-    },
-    {
-     "titulo": "Qatar Grand Prix: Kimi Antonelli quickest in disrupted second practice",
-     "resumen": "Mercedes' Kimi Antonelli topped back-to-back practice sessions Friday at the Qatar Grand Prix.",
-     "fecha": "2026-11-27T20:44:55Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1127/r1752105_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/50603962/kimi-antonelli-second-practice-qatar-grand-prix-formula-1"
-    },
-    {
-     "titulo": "Qatar GP organisers keen to show world 'real situation' amid safety concerns",
-     "resumen": "Qatar's Formula 1 grand prix is going ahead as planned this weekend, with organisers hoping the event will give fans watching around the world a clearer picture of \"the real situation\" in the country.",
-     "fecha": "2026-11-27T15:09:03Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1121/r1748880_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/50603960/qatar-grand-prix-organisers-formula-1"
     }
    ],
    "resultados": null,
