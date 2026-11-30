@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Qué cubre mamá</title>
+<title>Quién paga cada gasto</title>
 <meta name="theme-color" content="#140D0A">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -70,32 +70,33 @@ h1{font-family:var(--f-display); font-size:22px; margin:0 0 4px; letter-spacing:
 .tot span{display:block; font-size:11px; color:var(--ink-3); text-transform:uppercase; letter-spacing:.06em}
 .tot strong{display:block; font-family:var(--f-mono); font-size:16px; margin-top:3px}
 .tot .mama strong{color:var(--green-ink)}
+.tot .casco strong{color:var(--violet-ink)}
 .tot .vos strong{color:var(--accent-ink)}
 
 .fila{
-  display:flex; align-items:center; gap:11px; width:100%; text-align:left;
+  display:flex; align-items:center; gap:11px; flex-wrap:wrap;
   border:1px solid var(--line); border-radius:12px; padding:11px; margin-bottom:7px;
-  background:var(--surface-2); color:var(--ink); font:inherit; cursor:pointer;
+  background:var(--surface-2); color:var(--ink);
 }
-.fila:hover{border-color:var(--line-2)}
-.fila.si{background:var(--green-soft); border-color:var(--green)}
-.tick{
-  flex:0 0 auto; width:22px; height:22px; border-radius:7px;
-  border:1.5px solid var(--line-2); background:var(--surface-3);
-  display:flex; align-items:center; justify-content:center;
-  font-size:13px; font-weight:700; color:transparent;
-}
-.fila.si .tick{background:var(--green); border-color:var(--green); color:#06231A}
-.f-txt{flex:1 1 auto; min-width:0}
+.fila.mama{background:var(--green-soft); border-color:var(--green)}
+.fila.casco{background:var(--violet-soft); border-color:var(--violet-ink)}
+.f-txt{flex:1 1 170px; min-width:0}
 .f-desc{display:block; font-size:14px; font-weight:500; word-break:break-word}
 .f-fecha{display:block; font-family:var(--f-mono); font-size:11px; color:var(--ink-3); margin-top:3px}
 .f-monto{font-family:var(--f-mono); font-size:15px; font-weight:600; flex:0 0 auto}
-.fila.si .f-monto{color:var(--green-ink)}
-.pill{
-  display:inline-block; font-size:10px; font-weight:600; letter-spacing:.04em;
-  text-transform:uppercase; border-radius:999px; padding:2px 7px; margin-left:6px;
-  background:var(--violet-soft); color:var(--violet-ink);
+.fila.mama .f-monto{color:var(--green-ink)}
+.fila.casco .f-monto{color:var(--violet-ink)}
+/* Las tres opciones de cada consumo. Botones, no un desplegable: se elige de
+   un toque y se ve de un vistazo cuál está puesta. */
+.quien{display:flex; border:1px solid var(--line-2); border-radius:9px; overflow:hidden; flex:0 0 auto}
+.quien button{
+  font-family:var(--f-body); font-size:12px; font-weight:600; color:var(--ink-3);
+  background:transparent; border:0; padding:7px 11px; cursor:pointer; white-space:nowrap;
 }
+.quien button+button{border-left:1px solid var(--line-2)}
+.quien button[aria-pressed="true"]{color:var(--on-accent); background:var(--accent)}
+.quien button[data-q="mama"][aria-pressed="true"]{background:var(--green-ink); color:#06231A}
+.quien button[data-q="facu"][aria-pressed="true"]{background:var(--violet-ink); color:#2B1E2E}
 .btn{
   font-family:var(--f-display); font-weight:700; font-size:14px; cursor:pointer;
   border:1px solid var(--line-2); border-radius:11px; padding:9px 14px;
@@ -116,6 +117,7 @@ h1{font-family:var(--f-display); font-size:22px; margin:0 0 4px; letter-spacing:
   flex-wrap:wrap;
 }
 .barra .num{font-family:var(--f-display); font-size:20px; font-weight:800; line-height:1.1}
+.barra .num.casco{color:var(--violet-ink); font-size:17px}
 .barra .num small{display:block; font-family:var(--f-body); font-size:11px; font-weight:500;
   color:var(--ink-3); text-transform:uppercase; letter-spacing:.06em}
 .barra .cuando{font-size:12px; color:var(--accent-ink); margin-top:2px}
@@ -129,9 +131,10 @@ h1{font-family:var(--f-display); font-size:22px; margin:0 0 4px; letter-spacing:
 <div class="wrap">
 
 <header>
-  <h1>Qué cubre mamá</h1>
-  <p class="sub">Tocá cada gasto que paga ella y no te descuenta. De lo que quede
-     sin marcar sale la deuda.</p>
+  <h1>Quién paga cada gasto</h1>
+  <p class="sub">Para cada gasto, elegí quién lo paga. <b>Mamá</b> es lo que cubre
+     ella y no te descuenta. <b>Casco</b> lo pagás vos igual, pero se suma aparte
+     para saber cuánto salió el TP.</p>
   <div class="aviso">
     <b>Antes de tocar nada:</b> cerrá la app de Plata en todas las pestañas y en el
     celular. Si queda abierta, pisa lo que guardes acá.
@@ -146,6 +149,7 @@ h1{font-family:var(--f-display); font-size:22px; margin:0 0 4px; letter-spacing:
   <div class="num" id="deudaN">—<small>Le debés a tu mamá</small>
     <div class="cuando" id="cuando"></div>
   </div>
+  <div class="num casco" id="cascoN">—<small>El casco, en total</small></div>
   <div style="display:flex; gap:8px">
     <button class="btn" id="recargar">Recargar</button>
     <button class="btn p" id="guardar" disabled>Guardar</button>
@@ -253,17 +257,13 @@ function quienDe(m){
   return m.quien || 'yo';
 }
 function cubreMama(m){ return quienDe(m) === 'mama'; }
-// Al marcar se recuerda lo que era antes, así desmarcar un consumo del TP de
-// la facu lo devuelve al TP y no lo deja como un gasto común.
-function setMama(m, si){
+// yo    = lo pagás vos y se descuenta de la mensualidad
+// mama  = lo cubre ella y no se descuenta
+// facu  = el TP del casco; lo pagás vos igual, pero se suma aparte para saber
+//         cuánto salió el casco en total
+var QUIEN = [{id:'yo', t:'Yo'}, {id:'mama', t:'Mamá'}, {id:'facu', t:'Casco'}];
+function setQuien(m, q){
   var t = tags(); t[m.id] = t[m.id] || {};
-  var q;
-  if(si){
-    if(quienDe(m) !== 'mama') t[m.id].antes = quienDe(m);
-    q = 'mama';
-  } else {
-    q = t[m.id].antes || 'yo';
-  }
   m.quien = q; t[m.id].quien = q;
   marcar();
 }
@@ -325,6 +325,10 @@ function pintarTotales(){
   var d = deudaTotal(cuentas);
   $('deudaN').innerHTML = plata(d) + '<small>Le debés a tu mamá</small>' +
     '<div class="cuando">' + cuandoSalda(d) + '</div>';
+  // El casco se suma de todos los resúmenes, entren o no en la deuda: la
+  // pregunta es cuánto salió el casco, no cuánto falta pagar.
+  var casco = redondo(cuentas.reduce(function(a, c){ return a + c.facu; }, 0));
+  $('cascoN').innerHTML = plata(casco) + '<small>El casco, en total</small>';
 }
 
 function pintar(){
@@ -387,47 +391,58 @@ function tarjetaCiclo(ym, movs){
   tot.innerHTML =
      '<div><span>Total del resumen</span><strong data-t></strong></div>'
     +'<div class="mama"><span>Lo cubre mamá</span><strong data-c></strong></div>'
+    +'<div class="casco"><span>TP del casco</span><strong data-f></strong></div>'
     +'<div class="vos"><span>Te toca a vos</span><strong data-v></strong></div>';
   card.appendChild(tot);
 
   var acc = document.createElement('div');
   acc.className = 'acciones';
   var bNada = document.createElement('button');
-  bNada.className = 'mini'; bNada.type = 'button'; bNada.textContent = 'Desmarcar todo';
+  bNada.className = 'mini'; bNada.type = 'button'; bNada.textContent = 'Todo a mi cuenta';
   acc.appendChild(bNada);
   card.appendChild(acc);
 
-  var filas = [];
+  var pintarFila = [];
   movs.forEach(function(m){
-    var f = document.createElement('button');
-    f.type = 'button';
-    f.className = 'fila' + (cubreMama(m) ? ' si' : '');
+    var f = document.createElement('div');
     f.innerHTML =
-       '<span class="tick">✓</span>'
-      +'<span class="f-txt"><span class="f-desc"></span>'
+       '<span class="f-txt"><span class="f-desc"></span>'
       +'<span class="f-fecha">' + fechaCorta(m.fecha) + '</span></span>'
       +'<span class="f-monto">' + plata(m.monto) + '</span>';
     f.querySelector('.f-desc').textContent = m.desc || '(sin nombre)';
-    if(quienDe(m) === 'facu'){
-      var p = document.createElement('span');
-      p.className = 'pill'; p.textContent = 'TP facu';
-      f.querySelector('.f-desc').appendChild(p);
-    }
-    f.addEventListener('click', function(){
-      var si = !cubreMama(m);
-      setMama(m, si);
-      f.className = 'fila' + (si ? ' si' : '');
-      refrescar();
-      pintarTotales();
+
+    var g = document.createElement('div');
+    g.className = 'quien';
+    QUIEN.forEach(function(op){
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.dataset.q = op.id;
+      b.textContent = op.t;
+      b.addEventListener('click', function(){
+        setQuien(m, op.id);
+        marcarFila();
+        refrescar();
+        pintarTotales();
+      });
+      g.appendChild(b);
     });
-    filas.push(f);
+    f.appendChild(g);
+
+    function marcarFila(){
+      var q = quienDe(m);
+      f.className = 'fila' + (q === 'yo' ? '' : ' ' + (q === 'mama' ? 'mama' : 'casco'));
+      Array.prototype.forEach.call(g.children, function(b){
+        b.setAttribute('aria-pressed', b.dataset.q === q ? 'true' : 'false');
+      });
+    }
+    marcarFila();
+    pintarFila.push(marcarFila);
     card.appendChild(f);
   });
 
   bNada.addEventListener('click', function(){
-    movs.forEach(function(m, i){
-      if(cubreMama(m)){ setMama(m, false); filas[i].className = 'fila'; }
-    });
+    movs.forEach(function(m){ if(quienDe(m) !== 'yo') setQuien(m, 'yo'); });
+    pintarFila.forEach(function(fn){ fn(); });
     refrescar();
     pintarTotales();
   });
@@ -436,9 +451,9 @@ function tarjetaCiclo(ym, movs){
     var c = cuentaCiclo(ym, movs);
     tot.querySelector('[data-t]').textContent = plata(c.total);
     tot.querySelector('[data-c]').textContent = plata(c.cubre);
+    tot.querySelector('[data-f]').textContent = plata(c.facu);
     tot.querySelector('[data-v]').textContent = plata(c.vos);
-    izq.querySelector('[data-n]').textContent =
-      movs.length + ' consumos' + (c.facu ? ' · ' + plata(c.facu) + ' del TP de la facu' : '');
+    izq.querySelector('[data-n]').textContent = movs.length + ' consumos';
     return c;
   }
   refrescos.push(refrescar);
@@ -473,8 +488,10 @@ function cargar(){
         }
       }
       pintar();
-      var marcados = deTarjeta().filter(cubreMama).length;
-      est(deTarjeta().length + ' consumos · <b>' + marcados + '</b> marcados como de mamá');
+      var deMama = deTarjeta().filter(cubreMama).length;
+      var deCasco = deTarjeta().filter(function(m){ return quienDe(m) === 'facu'; }).length;
+      est(deTarjeta().length + ' consumos · <b>' + deMama + '</b> de mamá · <b>'
+          + deCasco + '</b> del casco');
     })
     .catch(function(e){ est('No se pudo leer: ' + e.message, 'mal'); });
 }
