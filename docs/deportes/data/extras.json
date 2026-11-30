@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T17:47:16.367Z",
+ "actualizado": "2026-11-30T00:09:01.891Z",
  "feeds": {
   "boca": {
    "compitiendo": [
@@ -243,9 +243,8 @@
      "posCorta": "G",
      "edad": 38,
      "pais": "Argentina",
-     "foto": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Agustin-Marchesin.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "335580",
@@ -256,9 +255,8 @@
      "posCorta": "G",
      "edad": 24,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Leandro-brey.jpg/330px-Leandro-brey.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "145617",
@@ -353,9 +351,8 @@
      "posCorta": "D",
      "edad": 27,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/-ayrton-costa.jpg/330px--ayrton-costa.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "400357",
@@ -948,8 +945,9 @@
      "posCorta": "G",
      "edad": 32,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Juan_Musso_Argentina_v_Spain_19_July_2026-261.jpg/330px-Juan_Musso_Argentina_v_Spain_19_July_2026-261.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "167192",
@@ -972,8 +970,9 @@
      "posCorta": "G",
      "edad": 34,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Emiliano_Martinez_Argentina_v_Egypt_7_July_2026-093_%28cropped%29.jpg/330px-Emiliano_Martinez_Argentina_v_Egypt_7_July_2026-093_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "233945",
@@ -1032,8 +1031,9 @@
      "posCorta": "D",
      "edad": 28,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg/330px-Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "119289",
@@ -1044,8 +1044,9 @@
      "posCorta": "D",
      "edad": 38,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Nicolas_Otamendi_Argentina_v_Spain_19_July_2026-059_%28cropped%29.jpg/330px-Nicolas_Otamendi_Argentina_v_Spain_19_July_2026-059_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "249663",
@@ -1116,9 +1117,8 @@
      "posCorta": "M",
      "edad": 30,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Giovani_Lo_Celso_Argentina_v_Spain_19_July_2026-058.jpg/330px-Giovani_Lo_Celso_Argentina_v_Spain_19_July_2026-058.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "228393",
@@ -1153,9 +1153,8 @@
      "posCorta": "M",
      "edad": 22,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Nico_Paz_Argentina_v_Spain_19_July_2026-057.jpg/330px-Nico_Paz_Argentina_v_Spain_19_July_2026-057.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "249299",
@@ -1178,9 +1177,8 @@
      "posCorta": "M",
      "edad": 25,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Enzo_Fernandez_Argentina_v_Spain_19_July_2026-161_%28cropped%29.jpg/330px-Enzo_Fernandez_Argentina_v_Spain_19_July_2026-161_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "277206",
@@ -1227,8 +1225,9 @@
      "posCorta": "F",
      "edad": 23,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Giuliano_Simeone_Argentina_v_Spain_19_July_2026-268.jpg/330px-Giuliano_Simeone_Argentina_v_Spain_19_July_2026-268.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "311743",
@@ -1575,8 +1574,9 @@
      "posCorta": "G",
      "edad": 24,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg/330px-Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "231059",
@@ -1699,8 +1699,9 @@
      "posCorta": "D",
      "edad": 21,
      "pais": "Dominican Republic",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg/330px-Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "401415",
@@ -2044,6 +2045,13 @@
    "plantel": null,
    "noticias": [
     {
+     "titulo": "Irish defeat highlighted Wallabies' core issues. And why they are a RWC quarterfinal team -- at best",
+     "resumen": "How much can one Test match say about a rugby team? Can 80 minutes really give an accurate reflection of their recent past, but also signal their general trajectory? For Australia, the answers are obvious.",
+     "fecha": null,
+     "imagen": "https://a.espncdn.com/photo/2026/1129/r1753305_1296x518_5-2.jpg",
+     "link": "https://www.espn.com/rugby/story/_/id/50638848/wallabies-rugby-world-cup-quarterfinal-team"
+    },
+    {
      "titulo": "Wallabies Depth Chart: Where the squad stands following Bledisloe whitewash",
      "resumen": "The clock continues to tick towards next year's Rugby World Cup and with a Bledisloe whitewash and Australia A victories in the USA, we've looked at who has risen, fallen or maintained their position in the Wallabies squad.",
      "fecha": null,
@@ -2077,13 +2085,6 @@
      "fecha": null,
      "imagen": "https://a.espncdn.com/photo/2026/0930/r1723810_1296x518_5-2.jpg",
      "link": "https://www.espn.com/rugby/story/_/id/50049690/wallabies-depth-chart-picking-australia-lineup-one-year-rugby-world-cup"
-    },
-    {
-     "titulo": "Survival of the fittest? The Wallabies could yet need their late-30s playmakers",
-     "resumen": "Carter Gordon may have shaken off a calf niggle to play on Sunday, but the Wallabies playmaker's injury travails since his return from rugby league remain a genuine concern. It may yet open the door for James O'Connor or Bernard Foley.",
-     "fecha": null,
-     "imagen": "https://a.espncdn.com/photo/2026/0904/r1711159_1296x518_5-2.jpg",
-     "link": "https://www.espn.com/rugby/story/_/id/49819225/wallabies-yet-need-their-late-30s-playmakers-james-oconnor-bernard-foley"
     }
    ],
    "resultados": null,
@@ -2106,23 +2107,24 @@
       "equipo": "Andrea Kimi Antonelli",
       "abrev": "ANT",
       "detalle": "Mercedes",
-      "pts": "402",
-      "g": "9",
+      "pts": "427",
+      "g": "10",
       "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png",
       "nacionalidad": "Italian",
       "color": "#00D2BE",
       "numero": "12",
       "driverId": "antonelli",
-      "foto": null,
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/2026-08-23_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3010.jpg/330px-2026-08-23_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3010.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "logo": null,
-      "mio": false
+      "mio": false,
+      "fotoDeWiki": true
      },
      {
       "pos": 2,
       "equipo": "Max Verstappen",
       "abrev": "VER",
       "detalle": "Red Bull",
-      "pts": "304",
+      "pts": "316",
       "g": "4",
       "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
       "nacionalidad": "Dutch",
@@ -2135,26 +2137,10 @@
      },
      {
       "pos": 3,
-      "equipo": "Lewis Hamilton",
-      "abrev": "HAM",
-      "detalle": "Ferrari",
-      "pts": "267",
-      "g": "1",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png",
-      "nacionalidad": "British",
-      "color": "#DC0000",
-      "numero": "44",
-      "driverId": "hamilton",
-      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/868.png",
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 4,
       "equipo": "George Russell",
       "abrev": "RUS",
       "detalle": "Mercedes",
-      "pts": "264",
+      "pts": "282",
       "g": "3",
       "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png",
       "nacionalidad": "British",
@@ -2166,11 +2152,27 @@
       "mio": false
      },
      {
+      "pos": 4,
+      "equipo": "Lewis Hamilton",
+      "abrev": "HAM",
+      "detalle": "Ferrari",
+      "pts": "275",
+      "g": "1",
+      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png",
+      "nacionalidad": "British",
+      "color": "#DC0000",
+      "numero": "44",
+      "driverId": "hamilton",
+      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/868.png",
+      "logo": null,
+      "mio": false
+     },
+     {
       "pos": 5,
       "equipo": "Lando Norris",
       "abrev": "NOR",
       "detalle": "McLaren",
-      "pts": "264",
+      "pts": "274",
       "g": "3",
       "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png",
       "nacionalidad": "British",
@@ -2186,7 +2188,7 @@
       "equipo": "Charles Leclerc",
       "abrev": "LEC",
       "detalle": "Ferrari",
-      "pts": "250",
+      "pts": "256",
       "g": "1",
       "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/mon.png",
       "nacionalidad": "Monegasque",
@@ -2202,7 +2204,7 @@
       "equipo": "Oscar Piastri",
       "abrev": "PIA",
       "detalle": "McLaren",
-      "pts": "167",
+      "pts": "182",
       "g": "0",
       "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png",
       "nacionalidad": "Australian",
@@ -2218,7 +2220,7 @@
       "equipo": "Isack Hadjar",
       "abrev": "HAD",
       "detalle": "Red Bull",
-      "pts": "122",
+      "pts": "126",
       "g": "0",
       "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
       "nacionalidad": "French",
@@ -2234,7 +2236,7 @@
       "equipo": "Liam Lawson",
       "abrev": "LAW",
       "detalle": "RB F1 Team",
-      "pts": "89",
+      "pts": "91",
       "g": "0",
       "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/nzl.png",
       "nacionalidad": "New Zealander",
@@ -2289,9 +2291,10 @@
       "color": "#FFF500",
       "numero": "43",
       "driverId": "colapinto",
-      "foto": null,
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Franco_Colapinto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8698%29_cropped.jpg/330px-Franco_Colapinto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8698%29_cropped.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "logo": null,
-      "mio": false
+      "mio": false,
+      "fotoDeWiki": true
      },
      {
       "pos": 13,
@@ -2314,16 +2317,17 @@
       "equipo": "Gabriel Bortoleto",
       "abrev": "BOR",
       "detalle": "Audi",
-      "pts": "14",
+      "pts": "15",
       "g": "0",
       "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
       "nacionalidad": "Brazilian",
       "color": "#FF2D00",
       "numero": "5",
       "driverId": "bortoleto",
-      "foto": null,
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Gabriel_Bortoleto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8581%29_cropped.jpg/330px-Gabriel_Bortoleto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8581%29_cropped.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "logo": null,
-      "mio": false
+      "mio": false,
+      "fotoDeWiki": true
      },
      {
       "pos": 15,
@@ -2507,8 +2511,8 @@
       "pos": 1,
       "equipo": "Mercedes",
       "detalle": "German",
-      "pts": "666",
-      "g": "12",
+      "pts": "709",
+      "g": "13",
       "color": "#00D2BE",
       "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png",
       "logo": null,
@@ -2518,7 +2522,7 @@
       "pos": 2,
       "equipo": "Ferrari",
       "detalle": "Italian",
-      "pts": "517",
+      "pts": "531",
       "g": "2",
       "color": "#DC0000",
       "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png",
@@ -2529,7 +2533,7 @@
       "pos": 3,
       "equipo": "Red Bull",
       "detalle": "Austrian",
-      "pts": "440",
+      "pts": "456",
       "g": "4",
       "color": "#00327D",
       "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/aut.png",
@@ -2540,7 +2544,7 @@
       "pos": 4,
       "equipo": "McLaren",
       "detalle": "British",
-      "pts": "431",
+      "pts": "456",
       "g": "3",
       "color": "#FF8700",
       "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png",
@@ -2551,7 +2555,7 @@
       "pos": 5,
       "equipo": "RB F1 Team",
       "detalle": "Italian",
-      "pts": "114",
+      "pts": "116",
       "g": "0",
       "color": "#6692FF",
       "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png",
@@ -2584,7 +2588,7 @@
       "pos": 8,
       "equipo": "Audi",
       "detalle": "German",
-      "pts": "28",
+      "pts": "29",
       "g": "0",
       "color": "#FF2D00",
       "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png",
@@ -2629,46 +2633,46 @@
    "plantel": null,
    "noticias": [
     {
-     "titulo": "Qatar Grand Prix LIVE! F1 race updates, commentary and results",
-     "resumen": "Kimi Antonelli has won the Qatar Grand Prix and you can follow live updates on ESPN.",
-     "fecha": "2026-11-29T17:35:43Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1129/r1753013_1296x729_16-9.jpg",
+     "titulo": "Mercedes showcases team culture amid continued bad luck for Russell in Qatar GP",
+     "resumen": "Qatar briefly showed what Mercedes could look like in 2027, with Russell's bad luck hopefully behind him.",
+     "fecha": "2026-11-29T22:05:58Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1129/r1753216_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/racing/f1/story/_/id/50637126/formula-1-2026-qatar-grand-prix"
+    },
+    {
+     "titulo": "Mercedes explains why Kimi Antonelli offer to let George Russell win was rejected",
+     "resumen": "Toto Wolff explained why Mercedes rejected Kimi Antonelli's offer to slow down and gift victory to teammate George Russell at the Qatar Grand Prix.",
+     "fecha": "2026-11-29T21:54:37Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1129/r1753123_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/f1/story/_/id/50603983/george-russell-kimi-antonelli-mercedes-qatar-grand-prix-formula-1"
+    },
+    {
+     "titulo": "Antonelli: I felt for George Russell after car issues in Qatar",
+     "resumen": "Kimi Antonelli, George Russell and Oscar Piastri give their thoughts after the 2026 Qatar Formula One Grand Prix.",
+     "fecha": "2026-11-29T21:32:36Z",
+     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/dm_261129_COM_F1_Presser_Antonelli_I_felt_for_George_Russell_after_car_issues_in_Qatar_20261129_GLOBAL/dm_261129_COM_F1_Presser_Antonelli_I_felt_for_George_Russell_after_car_issues_in_Qatar_20261129_GLOBAL.jpg",
+     "link": "https://www.espn.com/video/clip/_/id/50637459/felt-george-russell-car-issues-qatar"
+    },
+    {
+     "titulo": "F1 2026 results: Winners, podium, final positions from every race",
+     "resumen": "The 2026 Formula 1 season has been full of twists and turns with the new rules and regulations shaking things up.",
+     "fecha": "2026-11-29T20:56:07Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1012/r1729600_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/f1/story/_/id/49535228/formula-1-2026-results-kimi-antonelli-lewis-hamilton-george-russell-winners-podium-final-positions-every-race"
+    },
+    {
+     "titulo": "Formula 1 start times: When does each 2026 race begin?",
+     "resumen": "The first half of the Formula 1 2026 season has been full of ups and downs for teams and drivers across the grid.",
+     "fecha": "2026-11-29T20:45:28Z",
+     "imagen": "https://a.espncdn.com/photo/2026/0906/r1712379_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/f1/story/_/id/49535006/formula-1-start-s-does-2026-race-begin"
+    },
+    {
+     "titulo": "Qatar Grand Prix results: Kimi Antonelli takes 10th win as George Russell's bad luck continues - as it happened",
+     "resumen": "Kimi Antonelli took his 10th career victory after winning the Qatar Grand Prix.",
+     "fecha": "2026-11-29T18:03:12Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1129/r1753055_1296x729_16-9.jpg",
      "link": "https://www.espn.com/f1/story/_/id/50604069/qatar-grand-prix-2026-live-updates-results-analysis-commentary"
-    },
-    {
-     "titulo": "Kimi Antonelli takes Qatar Grand Prix victory as George Russell suffers damage",
-     "resumen": "Kimi Antonelli has won the Qatar Grand Prix under the lights after Mercedes teammate George Russell carried significant damage.",
-     "fecha": "2026-11-29T17:29:10Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1129/r1753014_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/50603982/kimi-antonelli-george-russell-mercedes-qatar-grand-prix-formula-1"
-    },
-    {
-     "titulo": "Qatar Grand Prix 2026: Race start time, how to watch, full schedule, predictions",
-     "resumen": "Formula 1 heads to Qatar for the second leg of its final triple header of the 2026 season.",
-     "fecha": "2026-11-29T13:36:57Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1121/r1748880_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/50530095/qatar-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions"
-    },
-    {
-     "titulo": "Russell happy to be on pole after 'fantastic' qualifying session for Qatar GP",
-     "resumen": "Mercedes' George Russell reacts to claiming pole position for the Qatar Grand Prix.",
-     "fecha": "2026-11-28T23:26:07Z",
-     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1128/dm_261128_COM_F1_Analysis_Russell_happy_to_be_on_p1106/dm_261128_COM_F1_Analysis_Russell_happy_to_be_on_p1106.jpg",
-     "link": "https://www.espn.com/video/clip/_/id/50626368/russell-happy-pole-fantastic-qualifying-session-qatar-gp"
-    },
-    {
-     "titulo": "George Russell dominates Qatar Grand Prix qualifying with Kimi Antonelli behind",
-     "resumen": "George Russell took an imperious pole position for Mercedes at the Qatar Grand Prix after topping all three qualifying sessions.",
-     "fecha": "2026-11-28T22:39:47Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1128/r1752570_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/50603973/george-russell-qualifying-qatar-grand-prix-formula-1"
-    },
-    {
-     "titulo": "Kimi Antonelli pushes Qatar GP qualifying review after Q3 request not granted",
-     "resumen": "An unhappy Kimi Antonelli demanded answers from his Mercedes team following qualifying at the Qatar Grand Prix after his request not to be the first car on track for the final run in Q3 went unfulfilled.",
-     "fecha": "2026-11-28T21:30:38Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1128/r1752608_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/50603974/kimi-antonelli-mercedes-george-russell-qatar-grand-prix-formula-1"
     }
    ],
    "resultados": null,
