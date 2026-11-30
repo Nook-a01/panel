@@ -18,7 +18,7 @@
    la app vieja. Si cambió, se recarga sola una vez. Subí el número acá Y en
    plata/version.txt cuando cambie esta página. */
 (function () {
-  var ESTA = "38";
+  var ESTA = "39";
   try { window.__plataVersion = ESTA; } catch (e) {}
   function revisar() {
     fetch("version.txt", { cache: "no-store" })
@@ -3405,9 +3405,25 @@ async function mpTraer(silencioso){
     return /mastercard|visa|cr[ée]dito|credito|tarjeta/i.test(m.descripcionTipo || '') ? 'credito' : 'saldo';
   };
 
+  // Un resumen de la tarjeta que ya se leyó del banco es la lista completa de
+  // ese ciclo, con el nombre que les pone el banco. Mercado Pago ve menos de la
+  // mitad de esos consumos y los nombra distinto, así que si vuelve a traerlos
+  // el ciclo queda contado dos veces. Pasó tres veces seguidas.
+  const CIERRE_TARJETA = 26;
+  const cicloTarjeta = iso => {
+    const p = String(iso || '').slice(0,10).split('-');
+    if(p.length !== 3) return '';
+    let a = Number(p[0]), mm = Number(p[1]);
+    if(Number(p[2]) > CIERRE_TARJETA){ mm += 1; if(mm > 12){ mm = 1; a += 1; } }
+    return a + '-' + String(mm).padStart(2,'0');
+  };
+  const ciclosLeidos = new Set(
+    S.movs.filter(m=> m.ciclo && /^resumen-/.test(m.src || '')).map(m=> m.ciclo));
+
   (d.movimientos||[]).forEach(m=>{
     const src = 'mp:' + m.id;
     const medio = medioDe(m);
+    if(medio === 'credito' && ciclosLeidos.has(cicloTarjeta(m.fecha))) return;
     // Mercado Pago le da dos códigos distintos al mismo movimiento (uno en
     // Inicio y otro en Actividad). Si ya está unido a un fijo con uno de los
     // dos, el otro no tiene que volver a entrar como movimiento aparte.
