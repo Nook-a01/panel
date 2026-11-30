@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T08:14:35.603Z",
+ "actualizado": "2026-11-30T21:26:45.470Z",
  "feeds": {
   "boca": {
    "compitiendo": [
@@ -243,9 +243,8 @@
      "posCorta": "G",
      "edad": 38,
      "pais": "Argentina",
-     "foto": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Agustin-Marchesin.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "335580",
@@ -426,8 +425,9 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg/330px-Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "152706",
@@ -438,8 +438,9 @@
      "posCorta": "M",
      "edad": 35,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/RoBattaglia.jpg/330px-RoBattaglia.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "202025",
@@ -654,9 +655,8 @@
      "posCorta": "F",
      "edad": 30,
      "pais": "Paraguay",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Adam_bareiro-boca.jpg/330px-Adam_bareiro-boca.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "193634",
@@ -974,9 +974,8 @@
      "posCorta": "G",
      "edad": 34,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Emiliano_Martinez_Argentina_v_Egypt_7_July_2026-093_%28cropped%29.jpg/330px-Emiliano_Martinez_Argentina_v_Egypt_7_July_2026-093_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "233945",
@@ -1048,9 +1047,8 @@
      "posCorta": "D",
      "edad": 38,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Nicolas_Otamendi_Argentina_v_Spain_19_July_2026-059_%28cropped%29.jpg/330px-Nicolas_Otamendi_Argentina_v_Spain_19_July_2026-059_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "249663",
@@ -1061,9 +1059,8 @@
      "posCorta": "D",
      "edad": 27,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Facundo_Medina_Argentina_v_Spain_19_July_2026-212_%28cropped%29.jpg/330px-Facundo_Medina_Argentina_v_Spain_19_July_2026-212_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "164826",
@@ -1086,8 +1083,9 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg/330px-Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "174466",
@@ -1243,9 +1241,8 @@
      "posCorta": "F",
      "edad": 25,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Jose_Manuel_Lopez_Argentina_v_Spain_19_July_2026-272.jpg/330px-Jose_Manuel_Lopez_Argentina_v_Spain_19_July_2026-272.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "219713",
@@ -1580,9 +1577,8 @@
      "posCorta": "G",
      "edad": 24,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg/330px-Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "231059",
@@ -1605,9 +1601,8 @@
      "posCorta": "D",
      "edad": 25,
      "pais": "Argentina",
-     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/15/Inter_Miami_CF_0-3_Orlando_City_SC_%2818_May_2025%29_134_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "231241",
@@ -1631,9 +1626,8 @@
      "posCorta": "D",
      "edad": 27,
      "pais": "Argentina",
-     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/11/Facundo_Mura.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "402696",
@@ -1705,9 +1699,8 @@
      "posCorta": "D",
      "edad": 21,
      "pais": "Dominican Republic",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg/330px-Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "401415",
@@ -1742,8 +1735,9 @@
      "posCorta": "M",
      "edad": 34,
      "pais": "Brazil",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Casemiro_Brazil_V_Morocco_13_June_2026-76_%28cropped%29.jpg/330px-Casemiro_Brazil_V_Morocco_13_June_2026-76_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "174466",
@@ -2051,6 +2045,13 @@
    "plantel": null,
    "noticias": [
     {
+     "titulo": "Sacha, set pieces, and siege mentality - Talking points from South Africa's Nations Championship",
+     "resumen": "South Africa will come away disappointed at how the series finished as they lost the final against France to a last-gasp Theo Attissogbe try, but the Boks do at least have some reasons for positivity.",
+     "fecha": null,
+     "imagen": "https://a.espncdn.com/photo/2026/1129/r1753082_2_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/rugby/story/_/id/50643225/south-africa-springboks-nations-championship-feinberg-mgomezulu"
+    },
+    {
      "titulo": "Wallabies finished with a whimper. They are not a serious World Cup contender",
      "resumen": "How much can one Test match say about a rugby team? Can 80 minutes really give an accurate reflection of their recent past, but also signal their general trajectory? For Australia, the answers are obvious.",
      "fecha": null,
@@ -2084,13 +2085,6 @@
      "fecha": null,
      "imagen": "https://a.espncdn.com/photo/2026/1001/r1724319_1296x729_16-9.jpg",
      "link": "https://www.espn.com/rugby/story/_/id/50074295/australia-wallabies-rugby-world-cup-tim-horan-get-rugby-back-2003-popularity"
-    },
-    {
-     "titulo": "Wallabies Depth Chart: Picking Australia's lineup one year out from the World Cup",
-     "resumen": "It doesn't get much bigger than a home World Cup, and with so much rugby yet to play out, this is ESPN's attempt at predicting how the Wallabies will line up.",
-     "fecha": null,
-     "imagen": "https://a.espncdn.com/photo/2026/0930/r1723810_1296x518_5-2.jpg",
-     "link": "https://www.espn.com/rugby/story/_/id/50049690/wallabies-depth-chart-picking-australia-lineup-one-year-rugby-world-cup"
     }
    ],
    "resultados": null,
@@ -2120,9 +2114,10 @@
       "color": "#00D2BE",
       "numero": "12",
       "driverId": "antonelli",
-      "foto": null,
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/2026-08-23_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3010.jpg/330px-2026-08-23_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3010.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "logo": null,
-      "mio": false
+      "mio": false,
+      "fotoDeWiki": true
      },
      {
       "pos": 2,
@@ -2232,9 +2227,10 @@
       "color": "#00327D",
       "numero": "6",
       "driverId": "hadjar",
-      "foto": null,
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Isack_Hadjar_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8749%29_%28cropped%29.jpg/330px-Isack_Hadjar_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8749%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "logo": null,
-      "mio": false
+      "mio": false,
+      "fotoDeWiki": true
      },
      {
       "pos": 9,
@@ -2248,9 +2244,10 @@
       "color": "#6692FF",
       "numero": "30",
       "driverId": "lawson",
-      "foto": null,
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Liam_Lawson_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk%2C_Melbourne_%28028A7795%29.jpg/330px-Liam_Lawson_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk%2C_Melbourne_%28028A7795%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "logo": null,
-      "mio": false
+      "mio": false,
+      "fotoDeWiki": true
      },
      {
       "pos": 10,
@@ -2636,6 +2633,34 @@
    "plantel": null,
    "noticias": [
     {
+     "titulo": "Kimi Antonelli keen to race with Max Verstappen at 'dream track' Nordschleife",
+     "resumen": "Kimi Antonelli has expressed that one of his desires would be to partner alongside Max Verstappen in a race at the iconic Nürburgring Nordschleife.",
+     "fecha": "2026-11-30T13:52:21Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1130/r1753524_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/f1/story/_/id/50604002/kimi-antonelli-max-verstappen-nordschleife-endurance-racing"
+    },
+    {
+     "titulo": "Abu Dhabi Grand Prix 2026: Race start time, how to watch, full schedule, predictions",
+     "resumen": "Formula 1 heads to Abu Dhabi for the season finale under the lights, and while the drivers' title has been decided, there are still battles further down the grid that need to be settled.",
+     "fecha": "2026-11-30T12:22:46Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1129/r1753225_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions"
+    },
+    {
+     "titulo": "Lewis Hamilton on 'killer' end to 2026: 'Don't know how I'm still doing this'",
+     "resumen": "Lewis Hamilton has admitted he \"can't wait\" for the 2026 Formula 1 season to end after a \"killer\" run of races to finish the season.",
+     "fecha": "2026-11-30T10:34:04Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1130/r1753486_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/f1/story/_/id/50603997/lewis-hamilton-ferrari-2026-season-formula-1"
+    },
+    {
+     "titulo": "F1 2027 driver lineups: Who has a seat - and who's out of contract?",
+     "resumen": "The 2026 rule changes threw Formula 1 into a new era of challenges and uncertainty, but the real moments of unpredictability are still to come.",
+     "fecha": "2026-11-30T08:51:28Z",
+     "imagen": "https://a.espncdn.com/photo/2026/0814/r1701677_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/f1/story/_/id/49515865/f1-2027-driver-lineups-lewis-hamilton-max-verstappen-seat-contract"
+    },
+    {
      "titulo": "Mercedes showcases team culture amid continued bad luck for Russell in Qatar GP",
      "resumen": "Qatar briefly showed what Mercedes could look like in 2027, with Russell's bad luck hopefully behind him.",
      "fecha": "2026-11-29T22:05:58Z",
@@ -2643,39 +2668,11 @@
      "link": "https://www.espn.com/racing/f1/story/_/id/50637126/formula-1-2026-qatar-grand-prix"
     },
     {
-     "titulo": "Mercedes explains why Kimi Antonelli offer to let George Russell win was rejected",
-     "resumen": "Toto Wolff explained why Mercedes rejected Kimi Antonelli's offer to slow down and gift victory to teammate George Russell at the Qatar Grand Prix.",
-     "fecha": "2026-11-29T21:54:37Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1129/r1753123_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/50603983/george-russell-kimi-antonelli-mercedes-qatar-grand-prix-formula-1"
-    },
-    {
      "titulo": "Antonelli: I felt for George Russell after car issues in Qatar",
      "resumen": "Kimi Antonelli, George Russell and Oscar Piastri give their thoughts after the 2026 Qatar Formula One Grand Prix.",
      "fecha": "2026-11-29T21:32:36Z",
      "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/dm_261129_COM_F1_Presser_Antonelli_I_felt_for_George_Russell_after_car_issues_in_Qatar_20261129_GLOBAL/dm_261129_COM_F1_Presser_Antonelli_I_felt_for_George_Russell_after_car_issues_in_Qatar_20261129_GLOBAL.jpg",
      "link": "https://www.espn.com/video/clip/_/id/50637459/felt-george-russell-car-issues-qatar"
-    },
-    {
-     "titulo": "F1 2026 results: Winners, podium, final positions from every race",
-     "resumen": "The 2026 Formula 1 season has been full of twists and turns with the new rules and regulations shaking things up.",
-     "fecha": "2026-11-29T20:56:07Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1012/r1729600_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/49535228/formula-1-2026-results-kimi-antonelli-lewis-hamilton-george-russell-winners-podium-final-positions-every-race"
-    },
-    {
-     "titulo": "Formula 1 start times: When does each 2026 race begin?",
-     "resumen": "The first half of the Formula 1 2026 season has been full of ups and downs for teams and drivers across the grid.",
-     "fecha": "2026-11-29T20:45:28Z",
-     "imagen": "https://a.espncdn.com/photo/2026/0906/r1712379_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/49535006/formula-1-start-s-does-2026-race-begin"
-    },
-    {
-     "titulo": "Qatar Grand Prix results: Kimi Antonelli takes 10th win as George Russell's bad luck continues - as it happened",
-     "resumen": "Kimi Antonelli took his 10th career victory after winning the Qatar Grand Prix.",
-     "fecha": "2026-11-29T18:03:12Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1129/r1753055_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/50604069/qatar-grand-prix-2026-live-updates-results-analysis-commentary"
     }
    ],
    "resultados": null,

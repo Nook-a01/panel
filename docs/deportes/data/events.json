@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T08:14:35.603Z",
+ "actualizado": "2026-11-30T21:26:45.470Z",
  "timezone": "America/Argentina/Buenos_Aires",
  "feeds": [
   {
@@ -11,8 +11,8 @@
    "color": "#f2c400",
    "ruta": "soccer",
    "liga": "arg.1",
-   "total": 7,
-   "proximos": 1
+   "total": 8,
+   "proximos": 2
   },
   {
    "id": "argentina",
@@ -703,6 +703,28 @@
    "sesion": "Carrera",
    "titulo": "GP Abu Dhabi",
    "inicio": "2026-12-06T13:00:00.000Z"
+  },
+  {
+   "id": "espn-401937487",
+   "miLado": "visitante",
+   "idEspn": "401937487",
+   "liga": "arg.1",
+   "ruta": "soccer",
+   "feedId": "boca",
+   "feedLabel": "Boca Juniors",
+   "sport": "futbol",
+   "emoji": "⚽",
+   "titulo": "Rosario Central vs Boca Juniors",
+   "inicio": "2026-12-06T20:00Z",
+   "horaConfirmada": false,
+   "competicion": "Argentine Liga Profesional de Fútbol",
+   "sede": "",
+   "local": "Rosario Central",
+   "visitante": "Boca Juniors",
+   "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
+   "logoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+   "finalizado": false,
+   "marcador": null
   },
   {
    "id": "espn-600061401",
