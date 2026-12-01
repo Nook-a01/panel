@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T21:26:45.470Z",
+ "actualizado": "2026-12-01T10:52:37.214Z",
  "timezone": "America/Argentina/Buenos_Aires",
  "feeds": [
   {
@@ -59,7 +59,7 @@
    "color": "#ff2d2d",
    "ruta": null,
    "liga": null,
-   "total": 10,
+   "total": 9,
    "proximos": 2
   },
   {
@@ -71,54 +71,11 @@
    "color": "#ffb300",
    "ruta": "mma",
    "liga": "ufc",
-   "total": 12,
+   "total": 11,
    "proximos": 8
   }
  ],
  "eventos": [
-  {
-   "feedId": "f1",
-   "feedLabel": "Fórmula 1",
-   "sport": "f1",
-   "emoji": "🏎️",
-   "competicion": "Fórmula 1 2026 · Ronda 19",
-   "sede": "Autódromo Hermanos Rodríguez, Mexico",
-   "local": null,
-   "visitante": null,
-   "logoLocal": null,
-   "logoVisitante": null,
-   "finalizado": true,
-   "marcador": null,
-   "horaConfirmada": true,
-   "id": "f1-2026-19-q",
-   "anio": 2026,
-   "ronda": "19",
-   "sesion": "Clasificación",
-   "titulo": "GP Mexico City · Clasificación",
-   "inicio": "2026-10-31T21:00:00.000Z"
-  },
-  {
-   "id": "espn-600061420",
-   "miLado": null,
-   "idEspn": "600061420",
-   "liga": "ufc",
-   "ruta": "mma",
-   "feedId": "ufc",
-   "feedLabel": "UFC",
-   "sport": "ufc",
-   "emoji": "🥊",
-   "titulo": "UFC Fight Night: Moicano vs. Nolan",
-   "inicio": "2026-10-31T21:00Z",
-   "horaConfirmada": true,
-   "competicion": "Ultimate Fighting Championship",
-   "sede": "Meta APEX",
-   "local": null,
-   "visitante": null,
-   "logoLocal": null,
-   "logoVisitante": null,
-   "finalizado": true,
-   "marcador": null
-  },
   {
    "id": "espn-401841658",
    "miLado": "local",
@@ -718,7 +675,7 @@
    "inicio": "2026-12-06T20:00Z",
    "horaConfirmada": false,
    "competicion": "Argentine Liga Profesional de Fútbol",
-   "sede": "",
+   "sede": "Gigante de Arroyito",
    "local": "Rosario Central",
    "visitante": "Boca Juniors",
    "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
