@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T10:52:37.214Z",
+ "actualizado": "2026-12-02T08:59:09.926Z",
  "timezone": "America/Argentina/Buenos_Aires",
  "feeds": [
   {
@@ -11,7 +11,7 @@
    "color": "#f2c400",
    "ruta": "soccer",
    "liga": "arg.1",
-   "total": 8,
+   "total": 7,
    "proximos": 2
   },
   {
@@ -35,7 +35,7 @@
    "color": "#f7b5cd",
    "ruta": "soccer",
    "liga": "usa.1",
-   "total": 19,
+   "total": 18,
    "proximos": 15
   },
   {
@@ -59,7 +59,7 @@
    "color": "#ff2d2d",
    "ruta": null,
    "liga": null,
-   "total": 9,
+   "total": 8,
    "proximos": 2
   },
   {
@@ -76,71 +76,6 @@
   }
  ],
  "eventos": [
-  {
-   "id": "espn-401841658",
-   "miLado": "local",
-   "idEspn": "401841658",
-   "liga": "arg.1",
-   "ruta": "soccer",
-   "feedId": "boca",
-   "feedLabel": "Boca Juniors",
-   "sport": "futbol",
-   "emoji": "⚽",
-   "titulo": "Boca Juniors vs River Plate",
-   "inicio": "2026-11-01T18:00Z",
-   "horaConfirmada": true,
-   "competicion": "Argentine Liga Profesional de Fútbol",
-   "sede": "Alberto José Armando (La Bombonera)",
-   "local": "Boca Juniors",
-   "visitante": "River Plate",
-   "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
-   "logoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/16.png",
-   "finalizado": true,
-   "marcador": "1 - 0"
-  },
-  {
-   "feedId": "f1",
-   "feedLabel": "Fórmula 1",
-   "sport": "f1",
-   "emoji": "🏎️",
-   "competicion": "Fórmula 1 2026 · Ronda 19",
-   "sede": "Autódromo Hermanos Rodríguez, Mexico",
-   "local": null,
-   "visitante": null,
-   "logoLocal": null,
-   "logoVisitante": null,
-   "finalizado": true,
-   "marcador": null,
-   "horaConfirmada": true,
-   "id": "f1-2026-19",
-   "anio": 2026,
-   "ronda": "19",
-   "sesion": "Carrera",
-   "titulo": "GP Mexico City",
-   "inicio": "2026-11-01T20:00:00.000Z"
-  },
-  {
-   "id": "espn-761932",
-   "miLado": "visitante",
-   "idEspn": "761932",
-   "liga": "usa.1",
-   "ruta": "soccer",
-   "feedId": "intermiami",
-   "feedLabel": "Inter Miami",
-   "sport": "futbol",
-   "emoji": "🩷",
-   "titulo": "New England Revolution vs Inter Miami CF",
-   "inicio": "2026-11-02T00:00Z",
-   "horaConfirmada": true,
-   "competicion": "MLS",
-   "sede": "Gillette Stadium",
-   "local": "New England Revolution",
-   "visitante": "Inter Miami CF",
-   "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/189.png",
-   "logoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/20232.png",
-   "finalizado": true,
-   "marcador": "1 - 2"
-  },
   {
    "feedId": "f1",
    "feedLabel": "Fórmula 1",
@@ -672,8 +607,8 @@
    "sport": "futbol",
    "emoji": "⚽",
    "titulo": "Rosario Central vs Boca Juniors",
-   "inicio": "2026-12-06T20:00Z",
-   "horaConfirmada": false,
+   "inicio": "2026-12-07T01:00Z",
+   "horaConfirmada": true,
    "competicion": "Argentine Liga Profesional de Fútbol",
    "sede": "Gigante de Arroyito",
    "local": "Rosario Central",
