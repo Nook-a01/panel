@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T08:59:09.926Z",
+ "actualizado": "2026-12-03T11:30:58.071Z",
  "timezone": "America/Argentina/Buenos_Aires",
  "feeds": [
   {
@@ -12,7 +12,7 @@
    "ruta": "soccer",
    "liga": "arg.1",
    "total": 7,
-   "proximos": 2
+   "proximos": 1
   },
   {
    "id": "argentina",
@@ -36,7 +36,7 @@
    "ruta": "soccer",
    "liga": "usa.1",
    "total": 18,
-   "proximos": 15
+   "proximos": 14
   },
   {
    "id": "pumas",
@@ -507,8 +507,8 @@
    "visitante": "Platense",
    "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
    "logoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/7764.png",
-   "finalizado": false,
-   "marcador": null
+   "finalizado": true,
+   "marcador": "3 - 0"
   },
   {
    "id": "espn-401933720",

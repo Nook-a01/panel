@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T08:59:09.926Z",
+ "actualizado": "2026-12-03T11:30:58.071Z",
  "feeds": {
   "boca": {
    "compitiendo": [
@@ -230,9 +230,8 @@
      "posCorta": "G",
      "edad": 31,
      "pais": "Colombia",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Alvaro_montero_in_2024.jpg/330px-Alvaro_montero_in_2024.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "195663",
@@ -423,9 +422,8 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg/330px-Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "152706",
@@ -790,6 +788,13 @@
    ],
    "noticias": [
     {
+     "titulo": "Sources: Jorginho could face four-year ban after failed drug test",
+     "resumen": "Flamengo midfielder Jorginho tested positive in an anti-doping test carried out ahead of the Copa Libertadores semifinals in October, sources told ESPN.",
+     "fecha": "2026-12-03T02:24:22Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1203/r1754824_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50669493/jorginho-four-year-ban-failed-drug-test"
+    },
+    {
      "titulo": "Palmeiras' Libertadores triumph cements Brazil's dominance in South America",
      "resumen": "Palmeiras' fourth Copa Libertadores title marks an eighth consecutive triumph for Brazilian clubs, leaving the rest of South America searching for answers.",
      "fecha": "2026-11-29T02:10:08Z",
@@ -823,13 +828,6 @@
      "fecha": "2026-09-16T01:59:17Z",
      "imagen": "https://a.espncdn.com/photo/2026/0916/r1717346_1296x729_16-9.jpg",
      "link": "http://www.espn.com/soccer/report/_/gameId/401912517"
-    },
-    {
-     "titulo": "Colombia earthquake forces postponement of Conmebol, league games",
-     "resumen": "Copa Libertadores, Copa Sudamericana and Colombian domestic league matches scheduled for this week have been postponed following a powerful 7.4 magnitude earthquake that struck western Colombia on Monday.",
-     "fecha": "2026-08-11T03:14:06Z",
-     "imagen": "https://a.espncdn.com/photo/2026/0810/r1700128_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/49577921/colombia-earthquake-forces-postponement-conmebol-league-games"
     },
     {
      "titulo": "Veteran defender Nicolás Otamendi signs with boyhood club River Plate",
@@ -946,8 +944,9 @@
      "posCorta": "G",
      "edad": 32,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Juan_Musso_Argentina_v_Spain_19_July_2026-261.jpg/330px-Juan_Musso_Argentina_v_Spain_19_July_2026-261.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "167192",
@@ -970,8 +969,9 @@
      "posCorta": "G",
      "edad": 34,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Emiliano_Martinez_Argentina_v_Egypt_7_July_2026-093_%28cropped%29.jpg/330px-Emiliano_Martinez_Argentina_v_Egypt_7_July_2026-093_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "233945",
@@ -1081,9 +1081,8 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg/330px-Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "174466",
@@ -1094,9 +1093,8 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg/330px-Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "320760",
@@ -1131,8 +1129,9 @@
      "posCorta": "M",
      "edad": 28,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Exequiel_Palacios_Argentina_v_Spain_19_July_2026-022.jpg/330px-Exequiel_Palacios_Argentina_v_Spain_19_July_2026-022.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "277208",
@@ -1167,9 +1166,8 @@
      "posCorta": "M",
      "edad": 27,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Alexis_Mac_Allister_Argentina_v_Spain_19_July_2026-162_%28cropped%29.jpg/330px-Alexis_Mac_Allister_Argentina_v_Spain_19_July_2026-162_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "285450",
@@ -1180,9 +1178,8 @@
      "posCorta": "M",
      "edad": 25,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Enzo_Fernandez_Argentina_v_Spain_19_July_2026-161_%28cropped%29.jpg/330px-Enzo_Fernandez_Argentina_v_Spain_19_July_2026-161_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "277206",
@@ -1254,9 +1251,8 @@
      "posCorta": "F",
      "edad": 29,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Lautaro_Martinez_Argentina_v_Spain_19_July_2026-049_%28cropped%29.jpg/330px-Lautaro_Martinez_Argentina_v_Spain_19_July_2026-049_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     }
    ],
    "noticias": [
@@ -1704,9 +1700,8 @@
      "posCorta": "D",
      "edad": 21,
      "pais": "Dominican Republic",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg/330px-Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "401415",
@@ -1754,9 +1749,8 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg/330px-Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "315594",
@@ -1953,46 +1947,46 @@
    ],
    "noticias": [
     {
-     "titulo": "Every eliminated MLS team: What worked and what didn't in 2026, what needs improving in 2027?",
-     "resumen": "After every team in MLS is eliminated from postseason contention, ESPN details the best and worst of their seasons, and their priorities for 2027.",
-     "fecha": "2026-11-29T12:04:50Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1129/r1752869_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50388883/every-eliminated-mls-team-worked-didnt-2026-needs-improving-2027"
+     "titulo": "Revs knock Union, Cavan Sullivan out of playoffs in Game 3 win",
+     "resumen": "The New England Revolution eliminated the Philadelphia Union from the MLS playoffs with a 2-1 victory on Wednesday night in Game 3 of the best-of-three first-round series.",
+     "fecha": "2026-12-03T07:11:59Z",
+     "imagen": "https://s.espncdn.com/stitcher/sports/soccer/usa.1/events/401933719.png?templateId=espn.applewatch.awayhome.1",
+     "link": "http://www.espn.com/soccer/report/_/gameId/401933719"
     },
     {
-     "titulo": "Portland Timbers vs. FC Dallas - Game Highlights",
-     "resumen": "Watch the Game Highlights from Portland Timbers vs. FC Dallas, 11/28/2026",
-     "fecha": "2026-11-29T06:33:11Z",
-     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/9b3f7a5c-6b8d-46ce-a3d3-c46447e18826/9b3f7a5c-6b8d-46ce-a3d3-c46447e18826.jpg",
-     "link": "https://www.espn.com/video/clip/_/id/50630197/portland-timbers-vs-fc-dallas-game-highlights"
+     "titulo": "San Jose Earthquakes vs. Houston Dynamo - Game Highlights",
+     "resumen": "Watch the Game Highlights from San Jose Earthquakes vs. Houston Dynamo, 12/02/2026",
+     "fecha": "2026-12-03T06:31:15Z",
+     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/b8fa412e-8591-4848-beaf-c8683d4a7936/b8fa412e-8591-4848-beaf-c8683d4a7936.jpg",
+     "link": "https://www.espn.com/video/clip/_/id/50672335/san-jose-earthquakes-vs-houston-dynamo-game-highlights"
     },
     {
-     "titulo": "LAFC vs. St. Louis CITY SC - Game Highlights",
-     "resumen": "Watch the Game Highlights from LAFC vs. St. Louis CITY SC, 11/28/2026",
-     "fecha": "2026-11-29T03:43:26Z",
-     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/128058b6-ac26-4ddf-b3a4-91ca1e7aacce/128058b6-ac26-4ddf-b3a4-91ca1e7aacce.jpg",
-     "link": "https://www.espn.com/video/clip/_/id/50629108/lafc-vs-st-louis-city-sc-game-highlights"
+     "titulo": "Earthquakes past Dynamo to set up semifinal clash with top-seeded Whitecaps",
+     "resumen": "Preston Judd scored a brace and Ousseni Bouda had a goal and an assist to spark the San Jose Earthquakes to a 3-1 victory over the Houston Dynamo in the rubber match of the first-round series.",
+     "fecha": "2026-12-03T05:48:40Z",
+     "imagen": "https://s.espncdn.com/stitcher/sports/soccer/usa.1/events/401933715.png?templateId=espn.applewatch.awayhome.1",
+     "link": "http://www.espn.com/soccer/report/_/gameId/401933715"
     },
     {
-     "titulo": "FC Cincinnati vs. Nashville SC - Game Highlights",
-     "resumen": "Watch the Game Highlights from FC Cincinnati vs. Nashville SC, 11/28/2026",
-     "fecha": "2026-11-29T01:50:05Z",
-     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/87faeca0-67bf-4c6d-ba5b-952ef16b6ff1/87faeca0-67bf-4c6d-ba5b-952ef16b6ff1.jpg",
-     "link": "https://www.espn.com/video/clip/_/id/50628015/fc-cincinnati-vs-nashville-sc-game-highlights"
+     "titulo": "St. Louis City knocks out LAFC to reach first Western Conference semifinals",
+     "resumen": "Alexandru Mațan scored in the second half to eliminate Los Angeles FC and send St. Louis City to its first-ever Western Conference semifinal.",
+     "fecha": "2026-12-03T05:17:21Z",
+     "imagen": "https://s.espncdn.com/stitcher/sports/soccer/usa.1/events/401933735.png?templateId=espn.applewatch.awayhome.1",
+     "link": "http://www.espn.com/soccer/report/_/gameId/401933735"
     },
     {
-     "titulo": "Philadelphia Union vs. New England Revolution - Game Highlights",
-     "resumen": "Watch the Game Highlights from Philadelphia Union vs. New England Revolution, 11/28/2026",
-     "fecha": "2026-11-29T00:20:19Z",
-     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1128/44fd8ebf-91fc-4078-b53e-0146f1c93b49/44fd8ebf-91fc-4078-b53e-0146f1c93b49.jpg",
-     "link": "https://www.espn.com/video/clip/_/id/50626629/philadelphia-union-vs-new-england-revolution-game-highlights"
+     "titulo": "St. Louis City SC vs. LAFC - Game Highlights",
+     "resumen": "St. Louis City SC vs. LAFC - Game Highlights",
+     "fecha": "2026-12-03T05:04:21Z",
+     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/28b37212-859c-49bc-94d3-bb7f51794845/28b37212-859c-49bc-94d3-bb7f51794845.jpg",
+     "link": "https://www.espn.com/video/clip/_/id/50671587/st-louis-city-sc-vs-lafc-game-highlights"
     },
     {
-     "titulo": "Houston Dynamo vs. San Jose Earthquakes - Game Highlights",
-     "resumen": "Watch the Game Highlights from Houston Dynamo vs. San Jose Earthquakes, 11/28/2026",
-     "fecha": "2026-11-28T21:43:21Z",
-     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1128/e177e5b4-25d7-4b98-be85-2a9e79fc3d32/e177e5b4-25d7-4b98-be85-2a9e79fc3d32.jpg",
-     "link": "https://www.espn.com/video/clip/_/id/50625251/houston-dynamo-vs-san-jose-earthquakes-game-highlights"
+     "titulo": "New England Revolution vs. Philadelphia Union - Game Highlights",
+     "resumen": "Watch the Game Highlights from New England Revolution vs. Philadelphia Union, 12/02/2026",
+     "fecha": "2026-12-03T02:19:01Z",
+     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/f7d92c18-54bd-415e-84a7-0bfe05b8bf83/f7d92c18-54bd-415e-84a7-0bfe05b8bf83.jpg",
+     "link": "https://www.espn.com/video/clip/_/id/50670444/new-england-revolution-vs-philadelphia-union-game-highlights"
     },
     {
      "titulo": "St. Louis GK Bürki stretchered off after collision in Open Cup final",
@@ -2639,9 +2633,23 @@
     {
      "titulo": "Abu Dhabi Grand Prix 2026: Race start time, how to watch, full schedule, predictions",
      "resumen": "Formula 1 heads to Abu Dhabi for the season finale under the lights, and while the drivers' title has been decided, there are still battles further down the grid that need to be settled.",
-     "fecha": "2026-12-02T07:39:46Z",
+     "fecha": "2026-12-03T07:18:39Z",
      "imagen": "https://a.espncdn.com/photo/2026/1129/r1753225_1296x729_16-9.jpg",
      "link": "https://www.espn.com/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions"
+    },
+    {
+     "titulo": "F1's Max Verstappen 'thrilled' to make debut at iconic 24 Hours of Daytona",
+     "resumen": "Max Verstappen will spend part of his Formula 1 off-season chasing one of American motorsport's most prestigious prizes, having confirmed he will make his debut at 24 Hours of Daytona on Jan. 30-31.",
+     "fecha": "2026-12-02T15:55:57Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1101/r1739788_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/f1/story/_/id/50603998/24-hours-daytona-max-verstappen-formula-1"
+    },
+    {
+     "titulo": "Hamilton vs. Russell vs. Norris: F1 battles still to play for at Abu Dhabi GP season finale",
+     "resumen": "All the battles left to play for at F1's 2026 season finale in Abu Dhabi.",
+     "fecha": "2026-12-02T12:11:24Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1202/r1754389_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/f1/story/_/id/50662024/lewis-hamilton-george-russell-lando-norris-formula-1-abu-dhabi-grand-prix"
     },
     {
      "titulo": "Kimi Antonelli keen to race with Max Verstappen at 'dream track' Nordschleife",
@@ -2663,20 +2671,6 @@
      "fecha": "2026-11-30T08:51:28Z",
      "imagen": "https://a.espncdn.com/photo/2026/0814/r1701677_1296x729_16-9.jpg",
      "link": "https://www.espn.com/f1/story/_/id/49515865/f1-2027-driver-lineups-lewis-hamilton-max-verstappen-seat-contract"
-    },
-    {
-     "titulo": "Mercedes showcases team culture amid continued bad luck for Russell in Qatar GP",
-     "resumen": "Qatar briefly showed what Mercedes could look like in 2027, with Russell's bad luck hopefully behind him.",
-     "fecha": "2026-11-29T22:05:58Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1129/r1753216_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/racing/f1/story/_/id/50637126/formula-1-2026-qatar-grand-prix"
-    },
-    {
-     "titulo": "Antonelli: I felt for George Russell after car issues in Qatar",
-     "resumen": "Kimi Antonelli, George Russell and Oscar Piastri give their thoughts after the 2026 Qatar Formula One Grand Prix.",
-     "fecha": "2026-11-29T21:32:36Z",
-     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/dm_261129_COM_F1_Presser_Antonelli_I_felt_for_George_Russell_after_car_issues_in_Qatar_20261129_GLOBAL/dm_261129_COM_F1_Presser_Antonelli_I_felt_for_George_Russell_after_car_issues_in_Qatar_20261129_GLOBAL.jpg",
-     "link": "https://www.espn.com/video/clip/_/id/50637459/felt-george-russell-car-issues-qatar"
     }
    ],
    "resultados": null,
@@ -2693,6 +2687,13 @@
    "posiciones": null,
    "plantel": null,
    "noticias": [
+    {
+     "titulo": "Ian Machado Garry confident he can beat Islam Makhachev in future bouts",
+     "resumen": "Ian Machado Garry said he would like he odds at beating Islam Makhachev in future fights after coming up just short back in August.",
+     "fecha": "2026-12-03T01:12:35Z",
+     "imagen": "https://a.espncdn.com/photo/2026/0624/r1679040_600x400_3-2.jpg",
+     "link": "https://www.espn.com/mma/ufc/story/_/id/50669517/machado-garry-confident-future-bouts-vs-islam-makhachev"
+    },
     {
      "titulo": "MMA legend Mirko 'Cro Cop' Filipovic, 52, books Feb. 6 comeback fight",
      "resumen": "Mirko \"Cro Cop\" Filipovic, who suffered a stroke after his last bout in 2019 and retired, is set to make a comeback at the age of 52 with a February fight in Munich.",
@@ -2727,13 +2728,6 @@
      "fecha": "2026-11-21T23:09:55Z",
      "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1121/dm_261121_UFC_Highlight_Stirlings_superstar_ascension_continues_with_Prochazka_KO_20261122_PH_ONLY/dm_261121_UFC_Highlight_Stirlings_superstar_ascension_continues_with_Prochazka_KO_20261122_PH_ONLY.jpg",
      "link": "https://www.espn.com/video/clip/_/id/50555143/stirling-superstar-ascension-continues-prochazka-ko"
-    },
-    {
-     "titulo": "Navajo Stirling knocks out another ex-champ in Jirí Procházka to cap Fight Night",
-     "resumen": "Navajo Stirling improved to 7-0 in the UFC after knocking out Jirí Procházka in the second round of their main event fight in Doha, Qatar.",
-     "fecha": "2026-11-21T21:57:01Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1121/r1749161_600x400_3-2.jpg",
-     "link": "https://www.espn.com/mma/ufc/story/_/id/50553944/navajo-stirling-kos-another-ex-champ-jiri-prochazka"
     }
    ],
    "resultados": [
