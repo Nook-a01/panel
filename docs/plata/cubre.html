@@ -132,9 +132,9 @@ h1{font-family:var(--f-display); font-size:22px; margin:0 0 4px; letter-spacing:
 
 <header>
   <h1>Quién paga cada gasto</h1>
-  <p class="sub">Para cada gasto, elegí quién lo paga. <b>Mamá</b> es lo que cubre
-     ella y no te descuenta. <b>Casco</b> lo pagás vos igual, pero se suma aparte
-     para saber cuánto salió el TP.</p>
+  <p class="sub">Para cada gasto, elegí quién lo paga. <b>Mamá</b> y <b>Casco</b>
+     los cubre ella y no se te descuentan; van separados para saber cuánto salió
+     el TP. Sólo lo que quede en <b>Yo</b> entra en la deuda.</p>
   <div class="aviso">
     <b>Antes de tocar nada:</b> cerrá la app de Plata en todas las pestañas y en el
     celular. Si queda abierta, pisa lo que guardes acá.
@@ -278,8 +278,9 @@ function cuentaCiclo(ym, lista){
     if(cubreMama(m)) cubre += Number(m.monto) || 0;
     else if(quienDe(m) === 'facu') facu += Number(m.monto) || 0;
   });
+  // El casco lo paga la madre desde el 02/12/2026, así que tampoco se descuenta.
   return { ym: ym, total: redondo(total), cubre: redondo(cubre), facu: redondo(facu),
-           vos: redondo(total - cubre) };
+           vos: redondo(total - cubre - facu) };
 }
 // Lo que ya se descontó de la mensualidad no vuelve a deberse.
 function yaPagado(){ return Number(S && S.plan && S.plan.pagado) || 0; }
@@ -391,7 +392,7 @@ function tarjetaCiclo(ym, movs){
   tot.innerHTML =
      '<div><span>Total del resumen</span><strong data-t></strong></div>'
     +'<div class="mama"><span>Lo cubre mamá</span><strong data-c></strong></div>'
-    +'<div class="casco"><span>TP del casco</span><strong data-f></strong></div>'
+    +'<div class="casco"><span>El casco (lo paga ella)</span><strong data-f></strong></div>'
     +'<div class="vos"><span>Te toca a vos</span><strong data-v></strong></div>';
   card.appendChild(tot);
 
@@ -525,6 +526,7 @@ function guardar(){
       t: 'Deuda de ' + MESES[Number(ym.slice(5)) - 1],
       total: c.total,
       cubre: c.cubre,
+      casco: c.facu,
       // Cuando son pocos, decir cuáles: en el panel se lee mejor «Hospital
       // Italiano» que «1 consumo».
       cubreQue: cubiertos.length && cubiertos.length <= 3
@@ -533,7 +535,8 @@ function guardar(){
       nota: v.nota || ''
     };
   });
-  var deuda = redondo(detalle.reduce(function(a, e){ return a + (e.total - e.cubre); }, 0));
+  var deuda = redondo(detalle.reduce(function(a, e){
+    return a + (e.total - e.cubre - (Number(e.casco) || 0)); }, 0));
   var debe = redondo(Math.max(0, deuda - yaPagado()));
   if(!detalle.length){
     est('Marcá al menos un resumen como «entra en la deuda».', 'mal');

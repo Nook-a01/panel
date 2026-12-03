@@ -18,7 +18,7 @@
    la app vieja. Si cambió, se recarga sola una vez. Subí el número acá Y en
    plata/version.txt cuando cambie esta página. */
 (function () {
-  var ESTA = "40";
+  var ESTA = "41";
   try { window.__plataVersion = ESTA; } catch (e) {}
   function revisar() {
     fetch("version.txt", { cache: "no-store" })
@@ -2563,10 +2563,14 @@ function renderDeuda(){
   const det = Array.isArray(p.detalle) ? p.detalle : [];
   $('#deudaDeCard').hidden = !det.length;
   if(det.length){
+    // Desde el 02/12/2026 la madre también paga el casco de la facultad, así
+    // que sale de la deuda igual que la farmacia. Va en su propia línea: el
+    // casco se sigue contando aparte para saber cuánto salió.
     $('#deudaDe').innerHTML = det.map(d=>
          '<div class="kv"><span>'+esc(d.t||'')+'</span><b>'+money(Number(d.total)||0)+'</b></div>'
         +(Number(d.cubre) ? '<div class="kv tenue-t"><span>· lo cubre tu mamá'+(d.cubreQue?' ('+esc(d.cubreQue)+')':'')+'</span><b>−'+money(d.cubre)+'</b></div>' : '')
-        +'<div class="kv"><span style="font-weight:600;color:var(--ink)">· te toca a vos</span><b style="color:var(--accent)">'+money((Number(d.total)||0)-(Number(d.cubre)||0))+'</b></div>'
+        +(Number(d.casco) ? '<div class="kv tenue-t"><span>· el casco, que también lo paga ella</span><b>−'+money(d.casco)+'</b></div>' : '')
+        +'<div class="kv"><span style="font-weight:600;color:var(--ink)">· te toca a vos</span><b style="color:var(--accent)">'+money((Number(d.total)||0)-(Number(d.cubre)||0)-(Number(d.casco)||0))+'</b></div>'
         +(d.nota ? '<p class="frase tenue-t" style="margin:2px 0 10px">'+esc(d.nota)+'</p>' : '<div style="height:10px"></div>')
       ).join('')
       + (pagado ? '<div class="kv"><span>Ya descontado</span><b style="color:var(--ok,var(--accent))">−'+money(pagado)+'</b></div>' : '')
