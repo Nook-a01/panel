@@ -18,7 +18,7 @@
    la app vieja. Si cambió, se recarga sola una vez. Subí el número acá Y en
    plata/version.txt cuando cambie esta página. */
 (function () {
-  var ESTA = "41";
+  var ESTA = "42";
   try { window.__plataVersion = ESTA; } catch (e) {}
   function revisar() {
     fetch("version.txt", { cache: "no-store" })
@@ -1550,6 +1550,32 @@ function guardarSaldoHoy(){
 // Las suscripciones se reconocen solas por el nombre; si destildás la casilla,
 // esa decisión manda (queda guardado susc:false).
 const RE_SUSC = /\b(apple|icloud|google one|drive|capcut|netflix|spotify|youtube|disney|hbo|max|prime video|amazon prime|paramount|star\+|crunchyroll|chatgpt|openai|claude|canva|adobe|tinder|duolingo|deezer|tidal|microsoft|xbox|game pass|playstation|nintendo|patreon|twitch|notion|dropbox)\b/i;
+/* ---------------------- ciclos de la tarjeta ----------------------
+   La tarjeta no se mide por mes del calendario sino por ciclo de resumen: lo
+   que se compra después del cierre entra en el resumen del mes siguiente. El
+   día de cierre nominal es 26, pero cada resumen trae el suyo, así que un
+   movimiento con `ciclo` propio manda sobre la cuenta por fecha. */
+const CIERRE_TARJ = 26;
+function cicloDeTarjeta(m){
+  if(m && m.ciclo) return m.ciclo;
+  const p = String((m && m.fecha !== undefined ? m.fecha : m) || '').slice(0,10).split('-');
+  if(p.length !== 3) return '';
+  let a = Number(p[0]), mm = Number(p[1]);
+  if(Number(p[2]) > CIERRE_TARJ){ mm += 1; if(mm > 12){ mm = 1; a += 1; } }
+  return a + '-' + String(mm).padStart(2,'0');
+}
+// El ciclo que todavía está abierto hoy: el que se va a resumir próximamente.
+function cicloAbierto(){ return cicloDeTarjeta(todayISO()); }
+// El resumen que leyó el lector pertenece al ciclo que cierra en esa fecha.
+function cicloDelResumen(t){
+  const p = String((t && t.cierre) || '').split('/');   // dd/mm/aaaa
+  return p.length === 3 ? p[2] + '-' + p[1] : '';
+}
+function gastadoCicloTarjeta(ym){
+  return S.movs.filter(m=> m.tipo==='gasto' && esTarjeta(m) && cicloDeTarjeta(m) === ym)
+               .reduce((a,m)=> a + (Number(m.monto)||0), 0);
+}
+
 // El consumo de la tarjeta lo lee el lector en la página del banco. Mientras
 // esa lectura no tenga más de 40 días (un resumen y monedas), manda sobre lo
 // que se ve en Mercado Pago, que sólo tiene los pagos hechos ahí.
@@ -1559,18 +1585,37 @@ function tarjetaDelBanco(){
   const dias = t.leidoEn ? (Date.now() - new Date(t.leidoEn).getTime()) / 86400e3 : 0;
   if(dias > 40) return null;
   return { pesos: Number(t.pesos), dolares: Number(t.dolares)||0, cierre: t.cierre || null,
-           vencimiento: t.vencimiento || null, leidoEn: t.leidoEn || null };
+           vencimiento: t.vencimiento || null, leidoEn: t.leidoEn || null,
+           ciclo: cicloDelResumen(t) };
 }
 
-// Lo gastado con la tarjeta de la madre este mes, que ella descuenta del mes
-// que viene. Sale del banco si hay lectura fresca; si no, de lo que ve MP.
+// Lo gastado con la tarjeta en el ciclo que todavía está abierto: eso es lo
+// que falta saldar, y lo único que se descuenta del mes que viene. Un resumen
+// ya cerrado no cuenta acá — ése se paga aparte, por el plan.
+// Sale del banco sólo si la lectura es de este mismo ciclo; si quedó vieja
+// (el resumen ya cerró), vale lo que tienen cargado los movimientos.
 function gastadoConTarjeta(){
+  const ym = cicloAbierto();
+  const enMovs = gastadoCicloTarjeta(ym);
   const tj = tarjetaDelBanco();
-  const enMP = Number(calc().tarjetaMes) || 0;
   // El banco a veces no muestra los consumos y la lectura queda en cero aunque
   // Mercado Pago tenga pagos con la tarjeta: en ese caso vale lo que se ve ahí.
-  if(tj) return Math.max(tj.pesos, enMP);
-  return enMP;
+  if(tj && tj.ciclo === ym) return Math.max(tj.pesos, enMovs);
+  return enMovs;
+}
+
+// Hay un plan de devolución en curso: la mensualidad ya viene recortada en
+// Fijos, así que el resumen viejo no se vuelve a descontar por separado.
+function planActivo(){
+  const p = S.plan;
+  return !!(p && (Number(p.deuda)||0) - (Number(p.pagado)||0) > 0);
+}
+// Lo que quedó pactado que te pase ese mes. Si no hay un mes puntual cargado,
+// vale la mensualidad de siempre.
+function ayudaPactada(ym){
+  const p = S.plan || {};
+  const a = (p.ajustes || {})[ym];
+  return (a !== undefined && a !== null && a !== '') ? (Number(a)||0) : (Number(p.mensualidad)||0);
 }
 
 function esSusc(r){ return r.susc === true || (r.susc !== false && RE_SUSC.test(r.nombre || '')); }
@@ -1716,7 +1761,10 @@ function renderHoy(){
   const ayudaBase = Number(S.cfg.ayudaTarjeta)||0;
   const tj = tarjetaDelBanco();
   const gastadoTarj = gastadoConTarjeta();
-  const ayudaProx = Math.max(0, ayudaBase - gastadoTarj);
+  // Con un plan de devolución en curso, lo que te pasa el mes que viene ya
+  // está pactado: no es «la ayuda menos lo que gastaste».
+  const planMama = planActivo();
+  const ayudaProx = planMama ? ayudaPactada(ymAdd(ymNow(), 1)) : Math.max(0, ayudaBase - gastadoTarj);
   const trasFijos = tIng - gastadoTarj - tGas;
   const vt = gastoVariableTipico(c);
   const podes = vt ? trasFijos - vt.valor : null;
@@ -1725,7 +1773,11 @@ function renderHoy(){
     $('#hoyAhorro').innerHTML = '<div class="vacio">Cargá lo que cobrás en <button class="lnk" data-ir="fijos">Fijos</button> para ver cuánto podés ahorrar.</div>';
   } else {
     let h = '<p class="frase">Cobrás <b>'+money(tIng)+'</b> y tus fijos son <b>'+money(tGas)+'</b>.</p>';
-    if(ayudaBase > 0)
+    if(planMama)
+      h += '<p class="frase">Mientras dure el plan, tu mamá te pasa <b>'+money(ayudaProx)+'</b> por mes: el resto se lo va descontando de la deuda de la tarjeta.'
+         + (gastadoTarj ? ' En el resumen abierto llevás <b class="t-falta">'+money(gastadoTarj)+'</b>, que se suma a lo que ya debés.' : ' El resumen abierto está en cero.')
+         + '</p>';
+    else if(ayudaBase > 0)
       h += '<p class="frase">De los <b>'+money(ayudaBase)+'</b> de tu mamá ya gastaste <b class="t-falta">'+money(gastadoTarj)+'</b> con su tarjeta: el mes que viene te va a pasar <b class="'+(gastadoTarj ? 't-falta' : 't-ahorro')+'">'+money(ayudaProx)+'</b>.</p>';
     h += '<p class="frase">En total te quedan <b>'+money(trasFijos)+'</b>.</p>';
     if(vt){
@@ -1749,17 +1801,26 @@ function renderHoy(){
 
   // ---- tarjeta de mamá: lo que gastás ahora se descuenta el mes que viene ----
   const tarjCard = $('#hoyTarjetaCard');
-  tarjCard.hidden = !(ayudaBase > 0 || gastadoTarj > 0);
+  tarjCard.hidden = !(ayudaBase > 0 || gastadoTarj > 0 || planMama);
   if(!tarjCard.hidden){
-    const pct = ayudaBase > 0 ? Math.min(100, gastadoTarj / ayudaBase * 100) : (gastadoTarj > 0 ? 100 : 0);
-    $('#hoyTarjetaHint').textContent = mesNombre(c.hoyYM);
-    $('#hoyTarjetaFrase').innerHTML = gastadoTarj === 0
-      ? 'No la usaste en '+mesNombre(c.hoyYM)+'. El mes que viene te dan los <b class="t-ahorro">'+money(ayudaBase)+'</b> completos.'
-      : 'En '+mesNombre(c.hoyYM)+' gastaste <b class="t-falta">'+money(gastadoTarj)+'</b> con la tarjeta.'
-        + (ayudaBase > 0
-            ? ' El mes que viene, en vez de '+money(ayudaBase)+', te van a dar <b>'+money(ayudaProx)+'</b>.'
-              + (gastadoTarj >= ayudaBase ? ' Ya te la gastaste entera: lo que sumes ahora sale de tu sueldo.' : '')
-            : ' Poné en el engranaje cuánta plata te dan por mes y te digo con cuánto te quedás.');
+    // Con el plan en curso, la referencia no es la ayuda sino la deuda: la
+    // barra muestra cuánto del resumen abierto le estás sumando encima.
+    const tope = planMama ? Math.max(ayudaProx, 1) : ayudaBase;
+    const pct = tope > 0 ? Math.min(100, gastadoTarj / tope * 100) : (gastadoTarj > 0 ? 100 : 0);
+    $('#hoyTarjetaHint').textContent = planMama
+      ? 'resumen que cierra el '+CIERRE_TARJ+'/'+cicloAbierto().slice(5,7)
+      : mesNombre(c.hoyYM);
+    $('#hoyTarjetaFrase').innerHTML = planMama
+      ? (gastadoTarj === 0
+          ? 'No la estás usando. El resumen abierto va en <b class="t-ahorro">'+money(0)+'</b>: así la deuda sólo baja.'
+          : 'En el resumen abierto llevás <b class="t-falta">'+money(gastadoTarj)+'</b>. Eso se suma a la deuda: no te lo descuentan de los '+money(ayudaProx)+' del plan, lo vas a tener que devolver igual.')
+      : (gastadoTarj === 0
+          ? 'No la usaste en '+mesNombre(c.hoyYM)+'. El mes que viene te dan los <b class="t-ahorro">'+money(ayudaBase)+'</b> completos.'
+          : 'En '+mesNombre(c.hoyYM)+' gastaste <b class="t-falta">'+money(gastadoTarj)+'</b> con la tarjeta.'
+            + (ayudaBase > 0
+                ? ' El mes que viene, en vez de '+money(ayudaBase)+', te van a dar <b>'+money(ayudaProx)+'</b>.'
+                  + (gastadoTarj >= ayudaBase ? ' Ya te la gastaste entera: lo que sumes ahora sale de tu sueldo.' : '')
+                : ' Poné en el engranaje cuánta plata te dan por mes y te digo con cuánto te quedás.'));
     const barra = $('#hoyTarjetaBarra');
     barra.className = gastadoTarj === 0 ? 'tb-ok' : (pct < 30 ? 'tb-medio' : 'tb-mal');
     barra.style.width = pct.toFixed(1) + '%';
@@ -2055,9 +2116,12 @@ function detalleDeMes(movs, signo, nota){
 }
 
 function detalleTarjeta(tj){
-  if(!tj)
-    return detalleDeMes(movsMes(ymNow()).filter(m=> m.tipo==='gasto' && esTarjeta(m)), '−',
-      'Son los pagos con la tarjeta que se ven en Mercado Pago. Abrí tu resumen en el banco y el total se corrige solo.');
+  const ym = cicloAbierto();
+  const nota = planActivo()
+    ? 'Es sólo el resumen que todavía está abierto. Los resúmenes ya cerrados no se cuentan acá: ésos se devuelven por el plan, y por eso tu mamá te pasa de menos todos los meses.'
+    : 'Son los pagos con la tarjeta que se ven en Mercado Pago. Abrí tu resumen en el banco y el total se corrige solo.';
+  if(!tj || tj.ciclo !== ym)
+    return detalleDeMes(S.movs.filter(m=> m.tipo==='gasto' && esTarjeta(m) && cicloDeTarjeta(m) === ym), '−', nota);
   return '<div class="dt">'
     + '<div class="dl"><span>Consumo del resumen</span><b>'+money(tj.pesos)+'</b></div>'
     + (tj.dolares ? '<div class="dl"><span>En dólares (se pesifican al cierre)</span><b>USD '+tj.dolares.toLocaleString('es-AR',{minimumFractionDigits:2,maximumFractionDigits:2})+'</b></div>' : '')
@@ -2160,7 +2224,7 @@ function pintarMesQue(c){
     + (detMes==='ing' ? detalleDeMes(ms.filter(m=> m.tipo==='ingreso' && !esNoGasto(m.catId)), '+') : '')
     + (gastadoTarj > 0
         ? '<button type="button" class="l det" data-det="ayuda"><span>Menos lo que gastaste con su tarjeta'
-            + (tj && tj.cierre ? ' (cierra el '+esc(tj.cierre.slice(0,5))+')' : '')
+            + ' (resumen que cierra el '+esc(CIERRE_TARJ+'/'+cicloAbierto().slice(5,7))+')'
             + ' <i class="q">ver</i></span><b class="mal">−'+money(gastadoTarj)+'</b></button>'
           + (detMes==='ayuda' ? detalleTarjeta(tj) : '')
         : '')
@@ -2671,10 +2735,12 @@ function renderPlan(){
   const ayudaBase = Number(S.cfg.ayudaTarjeta)||0;
   if(tTar > 0){
     av.hidden = false;
-    av.innerHTML = '<span>Gastaste <b>'+money(tTar)+'</b> con la tarjeta de tu mamá. Eso no lo paga ella: '
-      + (ayudaBase > 0
-          ? 'de los '+money(ayudaBase)+' que te pasa el mes que viene te van a quedar <b>'+money(Math.max(0, ayudaBase - tTar))+'</b>.'
-          : 'te lo descuenta de lo que te pasa el mes que viene.')
+    av.innerHTML = '<span>Llevás <b>'+money(tTar)+'</b> en el resumen abierto de la tarjeta de tu mamá. Eso no lo paga ella: '
+      + (planActivo()
+          ? 'se suma a la deuda que ya estás devolviendo, arriba de lo que falta.'
+          : ayudaBase > 0
+            ? 'de los '+money(ayudaBase)+' que te pasa el mes que viene te van a quedar <b>'+money(Math.max(0, ayudaBase - tTar))+'</b>.'
+            : 'te lo descuenta de lo que te pasa el mes que viene.')
       +'</span>';
   } else av.hidden = true;
 
