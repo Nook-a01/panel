@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T17:11:30.165Z",
+ "actualizado": "2026-12-05T23:14:28.548Z",
  "timezone": "America/Argentina/Buenos_Aires",
  "feeds": [
   {
@@ -572,7 +572,7 @@
    "visitante": null,
    "logoLocal": null,
    "logoVisitante": null,
-   "finalizado": false,
+   "finalizado": true,
    "marcador": null
   },
   {
