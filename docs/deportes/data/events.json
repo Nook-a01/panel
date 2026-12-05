@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T07:53:39.918Z",
+ "actualizado": "2026-12-05T17:11:30.165Z",
  "timezone": "America/Argentina/Buenos_Aires",
  "feeds": [
   {
@@ -60,7 +60,7 @@
    "ruta": null,
    "liga": null,
    "total": 8,
-   "proximos": 2
+   "proximos": 1
   },
   {
    "id": "ufc",
@@ -72,7 +72,7 @@
    "ruta": "mma",
    "liga": "ufc",
    "total": 11,
-   "proximos": 8
+   "proximos": 7
   }
  ],
  "eventos": [
@@ -543,7 +543,7 @@
    "visitante": null,
    "logoLocal": null,
    "logoVisitante": null,
-   "finalizado": false,
+   "finalizado": true,
    "marcador": null,
    "horaConfirmada": true,
    "id": "f1-2026-23-q",

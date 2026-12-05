@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T07:41:12.457Z",
+ "actualizado": "2026-12-05T17:11:30.165Z",
  "feeds": {
   "boca": {
    "compitiendo": [
@@ -230,9 +230,8 @@
      "posCorta": "G",
      "edad": 31,
      "pais": "Colombia",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Alvaro_montero_in_2024.jpg/330px-Alvaro_montero_in_2024.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "195663",
@@ -292,9 +291,8 @@
      "posCorta": "D",
      "edad": 22,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Lautaro_Di_Lollo_%28cropped%29.jpg/330px-Lautaro_Di_Lollo_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "290542",
@@ -1010,9 +1008,8 @@
      "posCorta": "D",
      "edad": 29,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Gonzalo_Montiel_Argentina_v_Spain_19_July_2026-265.jpg/330px-Gonzalo_Montiel_Argentina_v_Spain_19_July_2026-265.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "233937",
@@ -1061,9 +1058,8 @@
      "posCorta": "D",
      "edad": 27,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Facundo_Medina_Argentina_v_Spain_19_July_2026-212_%28cropped%29.jpg/330px-Facundo_Medina_Argentina_v_Spain_19_July_2026-212_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "164826",
@@ -1074,9 +1070,8 @@
      "posCorta": "D",
      "edad": 28,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Nahuel_Molina_Argentina_v_Spain_19_July_2026-023.jpg/330px-Nahuel_Molina_Argentina_v_Spain_19_July_2026-023.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "153115",
@@ -1125,8 +1120,9 @@
      "posCorta": "M",
      "edad": 30,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Giovani_Lo_Celso_Argentina_v_Spain_19_July_2026-058.jpg/330px-Giovani_Lo_Celso_Argentina_v_Spain_19_July_2026-058.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "228393",
@@ -1185,8 +1181,9 @@
      "posCorta": "M",
      "edad": 25,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Enzo_Fernandez_Argentina_v_Spain_19_July_2026-161_%28cropped%29.jpg/330px-Enzo_Fernandez_Argentina_v_Spain_19_July_2026-161_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "277206",
@@ -1258,8 +1255,9 @@
      "posCorta": "F",
      "edad": 29,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Lautaro_Martinez_Argentina_v_Spain_19_July_2026-049_%28cropped%29.jpg/330px-Lautaro_Martinez_Argentina_v_Spain_19_July_2026-049_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     }
    ],
    "noticias": [
@@ -1276,13 +1274,6 @@
      "fecha": "2026-12-02T08:13:24Z",
      "imagen": "https://a.espncdn.com/photo/2026/1125/r1750879_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/50586803/fifa-u17-world-cup-dylan-tombides-legacy-australia"
-    },
-    {
-     "titulo": "Hot start in Canberra as the Matildas and Colombia trade goals",
-     "resumen": "Alanna Kennedy scores first for Australia following a beautiful team move before Linda Caicedo equalises with a lovely solo effort.",
-     "fecha": "2026-11-28T09:47:25Z",
-     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1128/dm_261128_Soccer_HIGHLIGHT_Hot_start_in_Canberra_as_the_Matildas_and_Colombia_trade_goals_20261128_AUS/dm_261128_Soccer_HIGHLIGHT_Hot_start_in_Canberra_as_the_Matildas_and_Colombia_trade_goals_20261128_AUS.jpg",
-     "link": "https://www.espn.com/video/clip/_/id/50620057/hot-start-canberra-matildas-colombia-trade-goals"
     },
     {
      "titulo": "Messi tracker: Goals, assists, key moments in 2026",
@@ -1346,6 +1337,13 @@
      "fecha": "2026-11-17T15:08:10Z",
      "imagen": null,
      "link": "http://www.espn.com/soccer/report/_/gameId/401916335"
+    },
+    {
+     "titulo": "Football Australia: No cost blowout associated with Jordan fixture relocation",
+     "resumen": "Football Australia chief executive Martin Kugeler has told ESPN the federation won't face a cost blowout after the Socceroos friendly with Jordan was moved from Amman to Doha in Qatar.",
+     "fecha": "2026-11-15T07:10:24Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1115/r1746023_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50488423/football-australia-says-no-cost-blowout-associated-socceroos-jordan-fixture-relocation"
     }
    ],
    "resultados": null,
@@ -1582,9 +1580,8 @@
      "posCorta": "G",
      "edad": 24,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg/330px-Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "231059",
@@ -1619,9 +1616,8 @@
      "posCorta": "D",
      "edad": 29,
      "pais": "Spain",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Sergio_Reguil%C3%B3n_2018.jpg/330px-Sergio_Reguil%C3%B3n_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "285473",
@@ -1704,9 +1700,8 @@
      "posCorta": "D",
      "edad": 21,
      "pais": "Dominican Republic",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg/330px-Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "401415",
@@ -2636,46 +2631,46 @@
    "plantel": null,
    "noticias": [
     {
-     "titulo": "Abu Dhabi Grand Prix: Lando Norris tops second practice, Mercedes off the pace",
-     "resumen": "Lando Norris edged out Max Verstappen at the midway point of the second practice session to go quickest ahead of Sunday's Abu Dhabi Grand Prix.",
-     "fecha": "2026-12-04T14:49:00Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1204/r1755475_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/50673265/lando-norris-second-practice-abu-dhabi-grand-prix-formula-1"
+     "titulo": "Hamilton praises Hadjar: Red Bull's young drivers no longer being 'destroyed'",
+     "resumen": "Lewis Hamilton has said Isack Hadjar's maiden Formula 1 pole position in Abu Dhabi shows that Red Bull's young drivers are no longer being \"destroyed\" as they were under the old regime.",
+     "fecha": "2026-12-05T17:06:00Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1205/r1755912_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/f1/story/_/id/50673274/lewis-hamilton-isack-hadjar-red-bull-abu-dhabi-grand-prix-formula-1"
     },
     {
-     "titulo": "Abu Dhabi GP: Max Verstappen sets pace in first practice, Ferrari duo behind",
-     "resumen": "Max Verstappen described his Red Bull as a \"disaster\" but still finished fastest in first practice for this weekend's concluding round of the season in Abu Dhabi.",
-     "fecha": "2026-12-04T11:04:22Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1204/r1755427_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/50673264/max-verstappen-first-practice-red-bullabu-dhabi-grand-prix-formula-1"
+     "titulo": "Isack Hadjar stuns in Abu Dhabi with maiden pole, teammate Max Verstappen fourth",
+     "resumen": "Isack Hadjar delivered the lap of his life to claim the first pole position of his career for Sunday's season-ending Abu Dhabi Grand Prix.",
+     "fecha": "2026-12-05T17:04:04Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1205/r1755889_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/f1/story/_/id/50673273/isack-hadjar-red-bull-abu-dhabi-grand-prix-formula-1"
+    },
+    {
+     "titulo": "Hadjar knew he'd be challenging for first pole in Abu Dhabi",
+     "resumen": "Isak Hadjar and Lewis Hamilton react to the Red Bull driver securing his first ever F1 pole position in Abu Dhabi.",
+     "fecha": "2026-12-05T16:58:58Z",
+     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_Hadjar_knew_hed_be_challenging_for_first_pole_in_Abu_Dhabi/dm_261205_Hadjar_knew_hed_be_challenging_for_first_pole_in_Abu_Dhabi.jpg",
+     "link": "https://www.espn.com/video/clip/_/id/50692813/hadjar-knew-challenging-first-pole-abu-dhabi"
+    },
+    {
+     "titulo": "Lando Norris quickest in final practice ahead of George Russell at Abu Dhabi GP",
+     "resumen": "Lando Norris underlined his status as the favourite to secure pole position for the season-ending Abu Dhabi Grand Prix after he finished quickest in final practice.",
+     "fecha": "2026-12-05T12:12:26Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1205/r1755827_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/f1/story/_/id/50673272/lando-norris-final-practice-abu-dhabi-grand-prix-formula-1"
+    },
+    {
+     "titulo": "Hamilton vs. Russell vs. Norris: F1 battles still to play for at Abu Dhabi GP season finale",
+     "resumen": "All the battles left to play for at F1's 2026 season finale in Abu Dhabi.",
+     "fecha": "2026-12-05T11:07:24Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1202/r1754389_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/f1/story/_/id/50662024/lewis-hamilton-george-russell-lando-norris-formula-1-abu-dhabi-grand-prix"
     },
     {
      "titulo": "Abu Dhabi Grand Prix 2026: Race start time, how to watch, full schedule, predictions",
      "resumen": "Formula 1 heads to Abu Dhabi for the season finale under the lights, and while the drivers' title has been decided, there are still battles further down the grid that need to be settled.",
-     "fecha": "2026-12-04T07:51:44Z",
+     "fecha": "2026-12-05T10:52:48Z",
      "imagen": "https://a.espncdn.com/photo/2026/1129/r1753225_1296x729_16-9.jpg",
      "link": "https://www.espn.com/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions"
-    },
-    {
-     "titulo": "Max Verstappen and Gianpiero Lambiase: F1 says farewell to one of its iconic driver-engineer duos",
-     "resumen": "One of Formula 1's most successful and recognisable driver-engineer partnerships will come to an end at Sunday's Abu Dhabi Grand Prix, when Max Verstappen races for the final time with Gianpiero Lambiase in his ear.",
-     "fecha": "2026-12-03T16:03:50Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1203/r1755058_2_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/50675225/max-verstappen-gianpiero-lambiase-red-bull-abu-dhabi-grand-prix"
-    },
-    {
-     "titulo": "Antonelli to pick up F1 drivers' annual dinner tab; Verstappen eyes 'full menu'",
-     "resumen": "Kimi Antonelli has volunteered to foot the bill at the traditional end-of-season drivers' dinner in Abu Dhabi on Thursday evening, encouraging his colleagues to \"go full push\" when ordering from the menu.",
-     "fecha": "2026-12-03T13:46:05Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1203/r1755017_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/50673254/kimi-antonelli-max-verstappen-drivers-dinner-abu-dhabi-grand-prix-formula-1"
-    },
-    {
-     "titulo": "Lewis Hamilton defends Ferrari team orders for Charles Leclerc in Qatar",
-     "resumen": "Lewis Hamilton defended Ferrari's decision to inflict team orders on Charles Leclerc after he was told not to overtake Britain's seven-time world champion at the last round in Qatar.",
-     "fecha": "2026-12-03T13:19:22Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1203/r1755006_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/50603981/lewis-hamilton-charles-leclerc-ferrari-qatar-grand-prix-formula-1"
     }
    ],
    "resultados": null,
@@ -2736,6 +2731,12 @@
     }
    ],
    "resultados": [
+    {
+     "titulo": "UFC Fight Night: Adesanya vs Kopylov",
+     "fecha": "2026-12-05T15:00Z",
+     "marcador": null,
+     "sede": "ANB Arena"
+    },
     {
      "titulo": "UFC Fight Night: Procházka vs. Stirling",
      "fecha": "2026-11-21T15:00Z",
@@ -2843,7 +2844,7 @@
      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/aru.png",
      "categoria": "Middleweight",
      "record": "11-1-0",
-     "peleas": 3,
+     "peleas": 4,
      "gano": 3
     },
     {
