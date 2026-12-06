@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T23:14:28.548Z",
+ "actualizado": "2026-12-06T13:26:33.971Z",
  "timezone": "America/Argentina/Buenos_Aires",
  "feeds": [
   {
@@ -60,7 +60,7 @@
    "ruta": null,
    "liga": null,
    "total": 8,
-   "proximos": 1
+   "proximos": 0
   },
   {
    "id": "ufc",
