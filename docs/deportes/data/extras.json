@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T13:26:33.971Z",
+ "actualizado": "2026-12-06T21:51:04.429Z",
  "feeds": {
   "boca": {
    "compitiendo": [
@@ -243,8 +243,9 @@
      "posCorta": "G",
      "edad": 38,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Agustin-Marchesin.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "335580",
@@ -616,8 +617,9 @@
      "posCorta": "F",
      "edad": 37,
      "pais": "Ecuador",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Enner_Valencia_Cote_D%27Ivoire_v_Ecuador_14_June_2026-95.jpg/330px-Enner_Valencia_Cote_D%27Ivoire_v_Ecuador_14_June_2026-95.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "260812",
@@ -628,8 +630,9 @@
      "posCorta": "F",
      "edad": 30,
      "pais": "Uruguay",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Merentiel_jugando_para_Boca_Juniors.jpg/330px-Merentiel_jugando_para_Boca_Juniors.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "141790",
@@ -946,9 +949,8 @@
      "posCorta": "G",
      "edad": 32,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Juan_Musso_Argentina_v_Spain_19_July_2026-261.jpg/330px-Juan_Musso_Argentina_v_Spain_19_July_2026-261.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "167192",
@@ -971,9 +973,8 @@
      "posCorta": "G",
      "edad": 34,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Emiliano_Martinez_Argentina_v_Egypt_7_July_2026-093_%28cropped%29.jpg/330px-Emiliano_Martinez_Argentina_v_Egypt_7_July_2026-093_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "233945",
@@ -1032,9 +1033,8 @@
      "posCorta": "D",
      "edad": 28,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg/330px-Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "119289",
@@ -1045,9 +1045,8 @@
      "posCorta": "D",
      "edad": 38,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Nicolas_Otamendi_Argentina_v_Spain_19_July_2026-059_%28cropped%29.jpg/330px-Nicolas_Otamendi_Argentina_v_Spain_19_July_2026-059_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "249663",
@@ -1070,8 +1069,9 @@
      "posCorta": "D",
      "edad": 28,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Nahuel_Molina_Argentina_v_Spain_19_July_2026-023.jpg/330px-Nahuel_Molina_Argentina_v_Spain_19_July_2026-023.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "153115",
@@ -1095,9 +1095,8 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg/330px-Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "320760",
@@ -1132,8 +1131,9 @@
      "posCorta": "M",
      "edad": 28,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Exequiel_Palacios_Argentina_v_Spain_19_July_2026-022.jpg/330px-Exequiel_Palacios_Argentina_v_Spain_19_July_2026-022.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "277208",
@@ -1228,9 +1228,8 @@
      "posCorta": "F",
      "edad": 23,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Giuliano_Simeone_Argentina_v_Spain_19_July_2026-268.jpg/330px-Giuliano_Simeone_Argentina_v_Spain_19_July_2026-268.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "311743",
@@ -1577,9 +1576,8 @@
      "posCorta": "G",
      "edad": 24,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg/330px-Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "231059",
@@ -1602,9 +1600,8 @@
      "posCorta": "D",
      "edad": 25,
      "pais": "Argentina",
-     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/15/Inter_Miami_CF_0-3_Orlando_City_SC_%2818_May_2025%29_134_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "231241",
@@ -1615,9 +1612,8 @@
      "posCorta": "D",
      "edad": 29,
      "pais": "Spain",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Sergio_Reguil%C3%B3n_2018.jpg/330px-Sergio_Reguil%C3%B3n_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "285473",
@@ -1628,8 +1624,9 @@
      "posCorta": "D",
      "edad": 27,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/11/Facundo_Mura.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "402696",
@@ -1688,9 +1685,8 @@
      "posCorta": "D",
      "edad": 29,
      "pais": "Uruguay",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg/330px-Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "359239",
@@ -1701,9 +1697,8 @@
      "posCorta": "D",
      "edad": 21,
      "pais": "Dominican Republic",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg/330px-Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "401415",
@@ -1750,9 +1745,8 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg/330px-Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "315594",
@@ -1949,6 +1943,27 @@
    ],
    "noticias": [
     {
+     "titulo": "Charlotte rolls past Cincinnati into club's first conference final",
+     "resumen": "Allan Saint-Maximin, Rodolfo Aloko and Pep Biel scored goals in the second half as Charlotte FC beat FC Cincinnati 3-1 on Sunday in the Eastern Conference semifinals of the MLS Cup playoffs.",
+     "fecha": "2026-12-06T19:52:57Z",
+     "imagen": "https://s.espncdn.com/stitcher/sports/soccer/usa.1/events/401937455.png?templateId=espn.applewatch.awayhome.1",
+     "link": "http://www.espn.com/soccer/report/_/gameId/401937455"
+    },
+    {
+     "titulo": "Charlotte FC vs. FC Cincinnati - Game Highlights",
+     "resumen": "Watch the Game Highlights from Charlotte FC vs. FC Cincinnati, 12/06/2026",
+     "fecha": "2026-12-06T19:25:01Z",
+     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/57dfb93c-9184-47d8-9196-5a91172a3047/57dfb93c-9184-47d8-9196-5a91172a3047.jpg",
+     "link": "https://www.espn.com/video/clip/_/id/50704925/charlotte-fc-vs-fc-cincinnati-game-highlights"
+    },
+    {
+     "titulo": "Every eliminated MLS team: What worked and what didn't in 2026, what needs improving in 2027?",
+     "resumen": "After every team in MLS is eliminated from postseason contention, ESPN details the best and worst of their seasons, and their priorities for 2027.",
+     "fecha": "2026-12-06T16:21:47Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1206/r1756342_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50388883/every-eliminated-mls-team-worked-didnt-2026-needs-improving-2027"
+    },
+    {
      "titulo": "New England Revolution vs. Columbus Crew SC - Game Highlights",
      "resumen": "Watch the Game Highlights from New England Revolution vs. Columbus Crew SC, 12/05/2026",
      "fecha": "2026-12-06T04:09:45Z",
@@ -1968,27 +1983,6 @@
      "fecha": "2026-12-04T17:05:57Z",
      "imagen": "https://a.espncdn.com/photo/2025/1221/r1592378_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/50684937/los-angeles-fc-names-wilfried-nancy-manager"
-    },
-    {
-     "titulo": "What went wrong for LAFC this season?",
-     "resumen": "Herc Gomez and Shaka Hislop discuss where LAFC fell short and what led to their early exit from the MLS playoffs.",
-     "fecha": "2026-12-04T12:34:40Z",
-     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/dm_261204_COM_SOC_ANALYSIS_What_went_wrong_for_LAFC_this_season_2026_12_4/dm_261204_COM_SOC_ANALYSIS_What_went_wrong_for_LAFC_this_season_2026_12_4.jpg",
-     "link": "https://www.espn.com/video/clip/_/id/50683842/what-went-wrong-lafc-season"
-    },
-    {
-     "titulo": "How much does MLS miss its star foreign players in the playoffs?",
-     "resumen": "Herc Gomez and Shaka Hislop discuss the state of MLS as several of the league's biggest names are no longer involved in the playoffs.",
-     "fecha": "2026-12-04T12:33:57Z",
-     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1204/dm_261204_COM_SOC_ANALYSIS_How_much_does_MLS_miss_its_star_foreign_players_in_the_playoffs_2026_12_4/dm_261204_COM_SOC_ANALYSIS_How_much_does_MLS_miss_its_star_foreign_players_in_the_playoffs_2026_12_4.jpg",
-     "link": "https://www.espn.com/video/clip/_/id/50683824/how-much-does-mls-miss-star-foreign-players-playoffs"
-    },
-    {
-     "titulo": "MLS conference semifinals predictions: Who will make the playoffs' final four?",
-     "resumen": "With the conference semifinals upon us, MLS will soon be down to its final four. ESPN analysts predict who's moving on to the conference finals.",
-     "fecha": "2026-12-04T08:32:56Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1203/r1755263_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50676731/mls-playoff-conference-semifinals-predictions"
     },
     {
      "titulo": "St. Louis GK Bürki stretchered off after collision in Open Cup final",
@@ -2105,46 +2099,46 @@
    "plantel": null,
    "noticias": [
     {
-     "titulo": "Abu Dhabi Grand Prix LIVE! F1 race updates, commentary and results",
-     "resumen": "Isack Hadjar is targeting his maiden Formula 1 victory after securing pole position for the Abu Dhabi Grand Prix, and you can follow the latest updates here on ESPN.",
-     "fecha": "2026-12-06T13:21:21Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1206/r1756256_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/50673302/abu-dhabi-grand-prix-2026-live-updates-results-analysis-commentary"
+     "titulo": "McLaren suffer $9m blow after Lando Norris' time penalty drops team to P4",
+     "resumen": "A postrace time penalty for Lando Norris at the season-ending Abu Dhabi Grand Prix has demoted McLaren to fourth place in the constructors' championship and promoted Red Bull to third.",
+     "fecha": "2026-12-06T19:50:39Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1206/r1756345_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/f1/story/_/id/50673287/lando-norris-george-russell-mclaren-abu-dhabi-grand-prix-formula-1"
     },
     {
-     "titulo": "Abu Dhabi to remain on F1 calendar until 2040 with new deal",
-     "resumen": "Formula 1 will continue to race in Abu Dhabi until 2040 after a new 10-year-extension of its contract was announced ahead of Sunday's season finale at Yas Marina.",
-     "fecha": "2026-12-06T12:40:16Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1129/r1753225_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/50673284/abu-dhabi-grand-prix-formula-1"
+     "titulo": "Max Verstappen emotional after Formula One win dedicated to late family member",
+     "resumen": "Formula One drivers react to the last race of the season in Abu Dhabi.",
+     "fecha": "2026-12-06T19:36:35Z",
+     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_COM_F1_Interview_Max_Verstappen_emotional_after_Formula_One_win_dedicated_to_late_family_member/dm_261206_COM_F1_Interview_Max_Verstappen_emotional_after_Formula_One_win_dedicated_to_late_family_member.jpg",
+     "link": "https://www.espn.com/video/clip/_/id/50705153/max-verstappen-emotional-formula-one-win-dedicated-late-family-member"
     },
     {
-     "titulo": "Hamilton vs. Russell vs. Norris: F1 battles still to play for at Abu Dhabi GP season finale",
-     "resumen": "All the battles left to play for at F1's 2026 season finale in Abu Dhabi.",
-     "fecha": "2026-12-06T11:09:08Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1202/r1754389_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/50662024/lewis-hamilton-george-russell-lando-norris-formula-1-abu-dhabi-grand-prix"
+     "titulo": "Max Verstappen's Abu Dhabi win makes clear: He's the man to beat in F1 in 2027",
+     "resumen": "With five wins in the final eight races of 2026, including Sunday's season finale, Max Verstappen is reminding everyone that next year is his year.",
+     "fecha": "2026-12-06T18:14:41Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1206/r1756395_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/racing/f1/story/_/id/50703550/max-verstappen-abu-dhabi-f1-win"
+    },
+    {
+     "titulo": "Charles Leclerc insists Ferrari need to work 'double as hard' ahead of 2027",
+     "resumen": "Charles Leclerc has called on Ferrari to work \"double as hard\" after describing his team's end to the season as \"not good\" following the final round in Abu Dhabi.",
+     "fecha": "2026-12-06T18:04:12Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1206/r1756371_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/f1/story/_/id/50673288/charles-leclerc-ferrari-abu-dhabi-grand-prix-formula-1"
     },
     {
      "titulo": "Abu Dhabi Grand Prix 2026: Race start time, how to watch, full schedule, predictions",
      "resumen": "Formula 1 heads to Abu Dhabi for the season finale under the lights, and while the drivers' title has been decided, there are still battles further down the grid that need to be settled.",
-     "fecha": "2026-12-06T11:08:22Z",
+     "fecha": "2026-12-06T17:50:55Z",
      "imagen": "https://a.espncdn.com/photo/2026/1129/r1753225_1296x729_16-9.jpg",
      "link": "https://www.espn.com/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions"
     },
     {
-     "titulo": "Hamilton praises Hadjar: Red Bull's young drivers no longer being 'destroyed'",
-     "resumen": "Lewis Hamilton has said Isack Hadjar's maiden Formula 1 pole position in Abu Dhabi shows that Red Bull's young drivers are no longer being \"destroyed\" as they were under the old regime.",
-     "fecha": "2026-12-05T17:06:00Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1205/r1755912_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/50673274/lewis-hamilton-isack-hadjar-red-bull-abu-dhabi-grand-prix-formula-1"
-    },
-    {
-     "titulo": "Hadjar knew he'd be challenging for first pole in Abu Dhabi",
-     "resumen": "Isak Hadjar and Lewis Hamilton react to the Red Bull driver securing his first ever F1 pole position in Abu Dhabi.",
-     "fecha": "2026-12-05T16:58:58Z",
-     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_Hadjar_knew_hed_be_challenging_for_first_pole_in_Abu_Dhabi/dm_261205_Hadjar_knew_hed_be_challenging_for_first_pole_in_Abu_Dhabi.jpg",
-     "link": "https://www.espn.com/video/clip/_/id/50692813/hadjar-knew-challenging-first-pole-abu-dhabi"
+     "titulo": "Max Verstappen fulfills promise to win Abu Dhabi GP to honour late uncle",
+     "resumen": "Max Verstappen made a promise to his family that he would win Sunday's Abu Dhabi Grand Prix to honour his uncle, who died on Wednesday this week.",
+     "fecha": "2026-12-06T15:43:44Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1206/r1756311_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/f1/story/_/id/50673286/max-verstappen-abu-dhabi-grand-prix-formula-1"
     }
    ],
    "resultados": null,
@@ -2161,13 +2155,6 @@
    "posiciones": null,
    "plantel": null,
    "noticias": [
-    {
-     "titulo": "Adesanya to face Kopylov after UFC pulls Magomedov from bout with illness",
-     "resumen": "Former champion Israel Adesanya will now face Roman Kopylov on Saturday night's Fight Night card after the UFC pulled Shara Magomedov from the bout due to an illness.",
-     "fecha": "2026-12-04T20:00:46Z",
-     "imagen": "https://a.espncdn.com/photo/2026/0325/r1633510_600x400_3-2.jpg",
-     "link": "https://www.espn.com/mma/story/_/id/50666818/adesanya-face-kopylov-magomedov-pulls-illness"
-    },
     {
      "titulo": "Ian Machado Garry confident he can beat Islam Makhachev in future bouts",
      "resumen": "Ian Machado Garry said he would like he odds at beating Islam Makhachev in future fights after coming up just short back in August.",
@@ -2202,6 +2189,13 @@
      "fecha": "2026-11-24T14:17:54Z",
      "imagen": "https://a.espncdn.com/photo/2026/1123/r1750332_608x342_16-9.jpg",
      "link": "https://www.espn.com/mma/story/_/id/21807736/mma-divisional-rankings-ufc-pfl-weight-class"
+    },
+    {
+     "titulo": "Stirling's superstar ascension continues with Prochazka KO",
+     "resumen": "New Zealand's Navajo Stirling floors Jiri Prochazka with a devastating right hand in Round 2 at UFC Qatar to extend his unbeaten record to 12-0.",
+     "fecha": "2026-11-21T23:09:55Z",
+     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1121/dm_261121_UFC_Highlight_Stirlings_superstar_ascension_continues_with_Prochazka_KO_20261122_PH_ONLY/dm_261121_UFC_Highlight_Stirlings_superstar_ascension_continues_with_Prochazka_KO_20261122_PH_ONLY.jpg",
+     "link": "https://www.espn.com/video/clip/_/id/50555143/stirling-superstar-ascension-continues-prochazka-ko"
     }
    ],
    "resultados": [
@@ -2334,7 +2328,7 @@
      "id": "5292022",
      "nombre": "Damian Pinas",
      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/aru.png",
-     "categoria": "Middleweight",
+     "categoria": "Light Heavyweight",
      "record": "11-1-0",
      "peleas": 4,
      "gano": 3
