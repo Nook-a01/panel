@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T23:14:28.548Z",
+ "actualizado": "2026-12-06T03:57:18.208Z",
  "feeds": {
   "boca": {
    "compitiendo": [
@@ -230,8 +230,9 @@
      "posCorta": "G",
      "edad": 31,
      "pais": "Colombia",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Alvaro_montero_in_2024.jpg/330px-Alvaro_montero_in_2024.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "195663",
@@ -291,9 +292,8 @@
      "posCorta": "D",
      "edad": 22,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Lautaro_Di_Lollo_%28cropped%29.jpg/330px-Lautaro_Di_Lollo_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "290542",
@@ -424,9 +424,8 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg/330px-Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "152706",
@@ -617,9 +616,8 @@
      "posCorta": "F",
      "edad": 37,
      "pais": "Ecuador",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Enner_Valencia_Cote_D%27Ivoire_v_Ecuador_14_June_2026-95.jpg/330px-Enner_Valencia_Cote_D%27Ivoire_v_Ecuador_14_June_2026-95.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "260812",
@@ -972,8 +970,9 @@
      "posCorta": "G",
      "edad": 34,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Emiliano_Martinez_Argentina_v_Egypt_7_July_2026-093_%28cropped%29.jpg/330px-Emiliano_Martinez_Argentina_v_Egypt_7_July_2026-093_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "233945",
@@ -1032,9 +1031,8 @@
      "posCorta": "D",
      "edad": 28,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg/330px-Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "119289",
@@ -1045,9 +1043,8 @@
      "posCorta": "D",
      "edad": 38,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Nicolas_Otamendi_Argentina_v_Spain_19_July_2026-059_%28cropped%29.jpg/330px-Nicolas_Otamendi_Argentina_v_Spain_19_July_2026-059_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "249663",
@@ -1058,8 +1055,9 @@
      "posCorta": "D",
      "edad": 27,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Facundo_Medina_Argentina_v_Spain_19_July_2026-212_%28cropped%29.jpg/330px-Facundo_Medina_Argentina_v_Spain_19_July_2026-212_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "164826",
@@ -1082,9 +1080,8 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg/330px-Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "174466",
@@ -1155,9 +1152,8 @@
      "posCorta": "M",
      "edad": 22,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Nico_Paz_Argentina_v_Spain_19_July_2026-057.jpg/330px-Nico_Paz_Argentina_v_Spain_19_July_2026-057.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "249299",
@@ -1180,9 +1176,8 @@
      "posCorta": "M",
      "edad": 25,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Enzo_Fernandez_Argentina_v_Spain_19_July_2026-161_%28cropped%29.jpg/330px-Enzo_Fernandez_Argentina_v_Spain_19_July_2026-161_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "277206",
@@ -1603,8 +1598,9 @@
      "posCorta": "D",
      "edad": 25,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/15/Inter_Miami_CF_0-3_Orlando_City_SC_%2818_May_2025%29_134_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "231241",
@@ -1689,9 +1685,8 @@
      "posCorta": "D",
      "edad": 29,
      "pais": "Uruguay",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg/330px-Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "359239",
@@ -1702,9 +1697,8 @@
      "posCorta": "D",
      "edad": 21,
      "pais": "Dominican Republic",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg/330px-Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "401415",
@@ -1949,6 +1943,13 @@
    ],
    "noticias": [
     {
+     "titulo": "Gil's late penalty sends Revs past Columbus, to Eastern Conference final",
+     "resumen": "Carles Gil scored an 89th-minute penalty to send the New England Revolution to the Eastern Conference final after a 2-1 victory over the Columbus Crew.",
+     "fecha": "2026-12-06T03:21:02Z",
+     "imagen": "https://s.espncdn.com/stitcher/sports/soccer/usa.1/events/401937601.png?templateId=espn.applewatch.awayhome.1",
+     "link": "http://www.espn.com/soccer/report/_/gameId/401937601"
+    },
+    {
      "titulo": "Los Angeles FC names Wilfried Nancy manager after MLS playoffs exit",
      "resumen": "Los Angeles FC has named Wilfried Nancy as its new manager the club announced on Friday.",
      "fecha": "2026-12-04T17:05:57Z",
@@ -1982,13 +1983,6 @@
      "fecha": "2026-12-03T22:45:29Z",
      "imagen": "https://a.espncdn.com/photo/2024/0407/r1315613_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/50677120/mls-new-format-lineup-five-divisions-2027-28-season"
-    },
-    {
-     "titulo": "MLS Round 1 talking points: Nashville, Miami exits make playoffs wide open",
-     "resumen": "The two favorites of MLS Cup playoffs are already out, but there was plenty more to talk about in a dramatic Round 1.",
-     "fecha": "2026-12-03T18:51:53Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1203/r1755127_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50676187/mls-round-1-nashville-inter-miami"
     },
     {
      "titulo": "St. Louis GK Bürki stretchered off after collision in Open Cup final",
@@ -2101,535 +2095,7 @@
      "ruta": null
     }
    ],
-   "posiciones": {
-    "titulo": "Temporada 2026 · tras 23 carreras",
-    "tipo": "f1",
-    "filas": [
-     {
-      "pos": 1,
-      "equipo": "Andrea Kimi Antonelli",
-      "abrev": "ANT",
-      "detalle": "Mercedes",
-      "pts": "427",
-      "g": "10",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png",
-      "nacionalidad": "Italian",
-      "color": "#00D2BE",
-      "numero": "12",
-      "driverId": "antonelli",
-      "foto": null,
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 2,
-      "equipo": "Max Verstappen",
-      "abrev": "VER",
-      "detalle": "Red Bull",
-      "pts": "316",
-      "g": "4",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
-      "nacionalidad": "Dutch",
-      "color": "#00327D",
-      "numero": "3",
-      "driverId": "max_verstappen",
-      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/4665.png",
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 3,
-      "equipo": "George Russell",
-      "abrev": "RUS",
-      "detalle": "Mercedes",
-      "pts": "282",
-      "g": "3",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png",
-      "nacionalidad": "British",
-      "color": "#00D2BE",
-      "numero": "63",
-      "driverId": "russell",
-      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/5503.png",
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 4,
-      "equipo": "Lewis Hamilton",
-      "abrev": "HAM",
-      "detalle": "Ferrari",
-      "pts": "275",
-      "g": "1",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png",
-      "nacionalidad": "British",
-      "color": "#DC0000",
-      "numero": "44",
-      "driverId": "hamilton",
-      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/868.png",
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 5,
-      "equipo": "Lando Norris",
-      "abrev": "NOR",
-      "detalle": "McLaren",
-      "pts": "274",
-      "g": "3",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png",
-      "nacionalidad": "British",
-      "color": "#FF8700",
-      "numero": "1",
-      "driverId": "norris",
-      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/5579.png",
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 6,
-      "equipo": "Charles Leclerc",
-      "abrev": "LEC",
-      "detalle": "Ferrari",
-      "pts": "256",
-      "g": "1",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/mon.png",
-      "nacionalidad": "Monegasque",
-      "color": "#DC0000",
-      "numero": "16",
-      "driverId": "leclerc",
-      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/5498.png",
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 7,
-      "equipo": "Oscar Piastri",
-      "abrev": "PIA",
-      "detalle": "McLaren",
-      "pts": "182",
-      "g": "0",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png",
-      "nacionalidad": "Australian",
-      "color": "#FF8700",
-      "numero": "81",
-      "driverId": "piastri",
-      "foto": null,
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 8,
-      "equipo": "Isack Hadjar",
-      "abrev": "HAD",
-      "detalle": "Red Bull",
-      "pts": "126",
-      "g": "0",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
-      "nacionalidad": "French",
-      "color": "#00327D",
-      "numero": "6",
-      "driverId": "hadjar",
-      "foto": null,
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 9,
-      "equipo": "Liam Lawson",
-      "abrev": "LAW",
-      "detalle": "RB F1 Team",
-      "pts": "91",
-      "g": "0",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/nzl.png",
-      "nacionalidad": "New Zealander",
-      "color": "#6692FF",
-      "numero": "30",
-      "driverId": "lawson",
-      "foto": null,
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 10,
-      "equipo": "Pierre Gasly",
-      "abrev": "GAS",
-      "detalle": "Alpine F1 Team",
-      "pts": "52",
-      "g": "0",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
-      "nacionalidad": "French",
-      "color": "#FFF500",
-      "numero": "10",
-      "driverId": "gasly",
-      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/5501.png",
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 11,
-      "equipo": "Arvid Lindblad",
-      "abrev": "LIN",
-      "detalle": "RB F1 Team",
-      "pts": "38",
-      "g": "0",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png",
-      "nacionalidad": "British",
-      "color": "#6692FF",
-      "numero": "41",
-      "driverId": "arvid_lindblad",
-      "foto": null,
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 12,
-      "equipo": "Franco Colapinto",
-      "abrev": "COL",
-      "detalle": "Alpine F1 Team",
-      "pts": "35",
-      "g": "0",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
-      "nacionalidad": "Argentine",
-      "color": "#FFF500",
-      "numero": "43",
-      "driverId": "colapinto",
-      "foto": null,
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 13,
-      "equipo": "Oliver Bearman",
-      "abrev": "BEA",
-      "detalle": "Haas F1 Team",
-      "pts": "23",
-      "g": "0",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png",
-      "nacionalidad": "British",
-      "color": "#5A5A5A",
-      "numero": "87",
-      "driverId": "bearman",
-      "foto": null,
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 14,
-      "equipo": "Gabriel Bortoleto",
-      "abrev": "BOR",
-      "detalle": "Audi",
-      "pts": "15",
-      "g": "0",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-      "nacionalidad": "Brazilian",
-      "color": "#FF2D00",
-      "numero": "5",
-      "driverId": "bortoleto",
-      "foto": null,
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 15,
-      "equipo": "Nico Hülkenberg",
-      "abrev": "HUL",
-      "detalle": "Audi",
-      "pts": "14",
-      "g": "0",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png",
-      "nacionalidad": "German",
-      "color": "#FF2D00",
-      "numero": "27",
-      "driverId": "hulkenberg",
-      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/4396.png",
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 16,
-      "equipo": "Carlos Sainz",
-      "abrev": "SAI",
-      "detalle": "Williams",
-      "pts": "11",
-      "g": "0",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png",
-      "nacionalidad": "Spanish",
-      "color": "#FFFFFF",
-      "numero": "55",
-      "driverId": "sainz",
-      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/4686.png",
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 17,
-      "equipo": "Esteban Ocon",
-      "abrev": "OCO",
-      "detalle": "Haas F1 Team",
-      "pts": "7",
-      "g": "0",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
-      "nacionalidad": "French",
-      "color": "#5A5A5A",
-      "numero": "31",
-      "driverId": "ocon",
-      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/4678.png",
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 18,
-      "equipo": "Fernando Alonso",
-      "abrev": "ALO",
-      "detalle": "Aston Martin",
-      "pts": "7",
-      "g": "0",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png",
-      "nacionalidad": "Spanish",
-      "color": "#006F62",
-      "numero": "14",
-      "driverId": "alonso",
-      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/348.png",
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 19,
-      "equipo": "Alexander Albon",
-      "abrev": "ALB",
-      "detalle": "Williams",
-      "pts": "5",
-      "g": "0",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/tha.png",
-      "nacionalidad": "Thai",
-      "color": "#FFFFFF",
-      "numero": "23",
-      "driverId": "albon",
-      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/5592.png",
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 20,
-      "equipo": "Yuki Tsunoda",
-      "abrev": "TSU",
-      "detalle": "RB F1 Team",
-      "pts": "1",
-      "g": "0",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/jpn.png",
-      "nacionalidad": "Japanese",
-      "color": "#6692FF",
-      "numero": "22",
-      "driverId": "tsunoda",
-      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/5652.png",
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 21,
-      "equipo": "Ryo Hirakawa",
-      "abrev": "HIR",
-      "detalle": "Haas F1 Team",
-      "pts": "1",
-      "g": "0",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/jpn.png",
-      "nacionalidad": "Japanese",
-      "color": "#5A5A5A",
-      "numero": "50",
-      "driverId": "ryo_hirakawa",
-      "foto": null,
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 22,
-      "equipo": "Lance Stroll",
-      "abrev": "STR",
-      "detalle": "Aston Martin",
-      "pts": "0",
-      "g": "0",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/can.png",
-      "nacionalidad": "Canadian",
-      "color": "#006F62",
-      "numero": "18",
-      "driverId": "stroll",
-      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/4775.png",
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 23,
-      "equipo": "Valtteri Bottas",
-      "abrev": "BOT",
-      "detalle": "Cadillac F1 Team",
-      "pts": "0",
-      "g": "0",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/fin.png",
-      "nacionalidad": "Finnish",
-      "color": "#A2AAAD",
-      "numero": "77",
-      "driverId": "bottas",
-      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/4520.png",
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 24,
-      "equipo": "Sergio Pérez",
-      "abrev": "PER",
-      "detalle": "Cadillac F1 Team",
-      "pts": "0",
-      "g": "0",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/mex.png",
-      "nacionalidad": "Mexican",
-      "color": "#A2AAAD",
-      "numero": "11",
-      "driverId": "perez",
-      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/4472.png",
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 25,
-      "equipo": "Rafael Camara",
-      "abrev": "CAM",
-      "detalle": "Haas F1 Team",
-      "pts": "0",
-      "g": "0",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-      "nacionalidad": "Brazilian",
-      "color": "#5A5A5A",
-      "numero": "51",
-      "driverId": "rafael_camara",
-      "foto": null,
-      "logo": null,
-      "mio": false
-     }
-    ],
-    "escuderias": [
-     {
-      "pos": 1,
-      "equipo": "Mercedes",
-      "detalle": "German",
-      "pts": "709",
-      "g": "13",
-      "color": "#00D2BE",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png",
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 2,
-      "equipo": "Ferrari",
-      "detalle": "Italian",
-      "pts": "531",
-      "g": "2",
-      "color": "#DC0000",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png",
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 3,
-      "equipo": "Red Bull",
-      "detalle": "Austrian",
-      "pts": "456",
-      "g": "4",
-      "color": "#00327D",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/aut.png",
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 4,
-      "equipo": "McLaren",
-      "detalle": "British",
-      "pts": "456",
-      "g": "3",
-      "color": "#FF8700",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png",
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 5,
-      "equipo": "RB F1 Team",
-      "detalle": "Italian",
-      "pts": "116",
-      "g": "0",
-      "color": "#6692FF",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png",
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 6,
-      "equipo": "Alpine F1 Team",
-      "detalle": "French",
-      "pts": "87",
-      "g": "0",
-      "color": "#FFF500",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 7,
-      "equipo": "Haas F1 Team",
-      "detalle": "American",
-      "pts": "31",
-      "g": "0",
-      "color": "#5A5A5A",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 8,
-      "equipo": "Audi",
-      "detalle": "German",
-      "pts": "29",
-      "g": "0",
-      "color": "#FF2D00",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png",
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 9,
-      "equipo": "Williams",
-      "detalle": "British",
-      "pts": "16",
-      "g": "0",
-      "color": "#FFFFFF",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png",
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 10,
-      "equipo": "Aston Martin",
-      "detalle": "British",
-      "pts": "7",
-      "g": "0",
-      "color": "#006F62",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png",
-      "logo": null,
-      "mio": false
-     },
-     {
-      "pos": 11,
-      "equipo": "Cadillac F1 Team",
-      "detalle": "American",
-      "pts": "0",
-      "g": "0",
-      "color": "#A2AAAD",
-      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-      "logo": null,
-      "mio": false
-     }
-    ]
-   },
+   "posiciones": null,
    "plantel": null,
    "noticias": [
     {
