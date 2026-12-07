@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T13:26:33.971Z",
+ "actualizado": "2026-12-07T03:27:59.065Z",
  "timezone": "America/Argentina/Buenos_Aires",
  "feeds": [
   {
@@ -12,7 +12,7 @@
    "ruta": "soccer",
    "liga": "arg.1",
    "total": 7,
-   "proximos": 1
+   "proximos": 0
   },
   {
    "id": "argentina",
@@ -615,8 +615,8 @@
    "visitante": "Boca Juniors",
    "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
    "logoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
-   "finalizado": false,
-   "marcador": null
+   "finalizado": true,
+   "marcador": "2 - 0"
   },
   {
    "id": "espn-600061401",
