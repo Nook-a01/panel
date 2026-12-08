@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T03:27:59.065Z",
+ "actualizado": "2026-12-08T04:23:57.916Z",
  "timezone": "America/Argentina/Buenos_Aires",
  "feeds": [
   {
@@ -11,7 +11,7 @@
    "color": "#f2c400",
    "ruta": "soccer",
    "liga": "arg.1",
-   "total": 7,
+   "total": 6,
    "proximos": 0
   },
   {
@@ -35,7 +35,7 @@
    "color": "#f7b5cd",
    "ruta": "soccer",
    "liga": "usa.1",
-   "total": 18,
+   "total": 17,
    "proximos": 14
   },
   {
@@ -59,7 +59,7 @@
    "color": "#ff2d2d",
    "ruta": null,
    "liga": null,
-   "total": 8,
+   "total": 7,
    "proximos": 0
   },
   {
@@ -71,98 +71,11 @@
    "color": "#ffb300",
    "ruta": "mma",
    "liga": "ufc",
-   "total": 11,
+   "total": 10,
    "proximos": 7
   }
  ],
  "eventos": [
-  {
-   "feedId": "f1",
-   "feedLabel": "Fórmula 1",
-   "sport": "f1",
-   "emoji": "🏎️",
-   "competicion": "Fórmula 1 2026 · Ronda 20",
-   "sede": "Autódromo José Carlos Pace, Brazil",
-   "local": null,
-   "visitante": null,
-   "logoLocal": null,
-   "logoVisitante": null,
-   "finalizado": true,
-   "marcador": null,
-   "horaConfirmada": true,
-   "id": "f1-2026-20-q",
-   "anio": 2026,
-   "ronda": "20",
-   "sesion": "Clasificación",
-   "titulo": "GP Brazilian · Clasificación",
-   "inicio": "2026-11-07T18:00:00.000Z"
-  },
-  {
-   "id": "espn-401841669",
-   "miLado": "local",
-   "idEspn": "401841669",
-   "liga": "arg.1",
-   "ruta": "soccer",
-   "feedId": "boca",
-   "feedLabel": "Boca Juniors",
-   "sport": "futbol",
-   "emoji": "⚽",
-   "titulo": "Boca Juniors vs Defensa y Justicia",
-   "inicio": "2026-11-07T20:30Z",
-   "horaConfirmada": true,
-   "competicion": "Argentine Liga Profesional de Fútbol",
-   "sede": "Alberto José Armando (La Bombonera)",
-   "local": "Boca Juniors",
-   "visitante": "Defensa y Justicia",
-   "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
-   "logoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/8950.png",
-   "finalizado": true,
-   "marcador": "1 - 0"
-  },
-  {
-   "id": "espn-761938",
-   "miLado": "local",
-   "idEspn": "761938",
-   "liga": "usa.1",
-   "ruta": "soccer",
-   "feedId": "intermiami",
-   "feedLabel": "Inter Miami",
-   "sport": "futbol",
-   "emoji": "🩷",
-   "titulo": "Inter Miami CF vs Charlotte FC",
-   "inicio": "2026-11-07T21:00Z",
-   "horaConfirmada": true,
-   "competicion": "MLS",
-   "sede": "Nu Stadium",
-   "local": "Inter Miami CF",
-   "visitante": "Charlotte FC",
-   "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/20232.png",
-   "logoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/21300.png",
-   "finalizado": true,
-   "marcador": "3 - 3"
-  },
-  {
-   "id": "espn-600061268",
-   "miLado": null,
-   "idEspn": "600061268",
-   "liga": "ufc",
-   "ruta": "mma",
-   "feedId": "ufc",
-   "feedLabel": "UFC",
-   "sport": "ufc",
-   "emoji": "🥊",
-   "titulo": "UFC Fight Night: Cortes Acosta vs. Walker",
-   "inicio": "2026-11-07T22:00Z",
-   "horaConfirmada": true,
-   "competicion": "Ultimate Fighting Championship",
-   "sede": "Meta APEX",
-   "local": null,
-   "visitante": null,
-   "logoLocal": null,
-   "logoVisitante": null,
-   "finalizado": true,
-   "marcador": null
-  },
   {
    "feedId": "f1",
    "feedLabel": "Fórmula 1",
