@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T02:35:22.765Z",
+ "actualizado": "2026-12-09T16:36:34.990Z",
  "feeds": {
   "boca": {
    "compitiendo": [
@@ -422,8 +422,9 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg/330px-Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "152706",
@@ -614,8 +615,9 @@
      "posCorta": "F",
      "edad": 37,
      "pais": "Ecuador",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Enner_Valencia_Cote_D%27Ivoire_v_Ecuador_14_June_2026-95.jpg/330px-Enner_Valencia_Cote_D%27Ivoire_v_Ecuador_14_June_2026-95.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "260812",
@@ -944,8 +946,9 @@
      "posCorta": "G",
      "edad": 32,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Juan_Musso_Argentina_v_Spain_19_July_2026-261.jpg/330px-Juan_Musso_Argentina_v_Spain_19_July_2026-261.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "167192",
@@ -1005,8 +1008,9 @@
      "posCorta": "D",
      "edad": 29,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Gonzalo_Montiel_Argentina_v_Spain_19_July_2026-265.jpg/330px-Gonzalo_Montiel_Argentina_v_Spain_19_July_2026-265.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "233937",
@@ -1029,8 +1033,9 @@
      "posCorta": "D",
      "edad": 28,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg/330px-Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "119289",
@@ -1054,8 +1059,9 @@
      "posCorta": "D",
      "edad": 27,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Facundo_Medina_Argentina_v_Spain_19_July_2026-212_%28cropped%29.jpg/330px-Facundo_Medina_Argentina_v_Spain_19_July_2026-212_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "164826",
@@ -1066,8 +1072,9 @@
      "posCorta": "D",
      "edad": 28,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Nahuel_Molina_Argentina_v_Spain_19_July_2026-023.jpg/330px-Nahuel_Molina_Argentina_v_Spain_19_July_2026-023.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "153115",
@@ -1078,8 +1085,9 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg/330px-Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "174466",
@@ -1090,8 +1098,9 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg/330px-Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "320760",
@@ -1114,8 +1123,9 @@
      "posCorta": "M",
      "edad": 30,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Giovani_Lo_Celso_Argentina_v_Spain_19_July_2026-058.jpg/330px-Giovani_Lo_Celso_Argentina_v_Spain_19_July_2026-058.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "228393",
@@ -1174,9 +1184,8 @@
      "posCorta": "M",
      "edad": 25,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Enzo_Fernandez_Argentina_v_Spain_19_July_2026-161_%28cropped%29.jpg/330px-Enzo_Fernandez_Argentina_v_Spain_19_July_2026-161_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "277206",
@@ -1236,8 +1245,9 @@
      "posCorta": "F",
      "edad": 26,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Jose_Manuel_Lopez_Argentina_v_Spain_19_July_2026-272.jpg/330px-Jose_Manuel_Lopez_Argentina_v_Spain_19_July_2026-272.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "219713",
@@ -1573,9 +1583,8 @@
      "posCorta": "G",
      "edad": 24,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg/330px-Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "231059",
@@ -1598,9 +1607,8 @@
      "posCorta": "D",
      "edad": 25,
      "pais": "Argentina",
-     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/15/Inter_Miami_CF_0-3_Orlando_City_SC_%2818_May_2025%29_134_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "231241",
@@ -1611,9 +1619,8 @@
      "posCorta": "D",
      "edad": 29,
      "pais": "Spain",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Sergio_Reguil%C3%B3n_2018.jpg/330px-Sergio_Reguil%C3%B3n_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "285473",
@@ -1624,9 +1631,8 @@
      "posCorta": "D",
      "edad": 27,
      "pais": "Argentina",
-     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/11/Facundo_Mura.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "402696",
@@ -1685,9 +1691,8 @@
      "posCorta": "D",
      "edad": 29,
      "pais": "Uruguay",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg/330px-Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "359239",
@@ -1698,9 +1703,8 @@
      "posCorta": "D",
      "edad": 21,
      "pais": "Dominican Republic",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg/330px-Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "401415",
@@ -1747,8 +1751,9 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg/330px-Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "315594",
@@ -1945,18 +1950,18 @@
    ],
    "noticias": [
     {
+     "titulo": "Lionel Messi has his own Barbie: Inter Miami star joins Kenbassador Collection",
+     "resumen": "You've watched Lionel Messi for years, but now you can bring him home with you in a brand-new way: as a Barbie doll.",
+     "fecha": "2026-12-09T08:34:57Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1208/r1757367_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50724347/lionel-messi-barbie-kenbassador"
+    },
+    {
      "titulo": "Sources: Ex-Galaxy, Ireland star Robbie Keane top candidate for NYCFC coach job",
      "resumen": "Former LA Galaxy and Republic of Ireland star Robbie Keane is the leading candidate to become New York City FC's new head coach, sources confirmed to ESPN.",
      "fecha": "2026-12-08T21:01:26Z",
      "imagen": "https://a.espncdn.com/photo/2026/1208/r1757415_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/50723774/nycfc-robbie-keane-coach-head-coach-mls"
-    },
-    {
-     "titulo": "Lionel Messi has his own Barbie: Inter Miami star joins Kenbassador Collection",
-     "resumen": "You've watched Lionel Messi for years, but now you can bring him home with you in a brand-new way: as a Barbie doll.",
-     "fecha": "2026-12-08T20:36:06Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1208/r1757367_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50724347/lionel-messi-barbie-kenbassador"
     },
     {
      "titulo": "Gomez picks Vancouver to make MLS Cup final over St. Louis",
@@ -2101,6 +2106,13 @@
    "plantel": null,
    "noticias": [
     {
+     "titulo": "F1 2026 driver grades: Kimi Antonelli earns A+, but where does George Russell rank?",
+     "resumen": "Who impressed, who fell short of expectations and who has the most to prove in 2027? ESPN's F1 writers deliver their verdicts on the 2026 season.",
+     "fecha": "2026-12-09T09:25:25Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1208/r1757180_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/f1/story/_/id/50685267/formula-1-2026-driver-grades"
+    },
+    {
      "titulo": "McLaren seeking to overturn Lando Norris' pivotal five-second penalty in Abu Dhabi",
      "resumen": "McLaren is attempting to overturn the stewards' decision that cost the team third place in the constructors' championship at last weekend's season-ending Abu Dhabi Grand Prix",
      "fecha": "2026-12-08T22:25:32Z",
@@ -2113,13 +2125,6 @@
      "fecha": "2026-12-08T19:08:50Z",
      "imagen": "https://a.espncdn.com/photo/2026/1208/r1757320_1296x729_16-9.jpg",
      "link": "https://www.espn.com/f1/story/_/id/50723366/lewis-hamilton-elon-musk-f1"
-    },
-    {
-     "titulo": "F1 2026 driver grades: Kimi Antonelli earns A+, but where does George Russell rank?",
-     "resumen": "Who impressed, who fell short of expectations and who has the most to prove in 2027? ESPN's F1 writers deliver their verdicts on the 2026 season.",
-     "fecha": "2026-12-08T10:30:01Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1208/r1757180_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/50685267/formula-1-2026-driver-grades"
     },
     {
      "titulo": "Max Verstappen relieved he never has to drive Red Bull's 2026 car again",
@@ -2158,9 +2163,16 @@
    "plantel": null,
    "noticias": [
     {
-     "titulo": "UFC's Dana White says he apologized to the Obamas for Josh Hokit insult",
+     "titulo": "The BMF belt needs a makeover; here are 5 ideas for new UFC titles",
+     "resumen": "The BMF belt has been watered down. Let's come up with some novelty title suggestions for the UFC.",
+     "fecha": "2026-12-09T16:27:05Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1208/r1757472_2_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/mma/story/_/id/50724241/ufc-belts-bmf-charles-oliveira-diego-lopes"
+    },
+    {
+     "titulo": "UFC's Dana White says he apologized to Obamas for Josh Hokit insult",
      "resumen": "Dana White says he called former President Barack Obama to apologize after UFC fighter Josh Hokit insulted former first lady Michelle Obama.",
-     "fecha": "2026-12-08T20:40:52Z",
+     "fecha": "2026-12-09T11:12:18Z",
      "imagen": "https://a.espncdn.com/photo/2026/1208/r1757345_600x400_3-2.jpg",
      "link": "https://www.espn.com/mma/story/_/id/50723778/ufc-white-says-apologized-obamas-hokit-insult"
     },
@@ -2191,13 +2203,6 @@
      "fecha": "2026-12-03T01:12:35Z",
      "imagen": "https://a.espncdn.com/photo/2026/0624/r1679040_600x400_3-2.jpg",
      "link": "https://www.espn.com/mma/ufc/story/_/id/50669517/machado-garry-confident-future-bouts-vs-islam-makhachev"
-    },
-    {
-     "titulo": "MMA legend Mirko 'Cro Cop' Filipovic, 52, books Feb. 6 comeback fight",
-     "resumen": "Mirko \"Cro Cop\" Filipovic, who suffered a stroke after his last bout in 2019 and retired, is set to make a comeback at the age of 52 with a February fight in Munich.",
-     "fecha": "2026-12-01T16:08:44Z",
-     "imagen": "https://a.espncdn.com/photo/2015/0121/mma_if_filipovic_jv_600x400.jpg",
-     "link": "https://www.espn.com/mma/story/_/id/50654134/mma-legend-mirko-cro-cop-filipovic-unretiring-52"
     }
    ],
    "resultados": [
