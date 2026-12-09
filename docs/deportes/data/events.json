@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T04:23:57.916Z",
+ "actualizado": "2026-12-09T02:35:22.765Z",
  "timezone": "America/Argentina/Buenos_Aires",
  "feeds": [
   {
@@ -59,7 +59,7 @@
    "color": "#ff2d2d",
    "ruta": null,
    "liga": null,
-   "total": 7,
+   "total": 6,
    "proximos": 0
   },
   {
@@ -76,27 +76,6 @@
   }
  ],
  "eventos": [
-  {
-   "feedId": "f1",
-   "feedLabel": "Fórmula 1",
-   "sport": "f1",
-   "emoji": "🏎️",
-   "competicion": "Fórmula 1 2026 · Ronda 20",
-   "sede": "Autódromo José Carlos Pace, Brazil",
-   "local": null,
-   "visitante": null,
-   "logoLocal": null,
-   "logoVisitante": null,
-   "finalizado": true,
-   "marcador": null,
-   "horaConfirmada": true,
-   "id": "f1-2026-20",
-   "anio": 2026,
-   "ronda": "20",
-   "sesion": "Carrera",
-   "titulo": "GP Brazilian",
-   "inicio": "2026-11-08T17:00:00.000Z"
-  },
   {
    "id": "espn-401930876",
    "miLado": "local",
