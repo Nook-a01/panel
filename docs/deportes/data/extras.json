@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T15:00:25.358Z",
+ "actualizado": "2026-12-12T07:42:19.488Z",
  "feeds": {
   "boca": {
    "compitiendo": [
@@ -242,8 +242,9 @@
      "posCorta": "G",
      "edad": 38,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Agustin-Marchesin.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "335580",
@@ -290,9 +291,8 @@
      "posCorta": "D",
      "edad": 22,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Lautaro_Di_Lollo_%28cropped%29.jpg/330px-Lautaro_Di_Lollo_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "290542",
@@ -423,9 +423,8 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg/330px-Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "152706",
@@ -971,8 +970,9 @@
      "posCorta": "G",
      "edad": 34,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Emiliano_Martinez_Argentina_v_Egypt_7_July_2026-093_%28cropped%29.jpg/330px-Emiliano_Martinez_Argentina_v_Egypt_7_July_2026-093_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "233945",
@@ -1007,8 +1007,9 @@
      "posCorta": "D",
      "edad": 29,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Gonzalo_Montiel_Argentina_v_Spain_19_July_2026-265.jpg/330px-Gonzalo_Montiel_Argentina_v_Spain_19_July_2026-265.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "233937",
@@ -1081,9 +1082,8 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg/330px-Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "174466",
@@ -1094,8 +1094,9 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg/330px-Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "320760",
@@ -1166,9 +1167,8 @@
      "posCorta": "M",
      "edad": 27,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Alexis_Mac_Allister_Argentina_v_Spain_19_July_2026-162_%28cropped%29.jpg/330px-Alexis_Mac_Allister_Argentina_v_Spain_19_July_2026-162_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "285450",
@@ -1227,9 +1227,8 @@
      "posCorta": "F",
      "edad": 23,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Giuliano_Simeone_Argentina_v_Spain_19_July_2026-268.jpg/330px-Giuliano_Simeone_Argentina_v_Spain_19_July_2026-268.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "311743",
@@ -1258,6 +1257,27 @@
    ],
    "noticias": [
     {
+     "titulo": "USWNT clash headlines massive WWC tests for Philippines",
+     "resumen": "The Filipinas will face the United States, Sweden and Republic of Ireland in Group H of the FIFA Women's World Cup.",
+     "fecha": "2026-12-12T01:27:12Z",
+     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/dm_261211_Basketball_Presser_USWNT_clash_headlines_massive_WWC_tests_for_Philippines_20261212_NO_TARGE/dm_261211_Basketball_Presser_USWNT_clash_headlines_massive_WWC_tests_for_Philippines_20261212_NO_TARGE.jpg",
+     "link": "https://www.espn.com/video/clip/_/id/50756241/uswnt-clash-headlines-massive-wwc-tests-philippines"
+    },
+    {
+     "titulo": "AP sources: Netflix wins U.S. World Cup broadcast rights for 2030, 2034",
+     "resumen": "Netflix has won the U.S. rights to stream the 2030 and 2034 men's World Cups, three people with knowledge of the negotiations told The Associated Press on Friday.",
+     "fecha": "2026-12-11T18:28:06Z",
+     "imagen": "https://a.espncdn.com/photo/2026/0729/r1695066_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50752979/netflix-wins-us-world-cup-broadcast-rights-2030-2034-ap-sources"
+    },
+    {
+     "titulo": "FIFA cancels in-person The Best gala with online relaunch planned for 2027",
+     "resumen": "FIFA said there will be no in-person gala for the 2026 The Best awards ceremony with an online relaunch set for 2027.",
+     "fecha": "2026-12-11T17:21:21Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1210/r1758415_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50752626/fifa-cancels-best-gala-online-relaunch-dubai-2027"
+    },
+    {
      "titulo": "China, South Korea lead 8 Asian countries backing Infantino FIFA reelection",
      "resumen": "China and South Korea as well as six other Asian countries have publicly backed FIFA president Gianni Infantino for reelection.",
      "fecha": "2026-12-08T11:54:44Z",
@@ -1277,27 +1297,6 @@
      "fecha": "2026-12-02T08:13:24Z",
      "imagen": "https://a.espncdn.com/photo/2026/1125/r1750879_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/50586803/fifa-u17-world-cup-dylan-tombides-legacy-australia"
-    },
-    {
-     "titulo": "Messi tracker: Goals, assists, key moments in 2026",
-     "resumen": "ESPN provides game-by-game analysis of Lionel Messi's performances for Inter Miami and Argentina.",
-     "fecha": "2026-11-28T04:17:12Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1011/r1729118_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/47978642/lionel-messi-2026-tracker-inter-miami-argentina-games-goals-assists-stats"
-    },
-    {
-     "titulo": "Ronaldo on Harry Kane's 'deserved' Ballon d'Or: 'The No. 9 is back'",
-     "resumen": "Ronaldo has said that Harry Kane's Ballon d'Or was \"well deserved\" and that he was delighted to see a fellow No. 9 win the award.",
-     "fecha": "2026-11-27T10:57:21Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1127/r1751972_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50610076/ronaldo-harry-kane-ballon-dor-stick-football-disney+"
-    },
-    {
-     "titulo": "Infantino challenger Tashima wants term limits for FIFA president",
-     "resumen": "FIFA presidential candidate Kohzo Tashima blasted Gianni Infantino for seeking a fourth term.",
-     "fecha": "2026-11-25T13:59:05Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1015/r1731163_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50592349/infantino-challenger-tashima-term-limits-fifa-president"
     },
     {
      "titulo": "Mauricio Pochettino gets a winning send-off from USMNT",
@@ -1350,6 +1349,11 @@
     {
      "nombre": "MLS",
      "liga": "usa.1",
+     "ruta": "soccer"
+    },
+    {
+     "nombre": "Leagues Cup",
+     "liga": "concacaf.leagues.cup",
      "ruta": "soccer"
     }
    ],
@@ -1601,9 +1605,8 @@
      "posCorta": "D",
      "edad": 25,
      "pais": "Argentina",
-     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/15/Inter_Miami_CF_0-3_Orlando_City_SC_%2818_May_2025%29_134_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "231241",
@@ -1614,9 +1617,8 @@
      "posCorta": "D",
      "edad": 29,
      "pais": "Spain",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Sergio_Reguil%C3%B3n_2018.jpg/330px-Sergio_Reguil%C3%B3n_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "285473",
@@ -1627,9 +1629,8 @@
      "posCorta": "D",
      "edad": 27,
      "pais": "Argentina",
-     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/11/Facundo_Mura.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "402696",
@@ -1656,18 +1657,6 @@
      "lesionado": false
     },
     {
-     "id": "199032",
-     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
-     "nombre": "Santiago Morales",
-     "dorsal": "20",
-     "posicion": "Defender",
-     "posCorta": "D",
-     "edad": 25,
-     "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
-    },
-    {
      "id": "364401",
      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
      "nombre": "Tyler Hall",
@@ -1688,9 +1677,8 @@
      "posCorta": "D",
      "edad": 29,
      "pais": "Uruguay",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg/330px-Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "359239",
@@ -1738,9 +1726,8 @@
      "posCorta": "M",
      "edad": 34,
      "pais": "Brazil",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Casemiro_Brazil_V_Morocco_13_June_2026-76_%28cropped%29.jpg/330px-Casemiro_Brazil_V_Morocco_13_June_2026-76_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "174466",
@@ -1751,8 +1738,9 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg/330px-Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "315594",
@@ -1763,9 +1751,20 @@
      "posCorta": "M",
      "edad": 23,
      "pais": "Venezuela",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Telasco_Segovia_NE_Revolution_Inter_Miami_7.9.25-017_%28cropped%29.jpg/330px-Telasco_Segovia_NE_Revolution_Inter_Miami_7.9.25-017_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
+    },
+    {
+     "id": "199032",
+     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+     "nombre": "Santiago Morales",
+     "dorsal": "20",
+     "posicion": "Midfielder",
+     "posCorta": "M",
+     "edad": 19,
+     "pais": "USA",
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "290715",
@@ -1950,6 +1949,20 @@
    ],
    "noticias": [
     {
+     "titulo": "U.S. teen Sullivan 'blown away' by Man City star Cherki's endorsement",
+     "resumen": "U.S. men's national team attacker Cavan Sullivan said getting his goal celebration noticed by Manchester City's Rayan Cherki \"sort of blew my mind.\"",
+     "fecha": "2026-12-11T21:36:05Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1211/r1758807_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50754657/cavan-sullivan-usa-soccer-man-city-rayan-cherki"
+    },
+    {
+     "titulo": "World Cup winner Hugo Lloris retires from soccer after 3 seasons with LAFC",
+     "resumen": "Goalkeeper Hugo Lloris has announced his retirement from football at age 39 after a 21-year career.",
+     "fecha": "2026-12-11T20:48:48Z",
+     "imagen": "https://a.espncdn.com/photo/2025/1204/r1584904_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50753414/world-cup-winner-hugo-lloris-retires-3-seasons-lafc"
+    },
+    {
      "titulo": "Inter Miami still in negotiations with Luis Suárez over new deal for 2027",
      "resumen": "Inter Miami CF remains in negotiations with Luis Suarez over a contract extension after his current deal expired following the end of the 2026 MLS playoffs.",
      "fecha": "2026-12-11T01:03:50Z",
@@ -1976,20 +1989,6 @@
      "fecha": "2026-12-09T19:58:29Z",
      "imagen": "https://a.espncdn.com/photo/2025/1212/r1588335_2_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/50733724/wilfried-nancy-new-challenge-lafc-celtic"
-    },
-    {
-     "titulo": "Philadelphia makes Ryan Richter permanent coach after historic late-season surge",
-     "resumen": "Ryan Richter has been named the head coach of the Philadelphia Union, the club announced Wednesday.",
-     "fecha": "2026-12-09T19:09:27Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1209/r1757788_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50733550/philadelphia-union-head-coach-ryan-richter"
-    },
-    {
-     "titulo": "Lionel Messi has his own Barbie: Inter Miami star joins Kenbassador Collection",
-     "resumen": "You've watched Lionel Messi for years, but now you can bring him home with you in a brand-new way: as a Barbie doll.",
-     "fecha": "2026-12-09T08:34:57Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1208/r1757367_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50724347/lionel-messi-barbie-kenbassador"
     },
     {
      "titulo": "St. Louis GK Bürki stretchered off after collision in Open Cup final",
@@ -2634,6 +2633,20 @@
    "plantel": null,
    "noticias": [
     {
+     "titulo": "FIA awards 2026: How to watch, full schedule and who will be there",
+     "resumen": "The FIA awards have arrived, meaning Formula 1 world champion Kimi Antonelli won't have to wait any longer to get his hands on the iconic trophy.",
+     "fecha": "2026-12-11T22:31:59Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1101/r1739806_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/f1/story/_/id/50754332/fia-awards-2026-kimi-antonelli-schedule-where"
+    },
+    {
+     "titulo": "Way-too-early predictions for F1 2027: Ferrari will go winless, Russell revival",
+     "resumen": "The 2026 F1 season just ended five days ago, but we're already beginning looking to 2027 by making our way-too-early predictions for next year.",
+     "fecha": "2026-12-11T15:24:32Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1210/r1758219_2_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/racing/f1/story/_/id/50742705/early-f1-2027-predictions"
+    },
+    {
      "titulo": "Mercedes' Wolff 'not confident' 2027 F1 season will be easier to win",
      "resumen": "Mercedes Formula 1 Team Principal is \"looking forward to the opportunity\" to win trophies in the 2027 season.",
      "fecha": "2026-12-11T09:17:41Z",
@@ -2655,25 +2668,11 @@
      "link": "https://www.espn.com/video/clip/_/id/50733371/verstappen-gets-wheel-24-hours-daytona-challenger-days-f1-finale"
     },
     {
-     "titulo": "F1 2026 driver grades: Kimi Antonelli earns A+, but where does George Russell rank?",
-     "resumen": "Who impressed, who fell short of expectations and who has the most to prove in 2027? ESPN's F1 writers deliver their verdicts on the 2026 season.",
-     "fecha": "2026-12-09T09:25:25Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1208/r1757180_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/50685267/formula-1-2026-driver-grades"
-    },
-    {
      "titulo": "McLaren seeking to overturn Lando Norris' pivotal five-second penalty in Abu Dhabi",
      "resumen": "McLaren is attempting to overturn the stewards' decision that cost the team third place in the constructors' championship at last weekend's season-ending Abu Dhabi Grand Prix",
      "fecha": "2026-12-08T22:25:32Z",
      "imagen": "https://a.espncdn.com/photo/2026/1206/r1756283_1296x729_16-9.jpg",
      "link": "https://www.espn.com/f1/story/_/id/50725388/mclaren-lando-norris-f1-abu-dhabi-grand-prix"
-    },
-    {
-     "titulo": "Lewis Hamilton after Elon Musk 'hypocrite' comments: I'll keep 'speaking up'",
-     "resumen": "Lewis Hamilton has responded to criticism from Elon Musk over his comments on wealth inequality and child hunger.",
-     "fecha": "2026-12-08T19:08:50Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1208/r1757320_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/50723366/lewis-hamilton-elon-musk-f1"
     }
    ],
    "resultados": null,
