@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T07:42:19.488Z",
+ "actualizado": "2026-12-13T00:04:08.009Z",
  "timezone": "America/Argentina/Buenos_Aires",
  "feeds": [
   {
@@ -71,7 +71,7 @@
    "color": "#ffb300",
    "ruta": "mma",
    "liga": "ufc",
-   "total": 10,
+   "total": 11,
    "proximos": 7
   }
  ],
@@ -564,7 +564,7 @@
    "feedLabel": "UFC",
    "sport": "ufc",
    "emoji": "🥊",
-   "titulo": "UFC Fight Night: Bonfim vs. Brady",
+   "titulo": "UFC Fight Night: Brady vs. Bonfim",
    "inicio": "2027-01-23T22:00Z",
    "horaConfirmada": true,
    "competicion": "Ultimate Fighting Championship",
@@ -631,7 +631,7 @@
    "sport": "ufc",
    "emoji": "🥊",
    "titulo": "UFC Fight Night: Pyfer vs. Nickal",
-   "inicio": "2027-02-13T20:00Z",
+   "inicio": "2027-02-13T22:00Z",
    "horaConfirmada": true,
    "competicion": "Ultimate Fighting Championship",
    "sede": "Rocket Arena",
@@ -679,6 +679,28 @@
    "horaConfirmada": true,
    "competicion": "Ultimate Fighting Championship",
    "sede": "Kia Center",
+   "local": null,
+   "visitante": null,
+   "logoLocal": null,
+   "logoVisitante": null,
+   "finalizado": false,
+   "marcador": null
+  },
+  {
+   "id": "espn-600063620",
+   "miLado": null,
+   "idEspn": "600063620",
+   "liga": "ufc",
+   "ruta": "mma",
+   "feedId": "ufc",
+   "feedLabel": "UFC",
+   "sport": "ufc",
+   "emoji": "🥊",
+   "titulo": "UFC Fight Night: Vegas",
+   "inicio": "2027-02-27T22:00Z",
+   "horaConfirmada": true,
+   "competicion": "Ultimate Fighting Championship",
+   "sede": "",
    "local": null,
    "visitante": null,
    "logoLocal": null,
