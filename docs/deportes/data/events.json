@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T00:04:08.009Z",
+ "actualizado": "2026-12-13T13:24:30.060Z",
  "timezone": "America/Argentina/Buenos_Aires",
  "feeds": [
   {
@@ -71,8 +71,8 @@
    "color": "#ffb300",
    "ruta": "mma",
    "liga": "ufc",
-   "total": 11,
-   "proximos": 7
+   "total": 12,
+   "proximos": 8
   }
  ],
  "eventos": [
@@ -529,7 +529,7 @@
    "visitante": null,
    "logoLocal": null,
    "logoVisitante": null,
-   "finalizado": false,
+   "finalizado": true,
    "marcador": null
   },
   {
@@ -587,7 +587,7 @@
    "sport": "ufc",
    "emoji": "🥊",
    "titulo": "UFC 336: Van vs. Kape",
-   "inicio": "2027-01-30T23:00Z",
+   "inicio": "2027-01-30T21:00Z",
    "horaConfirmada": true,
    "competicion": "Ultimate Fighting Championship",
    "sede": "Scotiabank Arena",
@@ -674,7 +674,7 @@
    "feedLabel": "UFC",
    "sport": "ufc",
    "emoji": "🥊",
-   "titulo": "UFC 337",
+   "titulo": "UFC 337: Strickland vs. Imavov 2",
    "inicio": "2027-02-20T22:00Z",
    "horaConfirmada": true,
    "competicion": "Ultimate Fighting Championship",
@@ -700,7 +700,7 @@
    "inicio": "2027-02-27T22:00Z",
    "horaConfirmada": true,
    "competicion": "Ultimate Fighting Championship",
-   "sede": "",
+   "sede": "Meta APEX",
    "local": null,
    "visitante": null,
    "logoLocal": null,
@@ -815,6 +815,28 @@
    "visitante": "Inter Miami CF",
    "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/182.png",
    "logoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/20232.png",
+   "finalizado": false,
+   "marcador": null
+  },
+  {
+   "id": "espn-600063640",
+   "miLado": null,
+   "idEspn": "600063640",
+   "liga": "ufc",
+   "ruta": "mma",
+   "feedId": "ufc",
+   "feedLabel": "UFC",
+   "sport": "ufc",
+   "emoji": "🥊",
+   "titulo": "UFC Fight Night: Japan",
+   "inicio": "2027-03-27T12:00Z",
+   "horaConfirmada": true,
+   "competicion": "Ultimate Fighting Championship",
+   "sede": "IG Arena",
+   "local": null,
+   "visitante": null,
+   "logoLocal": null,
+   "logoVisitante": null,
    "finalizado": false,
    "marcador": null
   },
