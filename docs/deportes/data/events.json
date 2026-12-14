@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T05:03:04.438Z",
+ "actualizado": "2026-12-14T22:32:58.461Z",
  "timezone": "America/Argentina/Buenos_Aires",
  "feeds": [
   {
@@ -11,7 +11,7 @@
    "color": "#f2c400",
    "ruta": "soccer",
    "liga": "arg.1",
-   "total": 6,
+   "total": 5,
    "proximos": 0
   },
   {
@@ -71,55 +71,11 @@
    "color": "#ffb300",
    "ruta": "mma",
    "liga": "ufc",
-   "total": 12,
+   "total": 11,
    "proximos": 8
   }
  ],
  "eventos": [
-  {
-   "id": "espn-401926286",
-   "miLado": "visitante",
-   "idEspn": "401926286",
-   "liga": "arg.copa",
-   "ruta": "soccer",
-   "feedId": "boca",
-   "feedLabel": "Boca Juniors",
-   "sport": "futbol",
-   "emoji": "⚽",
-   "titulo": "Banfield vs Boca Juniors",
-   "inicio": "2026-11-14T22:00Z",
-   "horaConfirmada": true,
-   "competicion": "Copa Argentina",
-   "sede": "Malvinas Argentinas (Mendoza)",
-   "local": "Banfield",
-   "visitante": "Boca Juniors",
-   "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/235.png",
-   "logoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
-   "finalizado": true,
-   "marcador": "0 - 3"
-  },
-  {
-   "id": "espn-600061400",
-   "miLado": null,
-   "idEspn": "600061400",
-   "liga": "ufc",
-   "ruta": "mma",
-   "feedId": "ufc",
-   "feedLabel": "UFC",
-   "sport": "ufc",
-   "emoji": "🥊",
-   "titulo": "UFC 334: Gane vs. Hokit",
-   "inicio": "2026-11-14T22:00Z",
-   "horaConfirmada": true,
-   "competicion": "Ultimate Fighting Championship",
-   "sede": "Madison Square Garden",
-   "local": null,
-   "visitante": null,
-   "logoLocal": null,
-   "logoVisitante": null,
-   "finalizado": true,
-   "marcador": null
-  },
   {
    "id": "espn-401930895",
    "miLado": "local",
