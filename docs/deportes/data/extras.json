@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T13:24:30.060Z",
+ "actualizado": "2026-12-14T05:03:04.438Z",
  "feeds": {
   "boca": {
    "compitiendo": [
@@ -243,8 +243,9 @@
      "posCorta": "G",
      "edad": 38,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Agustin-Marchesin.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "335580",
@@ -945,9 +946,8 @@
      "posCorta": "G",
      "edad": 32,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Juan_Musso_Argentina_v_Spain_19_July_2026-261.jpg/330px-Juan_Musso_Argentina_v_Spain_19_July_2026-261.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "167192",
@@ -970,9 +970,8 @@
      "posCorta": "G",
      "edad": 34,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Emiliano_Martinez_Argentina_v_Egypt_7_July_2026-093_%28cropped%29.jpg/330px-Emiliano_Martinez_Argentina_v_Egypt_7_July_2026-093_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "233945",
@@ -1031,9 +1030,8 @@
      "posCorta": "D",
      "edad": 28,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg/330px-Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "119289",
@@ -1044,9 +1042,8 @@
      "posCorta": "D",
      "edad": 38,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Nicolas_Otamendi_Argentina_v_Spain_19_July_2026-059_%28cropped%29.jpg/330px-Nicolas_Otamendi_Argentina_v_Spain_19_July_2026-059_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "249663",
@@ -1093,8 +1090,9 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg/330px-Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "320760",
@@ -1105,8 +1103,9 @@
      "posCorta": "M",
      "edad": 22,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Valentin_Barco_Argentina_v_Spain_19_July_2026-027.jpg/330px-Valentin_Barco_Argentina_v_Spain_19_July_2026-027.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "207343",
@@ -1153,8 +1152,9 @@
      "posCorta": "M",
      "edad": 22,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Nico_Paz_Argentina_v_Spain_19_July_2026-057.jpg/330px-Nico_Paz_Argentina_v_Spain_19_July_2026-057.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "249299",
@@ -1256,6 +1256,34 @@
    ],
    "noticias": [
     {
+     "titulo": "Interim USMNT coach Steve Cherundolo picks up where Mauricio Pochettino left off",
+     "resumen": "The USMNT's transition from Mauricio Pochettino to interim coach Steve Cherundolo has been effortlessly smooth, which puts the former LAFC boss firmly in the frame for the permanent job.",
+     "fecha": "2026-12-14T02:04:35Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1214/r1759737_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50776308/usmnt-jamaica-win-cherundolo-picks-pochettino-left-off"
+    },
+    {
+     "titulo": "U.S. stars Sullivan, Hall rave about Cherundolo in first game of post-Poch era",
+     "resumen": "Rising United States stars Julian Hall and Cavan Sullivan raved about interim coach Steve Cherundolo after a 4-0 win over Jamaica on Sunday.",
+     "fecha": "2026-12-14T01:28:30Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1214/r1759701_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50774340/usmnt-sullivan-hall-cherundolo-pochettino"
+    },
+    {
+     "titulo": "Sullivan scores twice as U.S. wins first game since Pochettino exit",
+     "resumen": "Cavan Sullivan scored a pair of goals to lead the United States to a 4-0 friendly win over Jamaica in Fort Lauderdale, Florida, on Sunday, its first game since the departure of manager Mauricio Pochettino.",
+     "fecha": "2026-12-13T23:56:40Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1213/r1759627_1296x729_16-9.jpg",
+     "link": "http://www.espn.com/soccer/report/_/gameId/401930977"
+    },
+    {
+     "titulo": "USMNT player ratings: Cavan Sullivan gets 9 as USA's next gen thumps Jamaica",
+     "resumen": "Cavan Sullivan was the star of the show as a youthful USMNT made light work of Jamaica in Fort Lauderdale on Sunday.",
+     "fecha": "2026-12-13T23:19:54Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1213/r1759631_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50773742/usmnt-player-ratings-sullivan-jamaica-next-generation"
+    },
+    {
      "titulo": "USWNT clash headlines massive WWC tests for Philippines",
      "resumen": "The Filipinas will face the United States, Sweden and Republic of Ireland in Group H of the FIFA Women's World Cup.",
      "fecha": "2026-12-12T01:27:12Z",
@@ -1310,34 +1338,6 @@
      "fecha": "2026-11-18T01:26:12Z",
      "imagen": "https://a.espncdn.com/photo/2026/1118/r1747368_1296x729_16-9.jpg",
      "link": "http://www.espn.com/soccer/report/_/gameId/401930895"
-    },
-    {
-     "titulo": "Jordan deliver the Socceroos a much-needed wake-up call",
-     "resumen": "Australia's loss to Jordan will probably emphasise the importance of soul-searching and reflection more than a win would have, spurring an honest appraisal of where the side presently is, where it needs to be, and how it can get there.",
-     "fecha": "2026-11-17T22:55:33Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1117/r1747284_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50513588/jordan-deliver-socceroos-much-needed-wake-call"
-    },
-    {
-     "titulo": "Socceroos suffer loss, now wait for Popovic decision",
-     "resumen": "If this is to be goodbye, it was not a good one, with Tony Popovic's Socceroos deservedly beaten 2-0 in Qatar by a Jordanian side that had not previously won in 2026 but were hungrier and sharper.",
-     "fecha": "2026-11-17T19:42:58Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1117/r1747203_1296x729_16-9.jpg",
-     "link": "http://www.espn.com/soccer/report/_/gameId/401919974"
-    },
-    {
-     "titulo": "Vinícius Júnior hits hat trick as Brazil beat Singapore 7-0",
-     "resumen": "Vinícius Júnior scored a first-half hat trick on Tuesday as Brazil thrashed Singapore 7-0 in its final game of 2026.",
-     "fecha": "2026-11-17T15:08:10Z",
-     "imagen": null,
-     "link": "http://www.espn.com/soccer/report/_/gameId/401916335"
-    },
-    {
-     "titulo": "Football Australia: No cost blowout associated with Jordan fixture relocation",
-     "resumen": "Football Australia chief executive Martin Kugeler has told ESPN the federation won't face a cost blowout after the Socceroos friendly with Jordan was moved from Amman to Doha in Qatar.",
-     "fecha": "2026-11-15T07:10:24Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1115/r1746023_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50488423/football-australia-says-no-cost-blowout-associated-socceroos-jordan-fixture-relocation"
     }
    ],
    "resultados": null,
@@ -1579,8 +1579,9 @@
      "posCorta": "G",
      "edad": 24,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg/330px-Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "231059",
@@ -1603,8 +1604,9 @@
      "posCorta": "D",
      "edad": 25,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/15/Inter_Miami_CF_0-3_Orlando_City_SC_%2818_May_2025%29_134_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "231241",
@@ -1615,8 +1617,9 @@
      "posCorta": "D",
      "edad": 29,
      "pais": "Spain",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Sergio_Reguil%C3%B3n_2018.jpg/330px-Sergio_Reguil%C3%B3n_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "285473",
@@ -1627,8 +1630,9 @@
      "posCorta": "D",
      "edad": 27,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/11/Facundo_Mura.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "402696",
@@ -1675,8 +1679,9 @@
      "posCorta": "D",
      "edad": 29,
      "pais": "Uruguay",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg/330px-Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "359239",
@@ -1687,8 +1692,9 @@
      "posCorta": "D",
      "edad": 21,
      "pais": "Dominican Republic",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg/330px-Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "401415",
@@ -1735,8 +1741,9 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg/330px-Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "315594",
@@ -1945,6 +1952,20 @@
    ],
    "noticias": [
     {
+     "titulo": "U.S. legend Ream retires from game as 'dream comes to an end'",
+     "resumen": "Tim Ream announced his retirement from professional soccer on Sunday, posting on social media that today \"is the day the dream comes to an end.\"",
+     "fecha": "2026-12-14T02:06:19Z",
+     "imagen": "https://a.espncdn.com/photo/2024/0903/r1381576_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50776080/united-states-legend-tim-ream-retires"
+    },
+    {
+     "titulo": "Bürki slams Whitecaps turf field after loss: 'Not worth playing a final on'",
+     "resumen": "St. Louis City goalkeeper Roman Bürki said the artificial turf at BC Place isn't worth playing on following a 2-0 loss to the Vancouver Whitecaps in the Western Conference final on Saturday night.",
+     "fecha": "2026-12-13T20:47:33Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1213/r1759530_1024x576_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50771931/burki-whitecaps-turf-field-loss-st-louis"
+    },
+    {
      "titulo": "Conference final talking points: Vancouver, New England on verge of first MLS Cup",
      "resumen": "The last two standing in the MLS Cup playoffs have never lifted the trophy before. How did they get this far? ESPN looks back at the conference finals.",
      "fecha": "2026-12-13T13:03:41Z",
@@ -1959,13 +1980,6 @@
      "link": "https://www.espn.com/soccer/story/_/id/50388883/every-eliminated-mls-team-worked-didnt-2026-needs-improving-2027"
     },
     {
-     "titulo": "White fires Vancouver Whitecaps back to MLS Cup final, to take on New England",
-     "resumen": "One year on from losing to Lionel Messi and Inter Miami, the Vancouver Whitecaps will return to the MLS Cup final after beating St. Louis City.",
-     "fecha": "2026-12-13T05:08:13Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1213/r1759312_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50766182/vancouver-whitecaps-st-louis-city-mls-western-conference-final"
-    },
-    {
      "titulo": "Vancouver Whitecaps vs. St. Louis CITY SC - Game Highlights",
      "resumen": "Watch the Game Highlights from Vancouver Whitecaps vs. St. Louis CITY SC, 12/12/2026",
      "fecha": "2026-12-13T04:28:50Z",
@@ -1978,13 +1992,6 @@
      "fecha": "2026-12-13T04:27:04Z",
      "imagen": "https://a.espncdn.com/photo/2026/1213/r1759267_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/50765445/new-england-revolution-charlotte-fc-mls-eastern-conference-final"
-    },
-    {
-     "titulo": "New England Revolution vs. Charlotte FC - Game Highlights",
-     "resumen": "Watch the Game Highlights from New England Revolution vs. Charlotte FC, 12/12/2026",
-     "fecha": "2026-12-13T01:48:26Z",
-     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/2b7244e8-552e-428c-b273-cdc7778ebf18/2b7244e8-552e-428c-b273-cdc7778ebf18.jpg",
-     "link": "https://www.espn.com/video/clip/_/id/50765840/new-england-revolution-vs-charlotte-fc-game-highlights"
     },
     {
      "titulo": "St. Louis GK Bürki stretchered off after collision in Open Cup final",
@@ -2629,6 +2636,13 @@
    "plantel": null,
    "noticias": [
     {
+     "titulo": "Aston Martin terminate sponsorship deal with Israel-linked defence firm Ondas",
+     "resumen": "Aston Martin's Formula 1 team has terminated its sponsorship deal with U.S. defence technology company Ondas less than a month after announcing the partnership.",
+     "fecha": "2026-12-13T19:45:48Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1213/r1759507_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/f1/story/_/id/50771320/aston-martin-ondas-israel"
+    },
+    {
      "titulo": "Kimi Antonelli finally collects F1 title trophy as Max Verstappen misses FIA gala",
      "resumen": "Kimi Antonelli has collected his first Formula 1 world championship trophy at an FIA gala event in Shanghai, China, with four-time champion Max Verstappen absent from the ceremony.",
      "fecha": "2026-12-12T15:16:50Z",
@@ -2662,13 +2676,6 @@
      "fecha": "2026-12-11T09:17:41Z",
      "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/dm_261211_Mercedes_Wolff_not_confident_2027_F1_season_will_be_easier_to_win/dm_261211_Mercedes_Wolff_not_confident_2027_F1_season_will_be_easier_to_win.jpg",
      "link": "https://www.espn.com/video/clip/_/id/50750185/mercedes-wolff-not-confident-2027-f1-season-easier-win"
-    },
-    {
-     "titulo": "F1 2026 predictions revisited: Ferrari, Verstappen, Russell and what we got wrong",
-     "resumen": "Formula 1's 2026 season has come to an end, so ESPN has revisited bold predictions made at the start of the year.",
-     "fecha": "2026-12-10T10:46:40Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1128/r1752369_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/50730244/bold-predictions-formula-1-2026-revisited"
     }
    ],
    "resultados": null,
@@ -2686,23 +2693,23 @@
    "plantel": null,
    "noticias": [
     {
-     "titulo": "Alex Pereira KO's Sergei Pavlovich at UFC 335, back in heavyweight title hunt",
-     "resumen": "Alex Pereira put himself back in the heavyweight title picture with a devastating second-round knockout of Sergei Pavlovich at UFC 335 on Saturday night.",
-     "fecha": "2026-12-13T12:13:38Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1213/r1759319_600x400_3-2.jpg",
-     "link": "https://www.espn.com/mma/story/_/id/50767243/alex-pereira-brutally-knocks-sergei-pavlovich-ufc-335"
+     "titulo": "Ciryl Gane to become first active UFC champion to compete in RAF",
+     "resumen": "Ciryl Gane will become the first active UFC champion to compete in an RAF match when he debuts against Cain Velasquez in February.",
+     "fecha": "2026-12-14T01:57:03Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1115/r1746325_2_600x400_3-2.jpg",
+     "link": "https://www.espn.com/mma/story/_/id/50776311/ciryl-gane-first-active-ufc-champion-compete-raf"
     },
     {
      "titulo": "Diego Lopes wins BMF title with first-round KO of Charles Oliveira at UFC 335",
-     "resumen": "Diego Lopes needed just 58 seconds to finish Charles Oliveira in brutal fashion Saturday night in their BMF title fight at UFC 335.",
-     "fecha": "2026-12-13T12:13:23Z",
+     "resumen": "Diego Lopes needed just 58 seconds to finish Charles Oliveira in brutal fashion in their BMF title fight at UFC 335.",
+     "fecha": "2026-12-13T18:16:43Z",
      "imagen": "https://a.espncdn.com/photo/2026/1213/r1759322_600x400_3-2.jpg",
      "link": "https://www.espn.com/mma/story/_/id/50767424/diego-lopes-wins-bmf-title-ko-charles-oliveira-ufc-335"
     },
     {
      "titulo": "UFC 335: Pereira is reinvigorating heavyweight; Lopes is a man on the move",
      "resumen": "Alex Pereira is leading a division's resurgence, and Diego Lopes can shine in more than one weight class.",
-     "fecha": "2026-12-13T11:38:15Z",
+     "fecha": "2026-12-13T14:28:31Z",
      "imagen": "https://a.espncdn.com/photo/2026/1213/r1759327_2_608x342_16-9.jpg",
      "link": "https://www.espn.com/mma/story/_/id/50767993/ufc-335-takeaways-alex-pereira-diego-lopes"
     },
