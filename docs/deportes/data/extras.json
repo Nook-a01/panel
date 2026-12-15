@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T22:32:58.461Z",
+ "actualizado": "2026-12-15T16:46:35.329Z",
  "feeds": {
   "boca": {
    "compitiendo": [
@@ -423,8 +423,9 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg/330px-Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "152706",
@@ -1032,9 +1033,8 @@
      "posCorta": "D",
      "edad": 28,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg/330px-Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "119289",
@@ -1082,8 +1082,9 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg/330px-Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "174466",
@@ -1094,8 +1095,9 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg/330px-Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "320760",
@@ -1106,8 +1108,9 @@
      "posCorta": "M",
      "edad": 22,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Valentin_Barco_Argentina_v_Spain_19_July_2026-027.jpg/330px-Valentin_Barco_Argentina_v_Spain_19_July_2026-027.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "207343",
@@ -1154,8 +1157,9 @@
      "posCorta": "M",
      "edad": 22,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Nico_Paz_Argentina_v_Spain_19_July_2026-057.jpg/330px-Nico_Paz_Argentina_v_Spain_19_July_2026-057.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "249299",
@@ -1178,9 +1182,8 @@
      "posCorta": "M",
      "edad": 25,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Enzo_Fernandez_Argentina_v_Spain_19_July_2026-161_%28cropped%29.jpg/330px-Enzo_Fernandez_Argentina_v_Spain_19_July_2026-161_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "277206",
@@ -1259,6 +1262,13 @@
    ],
    "noticias": [
     {
+     "titulo": "European football chiefs to ask FIFA to introduce minimum rest periods for players",
+     "resumen": "European football leaders will be asking FIFA to introduce minimum rest periods for players in order to protect their workload after international competitions like the World Cup have grown over the last decade.",
+     "fecha": "2026-12-15T14:15:29Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1215/r1760291_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50789092/fifpro-europe-players-rest-welfare-football"
+    },
+    {
      "titulo": "Former FIFA, NBA execs, Real Madrid external advisor unite to fight stadium decay in Africa",
      "resumen": "A new 29-member African Collaborations Group (ACG) advisory board is engaging African governments to ensure sporting facilities do not go to waste.",
      "fecha": "2026-12-14T10:27:58Z",
@@ -1292,13 +1302,6 @@
      "fecha": "2026-12-13T23:19:54Z",
      "imagen": "https://a.espncdn.com/photo/2026/1213/r1759631_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/50773742/usmnt-player-ratings-sullivan-jamaica-next-generation"
-    },
-    {
-     "titulo": "USWNT clash headlines massive WWC tests for Philippines",
-     "resumen": "The Filipinas will face the United States, Sweden and Republic of Ireland in Group H of the FIFA Women's World Cup.",
-     "fecha": "2026-12-12T01:27:12Z",
-     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/dm_261211_Basketball_Presser_USWNT_clash_headlines_massive_WWC_tests_for_Philippines_20261212_NO_TARGE/dm_261211_Basketball_Presser_USWNT_clash_headlines_massive_WWC_tests_for_Philippines_20261212_NO_TARGE.jpg",
-     "link": "https://www.espn.com/video/clip/_/id/50756241/uswnt-clash-headlines-massive-wwc-tests-philippines"
     },
     {
      "titulo": "AP sources: Netflix wins U.S. World Cup broadcast rights for 2030, 2034",
@@ -1682,8 +1685,9 @@
      "posCorta": "D",
      "edad": 29,
      "pais": "Uruguay",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg/330px-Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "359239",
@@ -1731,9 +1735,8 @@
      "posCorta": "M",
      "edad": 34,
      "pais": "Brazil",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Casemiro_Brazil_V_Morocco_13_June_2026-76_%28cropped%29.jpg/330px-Casemiro_Brazil_V_Morocco_13_June_2026-76_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "174466",
@@ -1744,8 +1747,9 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg/330px-Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "315594",
@@ -1756,9 +1760,8 @@
      "posCorta": "M",
      "edad": 23,
      "pais": "Venezuela",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Telasco_Segovia_NE_Revolution_Inter_Miami_7.9.25-017_%28cropped%29.jpg/330px-Telasco_Segovia_NE_Revolution_Inter_Miami_7.9.25-017_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "199032",
@@ -1889,9 +1892,8 @@
      "posCorta": "F",
      "edad": 27,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Tadeo_Allende_NE_Revolution_Inter_Miami_7.9.25-059_%28cropped%29.jpg/330px-Tadeo_Allende_NE_Revolution_Inter_Miami_7.9.25-059_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "387661",
@@ -1956,6 +1958,27 @@
    ],
    "noticias": [
     {
+     "titulo": "Lionel Messi had every reason to slump in 2026. Instead, he had another MVP year",
+     "resumen": "After the death of his father, a midseason World Cup and several coaching changes, Lionel Messi's MVP season demonstrates just how special he is.",
+     "fecha": "2026-12-15T16:29:21Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1215/r1760331_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50789675/lionel-messi-mls-mvp"
+    },
+    {
+     "titulo": "Toronto FC hires Priske after missing MLS playoffs for last six seasons",
+     "resumen": "Toronto FC has hired Brian Priske as the club's next manager.",
+     "fecha": "2026-12-15T15:49:46Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1215/r1760227_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50787463/toronto-fc-brian-priske-mls"
+    },
+    {
+     "titulo": "Messi sends 'big hug and thank you' after winning 3rd straight MVP award",
+     "resumen": "Inter Miami CF star Lionel Messi was named MLS MVP for 2026 on Tuesday, becoming the first player in league history to win the award in three consecutive seasons.",
+     "fecha": "2026-12-15T15:13:21Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1019/r1733003_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50783420/inter-miami-lionel-messi-mls-mvp"
+    },
+    {
      "titulo": "Garber optimistic Whitecaps stay in Vancouver; Sacramento still viable",
      "resumen": "MLS commissioner Don Garber said he's cautiously optimistic the Vancouver Whitecaps will find a solution to stay in their current market, while maintaining Sacramento is still a viable city.",
      "fecha": "2026-12-14T21:42:44Z",
@@ -1975,27 +1998,6 @@
      "fecha": "2026-12-13T20:47:33Z",
      "imagen": "https://a.espncdn.com/photo/2026/1213/r1759530_1024x576_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/50771931/burki-whitecaps-turf-field-loss-st-louis"
-    },
-    {
-     "titulo": "Conference final talking points: Vancouver, New England on verge of first MLS Cup",
-     "resumen": "The last two standing in the MLS Cup playoffs have never lifted the trophy before. How did they get this far? ESPN looks back at the conference finals.",
-     "fecha": "2026-12-13T13:03:41Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1213/r1759312_1296x1296_1-1.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50768970/mls-conference-finals-mls-cup-vancouver-new-england"
-    },
-    {
-     "titulo": "Every eliminated MLS team: What worked and what didn't in 2026, what needs improving in 2027?",
-     "resumen": "After every team in MLS is eliminated from postseason contention, ESPN details the best and worst of their seasons, and their priorities for 2027.",
-     "fecha": "2026-12-13T12:39:44Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1207/r1756895_2_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50388883/every-eliminated-mls-team-worked-didnt-2026-needs-improving-2027"
-    },
-    {
-     "titulo": "New England Revolution beat Charlotte FC to reach 6th MLS Cup, seeks 1st title",
-     "resumen": "The New England Revolution earned themselves a sixth chance at a first MLS Cup title after beating Charlotte FC 2-0 on Saturday in the Eastern Conference Final.",
-     "fecha": "2026-12-13T04:27:04Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1213/r1759267_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50765445/new-england-revolution-charlotte-fc-mls-eastern-conference-final"
     },
     {
      "titulo": "St. Louis GK Bürki stretchered off after collision in Open Cup final",
@@ -2140,10 +2142,9 @@
       "color": "#00327D",
       "numero": "3",
       "driverId": "max_verstappen",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Max_Verstappen_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk%2C_Melbourne_%28028A7659%29_-_cropped.jpg/330px-Max_Verstappen_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk%2C_Melbourne_%28028A7659%29_-_cropped.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/4665.png",
       "logo": null,
-      "mio": false,
-      "fotoDeWiki": true
+      "mio": false
      },
      {
       "pos": 3,
@@ -2157,7 +2158,7 @@
       "color": "#00D2BE",
       "numero": "63",
       "driverId": "russell",
-      "foto": null,
+      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/5503.png",
       "logo": null,
       "mio": false
      },
@@ -2173,7 +2174,7 @@
       "color": "#FF8700",
       "numero": "1",
       "driverId": "norris",
-      "foto": null,
+      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/5579.png",
       "logo": null,
       "mio": false
      },
@@ -2189,10 +2190,9 @@
       "color": "#DC0000",
       "numero": "44",
       "driverId": "hamilton",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg/330px-Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/868.png",
       "logo": null,
-      "mio": false,
-      "fotoDeWiki": true
+      "mio": false
      },
      {
       "pos": 6,
@@ -2206,7 +2206,7 @@
       "color": "#DC0000",
       "numero": "16",
       "driverId": "leclerc",
-      "foto": null,
+      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/5498.png",
       "logo": null,
       "mio": false
      },
@@ -2222,9 +2222,10 @@
       "color": "#FF8700",
       "numero": "81",
       "driverId": "piastri",
-      "foto": null,
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/2026_Chinese_GP_-_Oscar_Piastri_%28cropped%29.jpg/330px-2026_Chinese_GP_-_Oscar_Piastri_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "logo": null,
-      "mio": false
+      "mio": false,
+      "fotoDeWiki": true
      },
      {
       "pos": 8,
@@ -2238,9 +2239,10 @@
       "color": "#00327D",
       "numero": "6",
       "driverId": "hadjar",
-      "foto": null,
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Isack_Hadjar_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8749%29_%28cropped%29.jpg/330px-Isack_Hadjar_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8749%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "logo": null,
-      "mio": false
+      "mio": false,
+      "fotoDeWiki": true
      },
      {
       "pos": 9,
@@ -2254,9 +2256,10 @@
       "color": "#6692FF",
       "numero": "30",
       "driverId": "lawson",
-      "foto": null,
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Liam_Lawson_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk%2C_Melbourne_%28028A7795%29.jpg/330px-Liam_Lawson_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk%2C_Melbourne_%28028A7795%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "logo": null,
-      "mio": false
+      "mio": false,
+      "fotoDeWiki": true
      },
      {
       "pos": 10,
@@ -2270,10 +2273,9 @@
       "color": "#FFF500",
       "numero": "10",
       "driverId": "gasly",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/2022_French_Grand_Prix_%2852279065728%29_%28cropped%29.png/330px-2022_French_Grand_Prix_%2852279065728%29_%28cropped%29.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/5501.png",
       "logo": null,
-      "mio": false,
-      "fotoDeWiki": true
+      "mio": false
      },
      {
       "pos": 11,
@@ -2303,9 +2305,10 @@
       "color": "#FFF500",
       "numero": "43",
       "driverId": "colapinto",
-      "foto": null,
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Franco_Colapinto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8698%29_cropped.jpg/330px-Franco_Colapinto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8698%29_cropped.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "logo": null,
-      "mio": false
+      "mio": false,
+      "fotoDeWiki": true
      },
      {
       "pos": 13,
@@ -2351,7 +2354,7 @@
       "color": "#FF2D00",
       "numero": "27",
       "driverId": "hulkenberg",
-      "foto": null,
+      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/4396.png",
       "logo": null,
       "mio": false
      },
@@ -2367,7 +2370,7 @@
       "color": "#FFFFFF",
       "numero": "55",
       "driverId": "sainz",
-      "foto": null,
+      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/4686.png",
       "logo": null,
       "mio": false
      },
@@ -2383,7 +2386,7 @@
       "color": "#5A5A5A",
       "numero": "31",
       "driverId": "ocon",
-      "foto": null,
+      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/4678.png",
       "logo": null,
       "mio": false
      },
@@ -2399,7 +2402,7 @@
       "color": "#006F62",
       "numero": "14",
       "driverId": "alonso",
-      "foto": null,
+      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/348.png",
       "logo": null,
       "mio": false
      },
@@ -2415,7 +2418,7 @@
       "color": "#FFFFFF",
       "numero": "23",
       "driverId": "albon",
-      "foto": null,
+      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/5592.png",
       "logo": null,
       "mio": false
      },
@@ -2431,10 +2434,9 @@
       "color": "#6692FF",
       "numero": "22",
       "driverId": "tsunoda",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Yuki_Tsunoda_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8096%29.jpg/330px-Yuki_Tsunoda_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8096%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/5652.png",
       "logo": null,
-      "mio": false,
-      "fotoDeWiki": true
+      "mio": false
      },
      {
       "pos": 21,
@@ -2464,7 +2466,7 @@
       "color": "#006F62",
       "numero": "18",
       "driverId": "stroll",
-      "foto": null,
+      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/4775.png",
       "logo": null,
       "mio": false
      },
@@ -2480,7 +2482,7 @@
       "color": "#A2AAAD",
       "numero": "77",
       "driverId": "bottas",
-      "foto": null,
+      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/4520.png",
       "logo": null,
       "mio": false
      },
@@ -2496,10 +2498,9 @@
       "color": "#A2AAAD",
       "numero": "11",
       "driverId": "perez",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Sergio_P%C3%A9rez_2019_%28cropped%29.jpg/330px-Sergio_P%C3%A9rez_2019_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "foto": "https://a.espncdn.com/i/headshots/f1/players/full/4472.png",
       "logo": null,
-      "mio": false,
-      "fotoDeWiki": true
+      "mio": false
      },
      {
       "pos": 25,
@@ -2645,6 +2646,20 @@
    "plantel": null,
    "noticias": [
     {
+     "titulo": "Lewis Hamilton pays heartfelt tribute to Fred Vasseur after Ferrari exit",
+     "resumen": "Lewis Hamilton has paid an emotional tribute to outgoing Ferrari team principal Fred Vasseur, saying his career would not have been the same without him.",
+     "fecha": "2026-12-15T14:59:24Z",
+     "imagen": "https://a.espncdn.com/photo/2026/0614/r1673029_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/f1/story/_/id/50789233/lewis-hamilton-fred-vasseur-ferrari-exit"
+    },
+    {
+     "titulo": "Martin Brundle: Lewis Hamilton, Charles Leclerc 'shocked' by Vasseur exit",
+     "resumen": "Ferrari driver's Lewis Hamilton and Charles Leclerc will be \"pretty shocked\" by team principal, Fred Vasseur's, sudden departure from the team just one week after the season finale in Abu Dhabi.",
+     "fecha": "2026-12-15T11:32:10Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1214/r1759827_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/f1/story/_/id/50787669/martin-brundle-fred-vasseur-ferrari"
+    },
+    {
      "titulo": "Why Fred Vasseur quit Ferrari -- and is Christian Horner the answer?",
      "resumen": "Fred Vasseur's shock resignation from Ferrari raises two immediate questions -- why now, and is this the moment Formula 1's most frustrating team turns to Christian Horner?",
      "fecha": "2026-12-14T14:59:34Z",
@@ -2671,20 +2686,6 @@
      "fecha": "2026-12-14T11:52:53Z",
      "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/dm_261214_Fred_Vasseur_resigns_as_Ferrari_F1_team_principal/dm_261214_Fred_Vasseur_resigns_as_Ferrari_F1_team_principal.jpg",
      "link": "https://www.espn.com/video/clip/_/id/50778990/fred-vasseur-resigns-ferrari-f1-team-principal"
-    },
-    {
-     "titulo": "Aston Martin terminate sponsorship deal with Israel-linked defence firm Ondas",
-     "resumen": "Aston Martin's Formula 1 team has terminated its sponsorship deal with U.S. defence technology company Ondas less than a month after announcing the partnership.",
-     "fecha": "2026-12-13T19:45:48Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1213/r1759507_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/50771320/aston-martin-ondas-israel"
-    },
-    {
-     "titulo": "Kimi Antonelli finally collects F1 title trophy as Max Verstappen misses FIA gala",
-     "resumen": "Kimi Antonelli has collected his first Formula 1 world championship trophy at an FIA gala event in Shanghai, China, with four-time champion Max Verstappen absent from the ceremony.",
-     "fecha": "2026-12-12T15:16:50Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1212/r1758993_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/50752394/kimi-antonelli-formula-1-championship-fia-max-verstappen"
     }
    ],
    "resultados": null,
@@ -2702,6 +2703,13 @@
    "plantel": null,
    "noticias": [
     {
+     "titulo": "UFC announces Road to UFC, Fight Night for IG Arena, Nagoya, in March 2027",
+     "resumen": "The UFC is returning to Japan for the first time since 2017, with a Fight Night event in Nagoya in March 2027.",
+     "fecha": "2026-12-15T00:36:05Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1215/r1760112_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/mma/ufc/story/_/id/50784413/ufc-returning-japan"
+    },
+    {
      "titulo": "Diego Lopes is ready for another former champion after UFC 335",
      "resumen": "Diego Lopes and Alex Pereira could be in line for even bigger fights following UFC 335.",
      "fecha": "2026-12-14T17:21:30Z",
@@ -2714,13 +2722,6 @@
      "fecha": "2026-12-14T01:57:03Z",
      "imagen": "https://a.espncdn.com/photo/2026/1115/r1746325_2_600x400_3-2.jpg",
      "link": "https://www.espn.com/mma/story/_/id/50776311/ciryl-gane-first-active-ufc-champion-compete-raf"
-    },
-    {
-     "titulo": "Diego Lopes wins BMF title with first-round KO of Charles Oliveira at UFC 335",
-     "resumen": "Diego Lopes needed just 58 seconds to finish Charles Oliveira in brutal fashion in their BMF title fight at UFC 335.",
-     "fecha": "2026-12-13T18:16:43Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1213/r1759322_600x400_3-2.jpg",
-     "link": "https://www.espn.com/mma/story/_/id/50767424/diego-lopes-wins-bmf-title-ko-charles-oliveira-ufc-335"
     },
     {
      "titulo": "UFC 335: Pereira is reinvigorating heavyweight; Lopes is a man on the move",
