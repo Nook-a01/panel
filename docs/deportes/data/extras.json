@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T08:02:43.926Z",
+ "actualizado": "2026-12-16T18:55:34.116Z",
  "feeds": {
   "boca": {
    "compitiendo": [
@@ -1178,9 +1178,8 @@
      "posCorta": "M",
      "edad": 25,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Enzo_Fernandez_Argentina_v_Spain_19_July_2026-161_%28cropped%29.jpg/330px-Enzo_Fernandez_Argentina_v_Spain_19_July_2026-161_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "277206",
@@ -1258,6 +1257,27 @@
    ],
    "noticias": [
     {
+     "titulo": "FIFA to refocus Peace Prize after backlash to awarding it to President Trump",
+     "resumen": "FIFA will \"relaunch\" its controversial Peace Prize following widespread criticism over handing the inaugural award to U.S. President Donald Trump.",
+     "fecha": "2026-12-16T17:49:12Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1216/r1760717_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50799464/fifa-refocus-peace-prize-football-award-president-trump"
+    },
+    {
+     "titulo": "FIFA shuts down plan for 64-team World Cup in 2030, entry quotas agreed for 48",
+     "resumen": "FIFA shut down a proposal for a 64-team men's World Cup in 2030 by confirming entry quotas Thursday for another edition of 48 teams.",
+     "fecha": "2026-12-16T17:01:18Z",
+     "imagen": "https://a.espncdn.com/photo/2026/0810/r1700041_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50800034/fifa-shuts-plan-64-team-2030-world-cup"
+    },
+    {
+     "titulo": "FIFA Council OKs three direct qualifying spots for CONMEBOL in 2030",
+     "resumen": "The FIFA Council cleared three direct qualification spots for South America in 2030, with the chance for two more through intercontinental playoffs.",
+     "fecha": "2026-12-16T15:19:22Z",
+     "imagen": "https://a.espncdn.com/photo/2026/0831/r1709624_3_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50797948/fifa-council-three-direct-qualifying-spots-conmebol-2030"
+    },
+    {
      "titulo": "European football chiefs to ask FIFA to introduce minimum rest periods for players",
      "resumen": "European football leaders will be asking FIFA to introduce minimum rest periods for players in order to protect their workload after international competitions like the World Cup have grown over the last decade.",
      "fecha": "2026-12-15T14:15:29Z",
@@ -1305,27 +1325,6 @@
      "fecha": "2026-12-11T18:28:06Z",
      "imagen": "https://a.espncdn.com/photo/2026/0729/r1695066_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/50752979/netflix-wins-us-world-cup-broadcast-rights-2030-2034-ap-sources"
-    },
-    {
-     "titulo": "FIFA cancels in-person The Best gala with online relaunch planned for 2027",
-     "resumen": "FIFA said there will be no in-person gala for the 2026 The Best awards ceremony with an online relaunch set for 2027.",
-     "fecha": "2026-12-11T17:21:21Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1210/r1758415_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50752626/fifa-cancels-best-gala-online-relaunch-dubai-2027"
-    },
-    {
-     "titulo": "China, South Korea lead 8 Asian countries backing Infantino FIFA reelection",
-     "resumen": "China and South Korea as well as six other Asian countries have publicly backed FIFA president Gianni Infantino for reelection.",
-     "fecha": "2026-12-08T11:54:44Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1015/r1731163_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50721263/china-south-korea-8-asian-countries-fifa-infantino"
-    },
-    {
-     "titulo": "Players' Council wants seats, votes at FIFA's top table",
-     "resumen": "A group of former and current players asked FIFA for formal recognition with a request for two voting seats on the governing body's ruling council.",
-     "fecha": "2026-12-03T16:15:17Z",
-     "imagen": "https://a.espncdn.com/photo/2023/1230/r1271950_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50675901/players-council-wants-seats-votes-fifa-council"
     },
     {
      "titulo": "Mauricio Pochettino gets a winning send-off from USMNT",
@@ -1615,7 +1614,7 @@
      "dorsal": "3",
      "posicion": "Defender",
      "posCorta": "D",
-     "edad": 29,
+     "edad": 30,
      "pais": "Spain",
      "foto": null,
      "lesionado": false
@@ -1725,9 +1724,8 @@
      "posCorta": "M",
      "edad": 34,
      "pais": "Brazil",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Casemiro_Brazil_V_Morocco_13_June_2026-76_%28cropped%29.jpg/330px-Casemiro_Brazil_V_Morocco_13_June_2026-76_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "174466",
@@ -2047,6 +2045,13 @@
    "plantel": null,
    "noticias": [
     {
+     "titulo": "South Africa star Eben Etzebeth to take 'extended sabbatical' from all rugby",
+     "resumen": "Springboks star, and South Africa's most-capped player, Eben Etzebeth will take an \"extended sabbatical\" from the sport to rest ahead of next year's Rugby World Cup.",
+     "fecha": null,
+     "imagen": "https://a.espncdn.com/photo/2026/1129/r1753186_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/espn/story/_/id/50797439/south-africa-star-eben-etzebeth-take-extended-sabbatical-all-rugby"
+    },
+    {
      "titulo": "Wallabies Depth Chart: Where things stand after poor finish to 2026",
      "resumen": "With just 10 months until a home Rugby World Cup there appears more questions than answers of who makes the Wallabies World Cup squad.",
      "fecha": null,
@@ -2080,13 +2085,6 @@
      "fecha": null,
      "imagen": null,
      "link": "https://www.espn.com/espn/story/_/id/50115290/france-ready-join-springboks-all-blacks-rugby-third-superpower"
-    },
-    {
-     "titulo": "Kiss irked over Paisami suspension, coy on replacement",
-     "resumen": "Wallabies coach Les Kiss faces a midfield reshuffle after Hunter Paisami's four-week ban, eyeing several options ahead of the crucial Eden Park Bledisloe clash.",
-     "fecha": null,
-     "imagen": "https://a.espncdn.com/photo/2026/1001/r1724345_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/rugby/story/_/id/50075310/australia-wallabies-rugby-les-kiss-irked-hunter-paisami-suspension-coy-replacement"
     }
    ],
    "resultados": null,
@@ -2632,6 +2630,13 @@
    "plantel": null,
    "noticias": [
     {
+     "titulo": "Ferrari CEO won't comment on Christian Horner links but says 'big name' not needed",
+     "resumen": "Ferrari does not need a \"big name\" signing to replace Fred Vasseur as team principal, the company's CEO Benedetto Vigna has said.",
+     "fecha": "2026-12-16T17:08:28Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1216/r1760767_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/f1/story/_/id/50798391/ferrari-f1-christian-horner-benedetto-vigna"
+    },
+    {
      "titulo": "Max Verstappen's long-time engineer to start as McLaren racing chief in July",
      "resumen": "McLaren has confirmed Gianpiero Lambiase, Max Verstappen's long-time race engineer, will start work as their chief racing officer on July 1 next year.",
      "fecha": "2026-12-16T01:57:12Z",
@@ -2665,13 +2670,6 @@
      "fecha": "2026-12-14T12:57:08Z",
      "imagen": "https://a.espncdn.com/photo/2026/1214/r1759870_1296x729_16-9.jpg",
      "link": "https://www.espn.com/f1/story/_/id/50779270/ferrari-lewis-hamilton-charles-leclerc-fred-vasseur-bernie-ecclestone"
-    },
-    {
-     "titulo": "Fred Vasseur resigns as Ferrari F1 team principal",
-     "resumen": "Ferrari has accepted the resignation of team principal Fred Vasseur following a statement published on Monday, Vasseur stating that he was leaving for 'personal reasons'.",
-     "fecha": "2026-12-14T11:52:53Z",
-     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/dm_261214_Fred_Vasseur_resigns_as_Ferrari_F1_team_principal/dm_261214_Fred_Vasseur_resigns_as_Ferrari_F1_team_principal.jpg",
-     "link": "https://www.espn.com/video/clip/_/id/50778990/fred-vasseur-resigns-ferrari-f1-team-principal"
     }
    ],
    "resultados": null,
@@ -2688,6 +2686,27 @@
    "posiciones": null,
    "plantel": null,
    "noticias": [
+    {
+     "titulo": "Diego Lopes storms into lightweight divisional rankings with KO win",
+     "resumen": "Here's a look at every weight class to determine the best of the best in UFC, PFL and beyond.",
+     "fecha": "2026-12-16T17:49:19Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1215/r1760378_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/mma/story/_/id/21807736/mma-divisional-rankings-ufc-pfl-weight-class"
+    },
+    {
+     "titulo": "The fight life of Joe Mazzulla",
+     "resumen": "Mazzulla's dedication to MMA is the perfect window into his quest to get better as an NBA coach.",
+     "fecha": "2026-12-16T16:30:54Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1211/261216_nba_joe-mazulla_16x9.jpg",
+     "link": "https://www.espn.com/nba/story/_/id/50792577/joe-mazzulla-boston-celtics-mma-ufc"
+    },
+    {
+     "titulo": "UFC confirms return of London event at O2 Arena for 2027",
+     "resumen": "The UFC has confirmed that its London event will return in March 2027 at The O2 Arena.",
+     "fecha": "2026-12-16T15:32:10Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1216/r1760716_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/ufc/story/_/id/50799271/ufc-london-mma-2027"
+    },
     {
      "titulo": "UFC announces Road to UFC, Fight Night for IG Arena, Nagoya, in March 2027",
      "resumen": "The UFC is returning to Japan for the first time since 2017, with a Fight Night event in Nagoya in March 2027.",
@@ -2708,27 +2727,6 @@
      "fecha": "2026-12-14T01:57:03Z",
      "imagen": "https://a.espncdn.com/photo/2026/1115/r1746325_2_600x400_3-2.jpg",
      "link": "https://www.espn.com/mma/story/_/id/50776311/ciryl-gane-first-active-ufc-champion-compete-raf"
-    },
-    {
-     "titulo": "UFC 335: Pereira is reinvigorating heavyweight; Lopes is a man on the move",
-     "resumen": "Alex Pereira is leading a division's resurgence, and Diego Lopes can shine in more than one weight class.",
-     "fecha": "2026-12-13T14:28:31Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1213/r1759327_2_608x342_16-9.jpg",
-     "link": "https://www.espn.com/mma/story/_/id/50767993/ufc-335-takeaways-alex-pereira-diego-lopes"
-    },
-    {
-     "titulo": "Lopes claims the BMF title after insane knockout",
-     "resumen": "Diego Lopes stuns Charles Oliveira with a first-round knockout to become the new BMF champion.",
-     "fecha": "2026-12-13T07:28:01Z",
-     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/dm_261213_MMA_2_Highlight_Lopes_claims_the_BMF_title_after_insane_knockout_20261213_AUS_ONLY/dm_261213_MMA_2_Highlight_Lopes_claims_the_BMF_title_after_insane_knockout_20261213_AUS_ONLY.jpg",
-     "link": "https://www.espn.com/video/clip/_/id/50767980/lopes-claims-bmf-title-insane-knockout"
-    },
-    {
-     "titulo": "Lopes claims the BMF title after insane knock out",
-     "resumen": "Diego Lopes stuns Charles Oliveira with a first-round knockout to become the new BMF champion.",
-     "fecha": "2026-12-13T05:27:02Z",
-     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/dm_261213_MMA_Highlight_Lopes_claims_the_BMF_title_after_insane_knock_out_20261213_PH_ONLY/dm_261213_MMA_Highlight_Lopes_claims_the_BMF_title_after_insane_knock_out_20261213_PH_ONLY.jpg",
-     "link": "https://www.espn.com/video/clip/_/id/50767482/lopes-claims-bmf-title-insane-knock-out"
     }
    ],
    "resultados": [
