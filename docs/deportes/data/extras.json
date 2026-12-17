@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T14:24:44.756Z",
+ "actualizado": "2026-12-17T19:44:00.773Z",
  "feeds": {
   "boca": {
    "compitiendo": [
@@ -424,8 +424,9 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg/330px-Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "152706",
@@ -1033,9 +1034,8 @@
      "posCorta": "D",
      "edad": 28,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg/330px-Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "119289",
@@ -1046,9 +1046,8 @@
      "posCorta": "D",
      "edad": 38,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Nicolas_Otamendi_Argentina_v_Spain_19_July_2026-059_%28cropped%29.jpg/330px-Nicolas_Otamendi_Argentina_v_Spain_19_July_2026-059_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "249663",
@@ -1071,9 +1070,8 @@
      "posCorta": "D",
      "edad": 28,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Nahuel_Molina_Argentina_v_Spain_19_July_2026-023.jpg/330px-Nahuel_Molina_Argentina_v_Spain_19_July_2026-023.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "153115",
@@ -1084,8 +1082,9 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg/330px-Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "174466",
@@ -1180,9 +1179,8 @@
      "posCorta": "M",
      "edad": 25,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Enzo_Fernandez_Argentina_v_Spain_19_July_2026-161_%28cropped%29.jpg/330px-Enzo_Fernandez_Argentina_v_Spain_19_July_2026-161_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "277206",
@@ -1620,8 +1618,9 @@
      "posCorta": "D",
      "edad": 30,
      "pais": "Spain",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Sergio_Reguil%C3%B3n_2018.jpg/330px-Sergio_Reguil%C3%B3n_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "285473",
@@ -1632,8 +1631,9 @@
      "posCorta": "D",
      "edad": 27,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/11/Facundo_Mura.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "402696",
@@ -1660,6 +1660,18 @@
      "lesionado": false
     },
     {
+     "id": "199032",
+     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
+     "nombre": "Santiago Morales",
+     "dorsal": "20",
+     "posicion": "Defender",
+     "posCorta": "D",
+     "edad": 25,
+     "pais": "Argentina",
+     "foto": null,
+     "lesionado": false
+    },
+    {
      "id": "364401",
      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
      "nombre": "Tyler Hall",
@@ -1680,8 +1692,9 @@
      "posCorta": "D",
      "edad": 29,
      "pais": "Uruguay",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg/330px-Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "359239",
@@ -1692,8 +1705,9 @@
      "posCorta": "D",
      "edad": 21,
      "pais": "Dominican Republic",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg/330px-Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "401415",
@@ -1753,18 +1767,6 @@
      "posCorta": "M",
      "edad": 23,
      "pais": "Venezuela",
-     "foto": null,
-     "lesionado": false
-    },
-    {
-     "id": "199032",
-     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-     "nombre": "Santiago Morales",
-     "dorsal": "20",
-     "posicion": "Midfielder",
-     "posCorta": "M",
-     "edad": 19,
-     "pais": "USA",
      "foto": null,
      "lesionado": false
     },
@@ -1951,18 +1953,25 @@
    ],
    "noticias": [
     {
-     "titulo": "MLS Cup predictions: Will Vancouver's revenge tour extend Revs' winless run?",
-     "resumen": "Vancouver is on a mission after losing last year's MLS Cup, but New England has lost five straight finals. Who will win? We make our predictions.",
-     "fecha": "2026-12-17T13:16:43Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1215/r1760358_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50789828/mls-cup-predictions-vancouver-new-england"
-    },
-    {
      "titulo": "USMNT snubs left Revs keeper Turner '100%' with chip on shoulder",
      "resumen": "New England Revolution goalkeeper Matt Turner said he's going into MLS Cup against the Vancouver Whitecaps on Dec. 18 with a chip on his shoulder following the disappointment of not playing for the United States at the World Cup.",
-     "fecha": "2026-12-17T02:16:19Z",
+     "fecha": "2026-12-17T18:50:51Z",
      "imagen": "https://a.espncdn.com/photo/2026/1217/r1760990_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/50804427/usmnt-snubs-revolution-matt-turner"
+    },
+    {
+     "titulo": "Orlando City hires Club América icon André Jardine to coach through 2030",
+     "resumen": "Three-time Liga MX champion manager André Jardine was hired to coach MLS club Orlando City through 2030 on Thursday.",
+     "fecha": "2026-12-17T16:40:53Z",
+     "imagen": "https://a.espncdn.com/photo/2026/0604/r1667880_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50809781/mls-orlando-city-andre-jardin-coach-2030"
+    },
+    {
+     "titulo": "MLS Cup predictions: Will Vancouver's revenge tour extend Revs' winless run?",
+     "resumen": "Vancouver is on a mission after losing last year's MLS Cup, but New England has lost five straight finals. Who will win? We make our predictions.",
+     "fecha": "2026-12-17T15:11:04Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1215/r1760358_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50789828/mls-cup-predictions-vancouver-new-england"
     },
     {
      "titulo": "Müller: Criticism of MLS not about pro-rel, just want every game to 'matter'",
@@ -1984,13 +1993,6 @@
      "fecha": "2026-12-16T02:04:59Z",
      "imagen": "https://a.espncdn.com/photo/2026/1215/r1760460_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/50791863/whitecaps-players-locked-mls-cup-amid-relocation-rumors-noise"
-    },
-    {
-     "titulo": "Lionel Messi had every reason to slump in 2026. Instead, he had another MVP year",
-     "resumen": "After the death of his father, a midseason World Cup and several coaching changes, Lionel Messi's MVP season demonstrates just how special he is.",
-     "fecha": "2026-12-15T16:29:21Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1215/r1760331_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50789675/lionel-messi-mls-mvp"
     },
     {
      "titulo": "St. Louis GK Bürki stretchered off after collision in Open Cup final",
@@ -2635,6 +2637,13 @@
    "plantel": null,
    "noticias": [
     {
+     "titulo": "Ferrari want harmony and humility from next F1 boss. So, no Christian Horner?",
+     "resumen": "Ferrari's CEO has given no indication on who Fred Vasseur's replacement will be. Christian Horner, or someone else?",
+     "fecha": "2026-12-17T16:52:35Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1217/r1761201_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/f1/story/_/id/50809147/ferrari-next-f1-boss-christian-horner"
+    },
+    {
      "titulo": "Ferrari CEO won't comment on Christian Horner links but says 'big name' not needed",
      "resumen": "Ferrari does not need a \"big name\" signing to replace Fred Vasseur as team principal, the company's CEO Benedetto Vigna has said.",
      "fecha": "2026-12-16T17:08:28Z",
@@ -2668,13 +2677,6 @@
      "fecha": "2026-12-14T14:59:34Z",
      "imagen": "https://a.espncdn.com/photo/2025/0530/r1500349_1296x729_16-9.jpg",
      "link": "https://www.espn.com/f1/story/_/id/50779310/ferrari-fred-vasseur-christian-horner-why"
-    },
-    {
-     "titulo": "Lewis Hamilton and Charles Leclerc 'got rid of' Fred Vasseur - Bernie Ecclestone",
-     "resumen": "Bernie Ecclestone has claimed Fred Vasseur was forced out of Ferrari by Lewis Hamilton and Charles Leclerc because he had \"lost control\" of the team's warring drivers.",
-     "fecha": "2026-12-14T12:57:08Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1214/r1759870_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/50779270/ferrari-lewis-hamilton-charles-leclerc-fred-vasseur-bernie-ecclestone"
     }
    ],
    "resultados": null,
