@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T00:55:45.641Z",
+ "actualizado": "2026-12-17T07:16:04.650Z",
  "feeds": {
   "boca": {
    "compitiendo": [
@@ -230,8 +230,9 @@
      "posCorta": "G",
      "edad": 31,
      "pais": "Colombia",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Alvaro_montero_in_2024.jpg/330px-Alvaro_montero_in_2024.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "195663",
@@ -242,8 +243,9 @@
      "posCorta": "G",
      "edad": 38,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Agustin-Marchesin.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "335580",
@@ -614,8 +616,9 @@
      "posCorta": "F",
      "edad": 37,
      "pais": "Ecuador",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Enner_Valencia_Cote_D%27Ivoire_v_Ecuador_14_June_2026-95.jpg/330px-Enner_Valencia_Cote_D%27Ivoire_v_Ecuador_14_June_2026-95.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "260812",
@@ -1678,9 +1681,8 @@
      "posCorta": "D",
      "edad": 29,
      "pais": "Uruguay",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg/330px-Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "359239",
@@ -1950,6 +1952,20 @@
    ],
    "noticias": [
     {
+     "titulo": "USMNT snubs left Revs keeper Turner '100%' with chip on shoulder",
+     "resumen": "New England Revolution goalkeeper Matt Turner said he's going into MLS Cup against the Vancouver Whitecaps on Dec. 18 with a chip on his shoulder following the disappointment of not playing for the United States at the World Cup.",
+     "fecha": "2026-12-17T02:16:19Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1217/r1760990_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50804427/usmnt-snubs-revolution-matt-turner"
+    },
+    {
+     "titulo": "Müller: Criticism of MLS not about pro-rel, just want every game to 'matter'",
+     "resumen": "Vancouver Whitecaps attacker Thomas Müller said Wednesday his criticism of MLS had nothing to do with a lack of promotion and relegation, but that he wished that every game mattered throughout the season.",
+     "fecha": "2026-12-17T01:33:39Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1217/r1760967_1024x576_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50803899/thomas-muller-mls-promotion-relegation"
+    },
+    {
      "titulo": "Sources: Gil travels to Spain on Kraft's jet for child's birth ahead of MLS Cup",
      "resumen": "New England Revolution captain Carles Gil is having an eventful week in preparation for Friday's MLS Cup final.",
      "fecha": "2026-12-17T00:12:42Z",
@@ -1976,20 +1992,6 @@
      "fecha": "2026-12-15T16:29:21Z",
      "imagen": "https://a.espncdn.com/photo/2026/1215/r1760331_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/50789675/lionel-messi-mls-mvp"
-    },
-    {
-     "titulo": "Toronto FC hires Priske after missing MLS playoffs for last six seasons",
-     "resumen": "Toronto FC has hired Brian Priske as the club's next manager.",
-     "fecha": "2026-12-15T15:49:46Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1215/r1760227_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50787463/toronto-fc-brian-priske-mls"
-    },
-    {
-     "titulo": "Garber optimistic Whitecaps stay in Vancouver; Sacramento still viable",
-     "resumen": "MLS commissioner Don Garber said he's cautiously optimistic the Vancouver Whitecaps will find a solution to stay in their current market, while maintaining Sacramento is still a viable city.",
-     "fecha": "2026-12-14T21:42:44Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1214/r1760044_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50782845/mls-don-garber-vancouver-whitecaps"
     },
     {
      "titulo": "St. Louis GK Bürki stretchered off after collision in Open Cup final",
