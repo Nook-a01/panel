@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T22:32:58.461Z",
+ "actualizado": "2026-12-17T23:37:27.369Z",
  "timezone": "America/Argentina/Buenos_Aires",
  "feeds": [
   {
@@ -23,7 +23,7 @@
    "color": "#6cbdf2",
    "ruta": "soccer",
    "liga": "fifa.world",
-   "total": 1,
+   "total": 0,
    "proximos": 0
   },
   {
@@ -76,28 +76,6 @@
   }
  ],
  "eventos": [
-  {
-   "id": "espn-401930895",
-   "miLado": "local",
-   "idEspn": "401930895",
-   "liga": "fifa.friendly",
-   "ruta": "soccer",
-   "feedId": "argentina",
-   "feedLabel": "Selección Argentina",
-   "sport": "futbol",
-   "emoji": "🇦🇷",
-   "titulo": "Argentina vs Costa Rica",
-   "inicio": "2026-11-17T23:00Z",
-   "horaConfirmada": true,
-   "competicion": "International Friendly",
-   "sede": "Mario Alberto Kempes",
-   "local": "Argentina",
-   "visitante": "Costa Rica",
-   "logoLocal": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
-   "logoVisitante": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
-   "finalizado": true,
-   "marcador": "7 - 0"
-  },
   {
    "feedId": "f1",
    "feedLabel": "Fórmula 1",

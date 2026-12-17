@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T19:44:00.773Z",
+ "actualizado": "2026-12-17T23:37:27.369Z",
  "feeds": {
   "boca": {
    "compitiendo": [
@@ -424,9 +424,8 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg/330px-Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "152706",
@@ -872,13 +871,7 @@
    "peleadores": null
   },
   "argentina": {
-   "compitiendo": [
-    {
-     "nombre": "International Friendly",
-     "liga": "fifa.friendly",
-     "ruta": "soccer"
-    }
-   ],
+   "compitiendo": [],
    "posiciones": {
     "titulo": "Group J",
     "tipo": "tabla",
@@ -972,9 +965,8 @@
      "posCorta": "G",
      "edad": 34,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Emiliano_Martinez_Argentina_v_Egypt_7_July_2026-093_%28cropped%29.jpg/330px-Emiliano_Martinez_Argentina_v_Egypt_7_July_2026-093_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "233945",
@@ -1009,9 +1001,8 @@
      "posCorta": "D",
      "edad": 29,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Gonzalo_Montiel_Argentina_v_Spain_19_July_2026-265.jpg/330px-Gonzalo_Montiel_Argentina_v_Spain_19_July_2026-265.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "233937",
@@ -1082,9 +1073,8 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg/330px-Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "174466",
@@ -1258,6 +1248,13 @@
    ],
    "noticias": [
     {
+     "titulo": "FIFA 'surprised' by Belgium weighing legal action over Balogun case",
+     "resumen": "FIFA said it was \"surprised\" by the Belgium FA's statement that it was considering legal action as it continues to push for answers over the Folarin Balogun case.",
+     "fecha": "2026-12-17T20:29:07Z",
+     "imagen": "https://a.espncdn.com/photo/2026/0718/r1691026_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban"
+    },
+    {
      "titulo": "FIFA to refocus Peace Prize after backlash to awarding it to President Trump",
      "resumen": "FIFA will \"relaunch\" its controversial Peace Prize following widespread criticism over handing the inaugural award to U.S. President Donald Trump.",
      "fecha": "2026-12-16T17:49:12Z",
@@ -1319,13 +1316,6 @@
      "fecha": "2026-12-13T23:19:54Z",
      "imagen": "https://a.espncdn.com/photo/2026/1213/r1759631_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/50773742/usmnt-player-ratings-sullivan-jamaica-next-generation"
-    },
-    {
-     "titulo": "AP sources: Netflix wins U.S. World Cup broadcast rights for 2030, 2034",
-     "resumen": "Netflix has won the U.S. rights to stream the 2030 and 2034 men's World Cups, three people with knowledge of the negotiations told The Associated Press on Friday.",
-     "fecha": "2026-12-11T18:28:06Z",
-     "imagen": "https://a.espncdn.com/photo/2026/0729/r1695066_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50752979/netflix-wins-us-world-cup-broadcast-rights-2030-2034-ap-sources"
     },
     {
      "titulo": "Mauricio Pochettino gets a winning send-off from USMNT",
@@ -1581,9 +1571,8 @@
      "posCorta": "G",
      "edad": 24,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg/330px-Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "231059",
@@ -1606,8 +1595,9 @@
      "posCorta": "D",
      "edad": 25,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/15/Inter_Miami_CF_0-3_Orlando_City_SC_%2818_May_2025%29_134_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "231241",
@@ -1618,9 +1608,8 @@
      "posCorta": "D",
      "edad": 30,
      "pais": "Spain",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Sergio_Reguil%C3%B3n_2018.jpg/330px-Sergio_Reguil%C3%B3n_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "285473",
@@ -1631,9 +1620,8 @@
      "posCorta": "D",
      "edad": 27,
      "pais": "Argentina",
-     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/11/Facundo_Mura.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "402696",
@@ -1692,9 +1680,8 @@
      "posCorta": "D",
      "edad": 29,
      "pais": "Uruguay",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg/330px-Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "359239",
@@ -1705,9 +1692,8 @@
      "posCorta": "D",
      "edad": 21,
      "pais": "Dominican Republic",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg/330px-Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "401415",
@@ -1742,9 +1728,8 @@
      "posCorta": "M",
      "edad": 34,
      "pais": "Brazil",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Casemiro_Brazil_V_Morocco_13_June_2026-76_%28cropped%29.jpg/330px-Casemiro_Brazil_V_Morocco_13_June_2026-76_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "174466",
@@ -1953,6 +1938,20 @@
    ],
    "noticias": [
     {
+     "titulo": "Mitrovic downplays Revs' past finals heartbreak ahead of MLS Cup",
+     "resumen": "New England Revolution coach Marko Mitrovic said every club exists to win MLS Cup as his team looks to claim the trophy for the first time Friday against the Vancouver Whitecaps after falling short in its five previous finals appearances.",
+     "fecha": "2026-12-17T23:15:25Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1217/r1761363_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50812977/mitrovic-downplays-new-england-revolution-finals-heartbreak-mls-cup"
+    },
+    {
+     "titulo": "Sorensen defends Whitecaps' turf field, predicts 'electric' final with Revs",
+     "resumen": "Vancouver Whitecaps manager Jesper Sorensen defended his home venue's use of an artificial surface, saying, \"things are different for a reason,\" before predicting an electric atmosphere for the final on Friday.",
+     "fecha": "2026-12-17T22:39:32Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1217/r1761366_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50812017/sorensen-defends-whitecaps-turf-field-predicts-electric-final-revs"
+    },
+    {
      "titulo": "USMNT snubs left Revs keeper Turner '100%' with chip on shoulder",
      "resumen": "New England Revolution goalkeeper Matt Turner said he's going into MLS Cup against the Vancouver Whitecaps on Dec. 18 with a chip on his shoulder following the disappointment of not playing for the United States at the World Cup.",
      "fecha": "2026-12-17T18:50:51Z",
@@ -1979,20 +1978,6 @@
      "fecha": "2026-12-17T01:33:39Z",
      "imagen": "https://a.espncdn.com/photo/2026/1217/r1760967_1024x576_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/50803899/thomas-muller-mls-promotion-relegation"
-    },
-    {
-     "titulo": "Sources: Gil travels to Spain on Kraft's jet for child's birth ahead of MLS Cup",
-     "resumen": "New England Revolution captain Carles Gil is having an eventful week in preparation for Friday's MLS Cup final.",
-     "fecha": "2026-12-17T00:12:42Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1216/r1760961_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50803589/mls-cup-final-carles-gil-new-england-revolution-spain-child"
-    },
-    {
-     "titulo": "Whitecaps players locked in for MLS Cup amid relocation 'rumors,' 'noise'",
-     "resumen": "Vancouver Whitecaps manager Jesper Sorenson said it has \"not been that difficult\" to shield his players from the \"noise\" around reports of the club's possible sale and relocation.",
-     "fecha": "2026-12-16T02:04:59Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1215/r1760460_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50791863/whitecaps-players-locked-mls-cup-amid-relocation-rumors-noise"
     },
     {
      "titulo": "St. Louis GK Bürki stretchered off after collision in Open Cup final",
