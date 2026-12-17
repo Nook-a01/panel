@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T18:55:34.116Z",
+ "actualizado": "2026-12-17T00:55:45.641Z",
  "feeds": {
   "boca": {
    "compitiendo": [
@@ -230,9 +230,8 @@
      "posCorta": "G",
      "edad": 31,
      "pais": "Colombia",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Alvaro_montero_in_2024.jpg/330px-Alvaro_montero_in_2024.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "195663",
@@ -243,9 +242,8 @@
      "posCorta": "G",
      "edad": 38,
      "pais": "Argentina",
-     "foto": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Agustin-Marchesin.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "335580",
@@ -1580,8 +1578,9 @@
      "posCorta": "G",
      "edad": 24,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg/330px-Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "231059",
@@ -1604,8 +1603,9 @@
      "posCorta": "D",
      "edad": 25,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/15/Inter_Miami_CF_0-3_Orlando_City_SC_%2818_May_2025%29_134_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "231241",
@@ -1616,8 +1616,9 @@
      "posCorta": "D",
      "edad": 30,
      "pais": "Spain",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Sergio_Reguil%C3%B3n_2018.jpg/330px-Sergio_Reguil%C3%B3n_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "285473",
@@ -1628,8 +1629,9 @@
      "posCorta": "D",
      "edad": 27,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/11/Facundo_Mura.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "402696",
@@ -1676,8 +1678,9 @@
      "posCorta": "D",
      "edad": 29,
      "pais": "Uruguay",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg/330px-Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "359239",
@@ -1688,8 +1691,9 @@
      "posCorta": "D",
      "edad": 21,
      "pais": "Dominican Republic",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg/330px-Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "401415",
@@ -1946,6 +1950,13 @@
    ],
    "noticias": [
     {
+     "titulo": "Sources: Gil travels to Spain on Kraft's jet for child's birth ahead of MLS Cup",
+     "resumen": "New England Revolution captain Carles Gil is having an eventful week in preparation for Friday's MLS Cup final.",
+     "fecha": "2026-12-17T00:12:42Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1216/r1760961_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50803589/mls-cup-final-carles-gil-new-england-revolution-spain-child"
+    },
+    {
      "titulo": "Whitecaps players locked in for MLS Cup amid relocation 'rumors,' 'noise'",
      "resumen": "Vancouver Whitecaps manager Jesper Sorenson said it has \"not been that difficult\" to shield his players from the \"noise\" around reports of the club's possible sale and relocation.",
      "fecha": "2026-12-16T02:04:59Z",
@@ -1979,13 +1990,6 @@
      "fecha": "2026-12-14T21:42:44Z",
      "imagen": "https://a.espncdn.com/photo/2026/1214/r1760044_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/50782845/mls-don-garber-vancouver-whitecaps"
-    },
-    {
-     "titulo": "U.S. legend Ream retires from game as 'dream comes to an end'",
-     "resumen": "Tim Ream announced his retirement from professional soccer on Sunday, posting on social media that today \"is the day the dream comes to an end.\"",
-     "fecha": "2026-12-14T02:06:19Z",
-     "imagen": "https://a.espncdn.com/photo/2024/0903/r1381576_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50776080/united-states-legend-tim-ream-retires"
     },
     {
      "titulo": "St. Louis GK Bürki stretchered off after collision in Open Cup final",
@@ -2114,9 +2118,10 @@
       "color": "#00D2BE",
       "numero": "12",
       "driverId": "antonelli",
-      "foto": null,
+      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/2026-08-23_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3010.jpg/330px-2026-08-23_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3010.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "logo": null,
-      "mio": false
+      "mio": false,
+      "fotoDeWiki": true
      },
      {
       "pos": 2,
@@ -2687,18 +2692,18 @@
    "plantel": null,
    "noticias": [
     {
+     "titulo": "The fight life of Celtics coach Joe Mazzulla",
+     "resumen": "Mazzulla's dedication to MMA is the perfect window into his quest to get better as an NBA coach.",
+     "fecha": "2026-12-16T23:46:59Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1211/261216_nba_joe-mazulla_16x9.jpg",
+     "link": "https://www.espn.com/nba/story/_/id/50792577/joe-mazzulla-boston-celtics-mma-ufc"
+    },
+    {
      "titulo": "Diego Lopes storms into lightweight divisional rankings with KO win",
      "resumen": "Here's a look at every weight class to determine the best of the best in UFC, PFL and beyond.",
      "fecha": "2026-12-16T17:49:19Z",
      "imagen": "https://a.espncdn.com/photo/2026/1215/r1760378_1296x729_16-9.jpg",
      "link": "https://www.espn.com/mma/story/_/id/21807736/mma-divisional-rankings-ufc-pfl-weight-class"
-    },
-    {
-     "titulo": "The fight life of Joe Mazzulla",
-     "resumen": "Mazzulla's dedication to MMA is the perfect window into his quest to get better as an NBA coach.",
-     "fecha": "2026-12-16T16:30:54Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1211/261216_nba_joe-mazulla_16x9.jpg",
-     "link": "https://www.espn.com/nba/story/_/id/50792577/joe-mazzulla-boston-celtics-mma-ufc"
     },
     {
      "titulo": "UFC confirms return of London event at O2 Arena for 2027",
