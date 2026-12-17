@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T07:16:04.650Z",
+ "actualizado": "2026-12-17T14:24:44.756Z",
  "feeds": {
   "boca": {
    "compitiendo": [
@@ -616,9 +616,8 @@
      "posCorta": "F",
      "edad": 37,
      "pais": "Ecuador",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Enner_Valencia_Cote_D%27Ivoire_v_Ecuador_14_June_2026-95.jpg/330px-Enner_Valencia_Cote_D%27Ivoire_v_Ecuador_14_June_2026-95.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "260812",
@@ -1009,8 +1008,9 @@
      "posCorta": "D",
      "edad": 29,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Gonzalo_Montiel_Argentina_v_Spain_19_July_2026-265.jpg/330px-Gonzalo_Montiel_Argentina_v_Spain_19_July_2026-265.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "233937",
@@ -1071,8 +1071,9 @@
      "posCorta": "D",
      "edad": 28,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Nahuel_Molina_Argentina_v_Spain_19_July_2026-023.jpg/330px-Nahuel_Molina_Argentina_v_Spain_19_July_2026-023.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "153115",
@@ -1179,8 +1180,9 @@
      "posCorta": "M",
      "edad": 25,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Enzo_Fernandez_Argentina_v_Spain_19_July_2026-161_%28cropped%29.jpg/330px-Enzo_Fernandez_Argentina_v_Spain_19_July_2026-161_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "277206",
@@ -1606,9 +1608,8 @@
      "posCorta": "D",
      "edad": 25,
      "pais": "Argentina",
-     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/15/Inter_Miami_CF_0-3_Orlando_City_SC_%2818_May_2025%29_134_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "231241",
@@ -1619,9 +1620,8 @@
      "posCorta": "D",
      "edad": 30,
      "pais": "Spain",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Sergio_Reguil%C3%B3n_2018.jpg/330px-Sergio_Reguil%C3%B3n_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "285473",
@@ -1632,9 +1632,8 @@
      "posCorta": "D",
      "edad": 27,
      "pais": "Argentina",
-     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/11/Facundo_Mura.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "402696",
@@ -1693,9 +1692,8 @@
      "posCorta": "D",
      "edad": 21,
      "pais": "Dominican Republic",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg/330px-Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "401415",
@@ -1730,8 +1728,9 @@
      "posCorta": "M",
      "edad": 34,
      "pais": "Brazil",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Casemiro_Brazil_V_Morocco_13_June_2026-76_%28cropped%29.jpg/330px-Casemiro_Brazil_V_Morocco_13_June_2026-76_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "174466",
@@ -1952,6 +1951,13 @@
    ],
    "noticias": [
     {
+     "titulo": "MLS Cup predictions: Will Vancouver's revenge tour extend Revs' winless run?",
+     "resumen": "Vancouver is on a mission after losing last year's MLS Cup, but New England has lost five straight finals. Who will win? We make our predictions.",
+     "fecha": "2026-12-17T13:16:43Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1215/r1760358_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50789828/mls-cup-predictions-vancouver-new-england"
+    },
+    {
      "titulo": "USMNT snubs left Revs keeper Turner '100%' with chip on shoulder",
      "resumen": "New England Revolution goalkeeper Matt Turner said he's going into MLS Cup against the Vancouver Whitecaps on Dec. 18 with a chip on his shoulder following the disappointment of not playing for the United States at the World Cup.",
      "fecha": "2026-12-17T02:16:19Z",
@@ -1978,13 +1984,6 @@
      "fecha": "2026-12-16T02:04:59Z",
      "imagen": "https://a.espncdn.com/photo/2026/1215/r1760460_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/50791863/whitecaps-players-locked-mls-cup-amid-relocation-rumors-noise"
-    },
-    {
-     "titulo": "Messi sends 'big hug and thank you' after winning record 3rd straight MVP award",
-     "resumen": "Inter Miami CF star Lionel Messi was named MLS MVP for 2026 on Tuesday, becoming the first player in league history to win the award in three consecutive seasons.",
-     "fecha": "2026-12-15T16:53:18Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1019/r1733003_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50783420/inter-miami-lionel-messi-mls-mvp"
     },
     {
      "titulo": "Lionel Messi had every reason to slump in 2026. Instead, he had another MVP year",
@@ -2120,10 +2119,9 @@
       "color": "#00D2BE",
       "numero": "12",
       "driverId": "antonelli",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/2026-08-23_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3010.jpg/330px-2026-08-23_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3010.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "foto": null,
       "logo": null,
-      "mio": false,
-      "fotoDeWiki": true
+      "mio": false
      },
      {
       "pos": 2,
@@ -2694,6 +2692,13 @@
    "plantel": null,
    "noticias": [
     {
+     "titulo": "Alex Pereira earns another KO win to rise in men's P4P top 10",
+     "resumen": "How high did Alex Pereira rise in ESPN's P4P men's top 10 after earning his first UFC heavyweight win?",
+     "fecha": "2026-12-17T12:51:31Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1216/r1760763_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/mma/story/_/id/24067525/mma-pound-rankings-ko-win-alex-pereira"
+    },
+    {
      "titulo": "The fight life of Celtics coach Joe Mazzulla",
      "resumen": "Mazzulla's dedication to MMA is the perfect window into his quest to get better as an NBA coach.",
      "fecha": "2026-12-16T23:46:59Z",
@@ -2727,13 +2732,6 @@
      "fecha": "2026-12-14T17:21:30Z",
      "imagen": "https://a.espncdn.com/photo/2026/1213/r1759668_1296x729_16-9.jpg",
      "link": "https://www.espn.com/mma/story/_/id/50775106/ufc-335-next-lopes-ready-another-former-champion"
-    },
-    {
-     "titulo": "Ciryl Gane to become first active UFC champion to compete in RAF",
-     "resumen": "Ciryl Gane will become the first active UFC champion to compete in an RAF match when he debuts against Cain Velasquez in February.",
-     "fecha": "2026-12-14T01:57:03Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1115/r1746325_2_600x400_3-2.jpg",
-     "link": "https://www.espn.com/mma/story/_/id/50776311/ciryl-gane-first-active-ufc-champion-compete-raf"
     }
    ],
    "resultados": [
