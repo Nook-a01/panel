@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T05:17:24.493Z",
+ "actualizado": "2026-12-18T12:40:13.085Z",
  "feeds": {
   "boca": {
    "compitiendo": [
@@ -242,8 +242,9 @@
      "posCorta": "G",
      "edad": 38,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Agustin-Marchesin.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "335580",
@@ -788,6 +789,13 @@
    ],
    "noticias": [
     {
+     "titulo": "Tevez reveals how 'special' Messi told him he would play at farewell match",
+     "resumen": "Carlos Tevez thanks Lionel Messi for agreeing to play in his final match in front of fans in Buenos Aires.",
+     "fecha": "2026-12-18T11:42:49Z",
+     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_COM_SOC_Interview_Tevez_reveals_how_special_Messi_told_him_he_would_play_at_farewell_match_2026/dm_261218_COM_SOC_Interview_Tevez_reveals_how_special_Messi_told_him_he_would_play_at_farewell_match_2026.jpg",
+     "link": "https://www.espn.com/video/clip/_/id/50817354/tevez-reveals-how-special-messi-told-play-farewell-match"
+    },
+    {
      "titulo": "Sources: Jorginho could face four-year ban after failed drug test",
      "resumen": "Flamengo midfielder Jorginho tested positive in an anti-doping test carried out ahead of the Copa Libertadores semifinals in October, sources told ESPN.",
      "fecha": "2026-12-03T02:24:22Z",
@@ -856,13 +864,6 @@
      "fecha": "2026-01-28T01:10:33Z",
      "imagen": "https://a.espncdn.com/photo/2026/0128/r1606571_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/47748338/river-plate-expanding-iconic-monumental-101000-fans"
-    },
-    {
-     "titulo": "World's weirdest soccer leagues: 8 champions? Points for losing?",
-     "resumen": "What happens when leagues shun the traditional round-robin format? Here's some of the weird and wonderful ways titles are won around the world.",
-     "fecha": "2025-12-15T10:25:55Z",
-     "imagen": "https://a.espncdn.com/photo/2025/1211/r1588024_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/47264818/worlds-weirdest-soccer-leagues-8-champions-points-losing"
     }
    ],
    "resultados": null,
@@ -938,9 +939,8 @@
      "posCorta": "G",
      "edad": 32,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Juan_Musso_Argentina_v_Spain_19_July_2026-261.jpg/330px-Juan_Musso_Argentina_v_Spain_19_July_2026-261.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "167192",
@@ -963,9 +963,8 @@
      "posCorta": "G",
      "edad": 34,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Emiliano_Martinez_Argentina_v_Egypt_7_July_2026-093_%28cropped%29.jpg/330px-Emiliano_Martinez_Argentina_v_Egypt_7_July_2026-093_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "233945",
@@ -1024,9 +1023,8 @@
      "posCorta": "D",
      "edad": 28,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg/330px-Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "119289",
@@ -1037,9 +1035,8 @@
      "posCorta": "D",
      "edad": 38,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Nicolas_Otamendi_Argentina_v_Spain_19_July_2026-059_%28cropped%29.jpg/330px-Nicolas_Otamendi_Argentina_v_Spain_19_July_2026-059_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "249663",
@@ -1158,8 +1155,9 @@
      "posCorta": "M",
      "edad": 27,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Alexis_Mac_Allister_Argentina_v_Spain_19_July_2026-162_%28cropped%29.jpg/330px-Alexis_Mac_Allister_Argentina_v_Spain_19_July_2026-162_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "285450",
@@ -1170,8 +1168,9 @@
      "posCorta": "M",
      "edad": 25,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Enzo_Fernandez_Argentina_v_Spain_19_July_2026-161_%28cropped%29.jpg/330px-Enzo_Fernandez_Argentina_v_Spain_19_July_2026-161_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "277206",
@@ -1216,11 +1215,10 @@
      "dorsal": "17",
      "posicion": "Forward",
      "posCorta": "F",
-     "edad": 23,
+     "edad": 24,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Giuliano_Simeone_Argentina_v_Spain_19_July_2026-268.jpg/330px-Giuliano_Simeone_Argentina_v_Spain_19_July_2026-268.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "311743",
@@ -1248,6 +1246,13 @@
     }
    ],
    "noticias": [
+    {
+     "titulo": "Tevez reveals how 'special' Messi told him he would play at farewell match",
+     "resumen": "Carlos Tevez thanks Lionel Messi for agreeing to play in his final match in front of fans in Buenos Aires.",
+     "fecha": "2026-12-18T11:42:49Z",
+     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_COM_SOC_Interview_Tevez_reveals_how_special_Messi_told_him_he_would_play_at_farewell_match_2026/dm_261218_COM_SOC_Interview_Tevez_reveals_how_special_Messi_told_him_he_would_play_at_farewell_match_2026.jpg",
+     "link": "https://www.espn.com/video/clip/_/id/50817354/tevez-reveals-how-special-messi-told-play-farewell-match"
+    },
     {
      "titulo": "FIFA confirms Netflix U.S. broadcast rights for 2030, '34 World Cups",
      "resumen": "FIFA officially announced Thursday that Netflix won the U.S. rights to stream the 2030 and 2034 men's World Cups.",
@@ -1284,13 +1289,6 @@
      "link": "https://www.espn.com/soccer/story/_/id/50797948/fifa-council-three-direct-qualifying-spots-conmebol-2030"
     },
     {
-     "titulo": "European football chiefs to ask FIFA to introduce minimum rest periods for players",
-     "resumen": "European football leaders will be asking FIFA to introduce minimum rest periods for players in order to protect their workload after international competitions like the World Cup have grown over the last decade.",
-     "fecha": "2026-12-15T14:15:29Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1215/r1760291_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50789092/fifpro-europe-players-rest-welfare-football"
-    },
-    {
      "titulo": "Interim USMNT coach Steve Cherundolo picks up where Mauricio Pochettino left off",
      "resumen": "The USMNT's transition from Mauricio Pochettino to interim coach Steve Cherundolo has been effortlessly smooth, which puts the former LAFC boss firmly in the frame for the permanent job.",
      "fecha": "2026-12-14T02:04:35Z",
@@ -1324,13 +1322,6 @@
      "fecha": "2026-11-18T14:15:24Z",
      "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1118/dm_261118_USMNT1117/dm_261118_USMNT1117.jpg",
      "link": "https://www.espn.com/video/clip/_/id/50520502/mauricio-pochettino-gets-winning-send-usmnt"
-    },
-    {
-     "titulo": "Nico Paz, Álvarez both score twice in 7-goal Argentina rout",
-     "resumen": "Argentina bounced back from a loss to Uruguay on Saturday with a seven-goal explosion against Costa Rica on Tuesday, spurred on by rising star Nico Paz and fellow striker Julián Álvarez.",
-     "fecha": "2026-11-18T01:26:12Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1118/r1747368_1296x729_16-9.jpg",
-     "link": "http://www.espn.com/soccer/report/_/gameId/401930895"
     }
    ],
    "resultados": null,
@@ -1623,8 +1614,9 @@
      "posCorta": "D",
      "edad": 27,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/11/Facundo_Mura.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "402696",
@@ -1648,18 +1640,6 @@
      "edad": 24,
      "pais": "Jamaica",
      "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/316269.png",
-     "lesionado": false
-    },
-    {
-     "id": "199032",
-     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
-     "nombre": "Santiago Morales",
-     "dorsal": "20",
-     "posicion": "Defender",
-     "posCorta": "D",
-     "edad": 25,
-     "pais": "Argentina",
-     "foto": null,
      "lesionado": false
     },
     {
@@ -1757,6 +1737,18 @@
      "posCorta": "M",
      "edad": 23,
      "pais": "Venezuela",
+     "foto": null,
+     "lesionado": false
+    },
+    {
+     "id": "199032",
+     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+     "nombre": "Santiago Morales",
+     "dorsal": "20",
+     "posicion": "Midfielder",
+     "posCorta": "M",
+     "edad": 19,
+     "pais": "USA",
      "foto": null,
      "lesionado": false
     },
@@ -1943,6 +1935,20 @@
    ],
    "noticias": [
     {
+     "titulo": "Tevez reveals how 'special' Messi told him he would play at farewell match",
+     "resumen": "Carlos Tevez thanks Lionel Messi for agreeing to play in his final match in front of fans in Buenos Aires.",
+     "fecha": "2026-12-18T11:42:49Z",
+     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_COM_SOC_Interview_Tevez_reveals_how_special_Messi_told_him_he_would_play_at_farewell_match_2026/dm_261218_COM_SOC_Interview_Tevez_reveals_how_special_Messi_told_him_he_would_play_at_farewell_match_2026.jpg",
+     "link": "https://www.espn.com/video/clip/_/id/50817354/tevez-reveals-how-special-messi-told-play-farewell-match"
+    },
+    {
+     "titulo": "For Vancouver, more than just MLS Cup is at stake -- so is the Whitecaps' future",
+     "resumen": "Vancouver is buzzing with the prospect of the Whitecaps lifting MLS Cup, but more than that, the city is desperate to keep its team from moving.",
+     "fecha": "2026-12-18T08:52:31Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1218/r1761408_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50813380/mls-cup-vancouver-whitecaps-relocation-savethecaps"
+    },
+    {
      "titulo": "Mitrovic downplays Revs' past finals heartbreak ahead of MLS Cup",
      "resumen": "New England Revolution coach Marko Mitrovic said every club exists to win MLS Cup as his team looks to claim the trophy for the first time Friday against the Vancouver Whitecaps after falling short in its five previous finals appearances.",
      "fecha": "2026-12-17T23:15:25Z",
@@ -1957,13 +1963,6 @@
      "link": "https://www.espn.com/soccer/story/_/id/50812017/sorensen-defends-whitecaps-turf-field-predicts-electric-final-revs"
     },
     {
-     "titulo": "USMNT snubs left Revs keeper Turner '100%' with chip on shoulder",
-     "resumen": "New England Revolution goalkeeper Matt Turner said he's going into MLS Cup against the Vancouver Whitecaps on Dec. 18 with a chip on his shoulder following the disappointment of not playing for the United States at the World Cup.",
-     "fecha": "2026-12-17T18:50:51Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1217/r1760990_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50804427/usmnt-snubs-revolution-matt-turner"
-    },
-    {
      "titulo": "Orlando City hires Club América icon André Jardine to coach through 2030",
      "resumen": "Three-time Liga MX champion manager André Jardine was hired to coach MLS club Orlando City through 2030 on Thursday.",
      "fecha": "2026-12-17T16:40:53Z",
@@ -1976,13 +1975,6 @@
      "fecha": "2026-12-17T15:11:04Z",
      "imagen": "https://a.espncdn.com/photo/2026/1215/r1760358_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/50789828/mls-cup-predictions-vancouver-new-england"
-    },
-    {
-     "titulo": "Müller: Criticism of MLS not about pro-rel, just want every game to 'matter'",
-     "resumen": "Vancouver Whitecaps attacker Thomas Müller said Wednesday his criticism of MLS had nothing to do with a lack of promotion and relegation, but that he wished that every game mattered throughout the season.",
-     "fecha": "2026-12-17T01:33:39Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1217/r1760967_1024x576_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50803899/thomas-muller-mls-promotion-relegation"
     },
     {
      "titulo": "St. Louis GK Bürki stretchered off after collision in Open Cup final",
@@ -2627,6 +2619,13 @@
    "plantel": null,
    "noticias": [
     {
+     "titulo": "Ferrari shaken by second senior exit after Fred Vasseur",
+     "resumen": "Ferrari's head of track engineering, Matteo Togninalli, has left the team, marking the second big departure this week after the resignation of team principal Fred Vasseur on Monday.",
+     "fecha": "2026-12-18T10:45:51Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1218/r1761511_2_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/f1/story/_/id/50817001/ferrari-matteo-togninalli-fred-vasseur"
+    },
+    {
      "titulo": "Ferrari want harmony and humility from next F1 boss. So, no Christian Horner?",
      "resumen": "Ferrari's CEO has given no indication on who Fred Vasseur's replacement will be. Christian Horner, or someone else?",
      "fecha": "2026-12-17T16:52:35Z",
@@ -2660,13 +2659,6 @@
      "fecha": "2026-12-15T14:59:24Z",
      "imagen": "https://a.espncdn.com/photo/2026/0614/r1673029_1296x729_16-9.jpg",
      "link": "https://www.espn.com/f1/story/_/id/50789233/lewis-hamilton-fred-vasseur-ferrari-exit"
-    },
-    {
-     "titulo": "Why Fred Vasseur quit Ferrari -- and is Christian Horner the answer?",
-     "resumen": "Fred Vasseur's shock resignation from Ferrari raises two immediate questions -- why now, and is this the moment Formula 1's most frustrating team turns to Christian Horner?",
-     "fecha": "2026-12-14T14:59:34Z",
-     "imagen": "https://a.espncdn.com/photo/2025/0530/r1500349_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/50779310/ferrari-fred-vasseur-christian-horner-why"
     }
    ],
    "resultados": null,
