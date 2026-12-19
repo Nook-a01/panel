@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T06:16:52.307Z",
+ "actualizado": "2026-12-19T12:20:29.643Z",
  "feeds": {
   "boca": {
    "compitiendo": [
@@ -230,8 +230,9 @@
      "posCorta": "G",
      "edad": 31,
      "pais": "Colombia",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Alvaro_montero_in_2024.jpg/330px-Alvaro_montero_in_2024.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "195663",
@@ -324,7 +325,7 @@
      "dorsal": "17",
      "posicion": "Defender",
      "posCorta": "D",
-     "edad": 27,
+     "edad": 28,
      "pais": "Uruguay",
      "foto": null,
      "lesionado": false
@@ -1564,9 +1565,8 @@
      "posCorta": "G",
      "edad": 24,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg/330px-Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "231059",
@@ -1589,9 +1589,8 @@
      "posCorta": "D",
      "edad": 25,
      "pais": "Argentina",
-     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/15/Inter_Miami_CF_0-3_Orlando_City_SC_%2818_May_2025%29_134_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "231241",
@@ -1664,9 +1663,8 @@
      "posCorta": "D",
      "edad": 29,
      "pais": "Uruguay",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg/330px-Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "359239",
@@ -1714,9 +1712,8 @@
      "posCorta": "M",
      "edad": 34,
      "pais": "Brazil",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Casemiro_Brazil_V_Morocco_13_June_2026-76_%28cropped%29.jpg/330px-Casemiro_Brazil_V_Morocco_13_June_2026-76_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "174466",
@@ -1937,16 +1934,30 @@
    ],
    "noticias": [
     {
+     "titulo": "Müller celebrates 36th career title with Vancouver's MLS Cup",
+     "resumen": "Vancouver Whitecaps star Thomas Müller said the MLS Cup title the Canadian team lifted Friday holds a unique value alongside his 36 other career trophies because it's the 'first one for a whole city.",
+     "fecha": "2026-12-19T08:47:00Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1219/r1761875_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50825054/thomas-muller-celebrates-36th-career-title-vancouver-mls-cup"
+    },
+    {
      "titulo": "Vancouver wins 1st MLS Cup title as New England loses 6th straight final",
      "resumen": "The Vancouver Whitecaps won their first MLS Cup title after defeating the New England Revolution 1-0 in Friday night's final.",
-     "fecha": "2026-12-19T06:05:24Z",
+     "fecha": "2026-12-19T08:38:58Z",
      "imagen": "https://a.espncdn.com/photo/2026/1219/r1761861_2_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/50823158/mls-cup-2026-vancouver-whitecaps-new-england-revolution"
     },
     {
+     "titulo": "'Amazing' Matt Turner can't save New England from latest MLS Cup heartbreak",
+     "resumen": "New England Revolution coach Marko Mitrovic hailed goalkeeper Matt Turner for keeping his team in the game despite a 1-0 loss to Vancouver in the MLS Cup final.",
+     "fecha": "2026-12-19T06:31:45Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1219/r1761872_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50824869/matt-turner-mls-cup-final-saves-new-england-revolution-vancouver"
+    },
+    {
      "titulo": "Amid relocation threat, Whitecaps win Vancouver an emotional MLS Cup",
      "resumen": "There's no guarantee the Whitecaps will stay in Vancouver, but on Friday, that didn't matter: They beat the New England Revolution to lift MLS Cup.",
-     "fecha": "2026-12-19T06:00:10Z",
+     "fecha": "2026-12-19T06:30:38Z",
      "imagen": "https://a.espncdn.com/photo/2026/1219/r1761860_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/50823420/relocation-vancouver-whitecaps-win-mls-cup"
     },
@@ -1958,25 +1969,11 @@
      "link": "https://www.espn.com/soccer/story/_/id/42777641/mls-cup-all-winners-list-mvp-more-stats-know"
     },
     {
-     "titulo": "Whitecaps hang on vs. Revs to win first MLS Cup",
-     "resumen": "Whitecaps hang on vs. Revs to win first MLS Cup",
-     "fecha": "2026-12-19T05:25:11Z",
-     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/ss_20261218_232124686_379736124/ss_20261218_232124686_379736124.jpg",
-     "link": "https://www.espn.com/video/clip/_/id/50824135/whitecaps-hang-vs-revs-win-first-mls-cup"
-    },
-    {
      "titulo": "Every eliminated MLS team: What worked and what didn't in 2026, what needs improving in 2027?",
      "resumen": "After every team in MLS is eliminated from postseason contention, ESPN details the best and worst of their seasons, and their priorities for 2027.",
      "fecha": "2026-12-19T05:04:19Z",
      "imagen": "https://a.espncdn.com/photo/2026/1219/r1761862_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/50388883/every-eliminated-mls-team-worked-didnt-2026-needs-improving-2027"
-    },
-    {
-     "titulo": "Why USMNT wants Roberto Martinez as manager: attacking play and talent development",
-     "resumen": "After Mauricio Pochettino left for Man United, the sense inside the U.S. Soccer Federation was that they would go for another big name. But will Roberto Martinez prove to be the right choice?",
-     "fecha": "2026-12-18T22:50:04Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1218/r1761676_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50819788/usmnt-roberto-martinez-new-manager-reasons"
     },
     {
      "titulo": "St. Louis GK Bürki stretchered off after collision in Open Cup final",
@@ -2233,10 +2230,9 @@
       "color": "#6692FF",
       "numero": "30",
       "driverId": "lawson",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Liam_Lawson_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk%2C_Melbourne_%28028A7795%29.jpg/330px-Liam_Lawson_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk%2C_Melbourne_%28028A7795%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "foto": null,
       "logo": null,
-      "mio": false,
-      "fotoDeWiki": true
+      "mio": false
      },
      {
       "pos": 10,
