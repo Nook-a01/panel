@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T15:11:07.638Z",
+ "actualizado": "2026-12-21T22:37:20.434Z",
  "timezone": "America/Argentina/Buenos_Aires",
  "feeds": [
   {
@@ -11,7 +11,7 @@
    "color": "#f2c400",
    "ruta": "soccer",
    "liga": "arg.1",
-   "total": 5,
+   "total": 4,
    "proximos": 0
   },
   {
@@ -76,28 +76,6 @@
   }
  ],
  "eventos": [
-  {
-   "id": "espn-401913961",
-   "miLado": "visitante",
-   "idEspn": "401913961",
-   "liga": "conmebol.sudamericana",
-   "ruta": "soccer",
-   "feedId": "boca",
-   "feedLabel": "Boca Juniors",
-   "sport": "futbol",
-   "emoji": "⚽",
-   "titulo": "Atlético-MG vs Boca Juniors",
-   "inicio": "2026-11-21T22:30Z",
-   "horaConfirmada": true,
-   "competicion": "CONMEBOL Sudamericana",
-   "sede": "Metropolitano Roberto Meléndez",
-   "local": "Atlético-MG",
-   "visitante": "Boca Juniors",
-   "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/7632.png",
-   "logoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
-   "finalizado": true,
-   "marcador": "0 - 2"
-  },
   {
    "id": "espn-401933739",
    "miLado": "local",
