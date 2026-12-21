@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T23:31:16.256Z",
+ "actualizado": "2026-12-21T05:34:33.256Z",
  "feeds": {
   "boca": {
    "compitiendo": [
@@ -243,8 +243,9 @@
      "posCorta": "G",
      "edad": 38,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Agustin-Marchesin.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "335580",
@@ -789,6 +790,20 @@
    ],
    "noticias": [
     {
+     "titulo": "Carlos Tevez & Lionel Messi score hat tricks in farewell match",
+     "resumen": "Carlos Tevez & Lionel Messi shine at La Bombonera as Tevez bids farewell to football.",
+     "fecha": "2026-12-21T01:45:21Z",
+     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_COM_SOC_Highlight_Carlos_Tevez_Lionel_Messi_score_hat_tricks_in_farewell_match__20261220_GLOBA/dm_261220_COM_SOC_Highlight_Carlos_Tevez_Lionel_Messi_score_hat_tricks_in_farewell_match__20261220_GLOBA.jpg",
+     "link": "https://www.espn.com/video/clip/_/id/50844118/carlos-tevez-lionel-messi-score-hat-tricks-farewell-match"
+    },
+    {
+     "titulo": "Carlos Tevez scores long-distance stunner in farewell match",
+     "resumen": "Carlos Tevez scores from range in his final match at La Bombonera in Argentina.",
+     "fecha": "2026-12-21T00:14:26Z",
+     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_COM_SOC_Highlight_Carlos_Tevez_scores_long_distance_stunner_in_farewell_match_20261220_GLOBAL/dm_261220_COM_SOC_Highlight_Carlos_Tevez_scores_long_distance_stunner_in_farewell_match_20261220_GLOBAL.jpg",
+     "link": "https://www.espn.com/video/clip/_/id/50843047/carlos-tevez-scores-long-distance-stunner-farewell-match"
+    },
+    {
      "titulo": "How Santiago Espíndola, 18, turned River Plate's season around",
      "resumen": "In danger of missing a second successive Copa Libertadores, River Plate turned to a teenager. Now Santiago Espíndola has Los Millonarios dreaming of continental domination again.",
      "fecha": "2026-12-20T11:32:26Z",
@@ -843,20 +858,6 @@
      "fecha": "2026-05-30T01:50:14Z",
      "imagen": "https://a.espncdn.com/photo/2026/0530/r1665593_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/48915325/world-cup-winner-nicolas-otamendi-signs-boyhood-club-river-plate"
-    },
-    {
-     "titulo": "Boca Juniors plans Bombonera expansion to 80,000 seats",
-     "resumen": "After River Plate presented a project to roof its Monumental Stadium, arch-rival Boca Juniors announced it will expand the capacity of La Bombonera in the stadium's biggest ever makeover.",
-     "fecha": "2026-03-11T20:48:01Z",
-     "imagen": null,
-     "link": "https://www.espn.com/soccer/story/_/id/48176804/boca-juniors-plans-bombonera-expansion-80000-seats"
-    },
-    {
-     "titulo": "Argentine clubs to strike in response to Tapia travel ban",
-     "resumen": "Professional clubs in Argentina have agreed to strike from March 5-8 in protest against what they consider judicial persecution of Argentine Football Association president Claudio Tapia.",
-     "fecha": "2026-02-23T23:11:29Z",
-     "imagen": "https://a.espncdn.com/photo/2024/0530/r1339308_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/48017429/argentine-clubs-strike-response-tapia-travel-ban"
     }
    ],
    "resultados": null,
@@ -932,9 +933,8 @@
      "posCorta": "G",
      "edad": 32,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Juan_Musso_Argentina_v_Spain_19_July_2026-261.jpg/330px-Juan_Musso_Argentina_v_Spain_19_July_2026-261.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "167192",
@@ -957,9 +957,8 @@
      "posCorta": "G",
      "edad": 34,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Emiliano_Martinez_Argentina_v_Egypt_7_July_2026-093_%28cropped%29.jpg/330px-Emiliano_Martinez_Argentina_v_Egypt_7_July_2026-093_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "233945",
@@ -1162,9 +1161,8 @@
      "posCorta": "M",
      "edad": 25,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Enzo_Fernandez_Argentina_v_Spain_19_July_2026-161_%28cropped%29.jpg/330px-Enzo_Fernandez_Argentina_v_Spain_19_July_2026-161_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "277206",
@@ -1241,6 +1239,20 @@
    ],
    "noticias": [
     {
+     "titulo": "Carlos Tevez & Lionel Messi score hat tricks in farewell match",
+     "resumen": "Carlos Tevez & Lionel Messi shine at La Bombonera as Tevez bids farewell to football.",
+     "fecha": "2026-12-21T01:45:21Z",
+     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_COM_SOC_Highlight_Carlos_Tevez_Lionel_Messi_score_hat_tricks_in_farewell_match__20261220_GLOBA/dm_261220_COM_SOC_Highlight_Carlos_Tevez_Lionel_Messi_score_hat_tricks_in_farewell_match__20261220_GLOBA.jpg",
+     "link": "https://www.espn.com/video/clip/_/id/50844118/carlos-tevez-lionel-messi-score-hat-tricks-farewell-match"
+    },
+    {
+     "titulo": "Lionel Messi assists his Inter Miami manager in Tevez farewell",
+     "resumen": "Lionel Messi gets an assist for Kily González in Carlos Tevez's farewell match at La Bombonera in Argentina.",
+     "fecha": "2026-12-21T00:25:21Z",
+     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_COM_SOC_Highlight_Lionel_Messi_assists_his_Inter_Miami_manager_in_Tevez_farewell_20261220_GLOBAL/dm_261220_COM_SOC_Highlight_Lionel_Messi_assists_his_Inter_Miami_manager_in_Tevez_farewell_20261220_GLOBAL.jpg",
+     "link": "https://www.espn.com/video/clip/_/id/50843217/lionel-messi-assists-inter-miami-manager-tevez-farewell"
+    },
+    {
      "titulo": "Burley doubts if Martinez is the correct head coach for USMNT",
      "resumen": "The FC TV crew react to reports linking Roberto Martinez to the USMNT head coach position.",
      "fecha": "2026-12-18T23:33:38Z",
@@ -1269,13 +1281,6 @@
      "link": "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban"
     },
     {
-     "titulo": "FIFA to refocus Peace Prize after backlash to awarding it to President Trump",
-     "resumen": "FIFA will \"relaunch\" its controversial Peace Prize following widespread criticism over handing the inaugural award to U.S. President Donald Trump.",
-     "fecha": "2026-12-16T17:49:12Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1216/r1760717_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50799464/fifa-refocus-peace-prize-football-award-president-trump"
-    },
-    {
      "titulo": "FIFA shuts down plan for 64-team World Cup in 2030, entry quotas agreed for 48",
      "resumen": "FIFA shut down a proposal for a 64-team men's World Cup in 2030 by confirming entry quotas Thursday for another edition of 48 teams.",
      "fecha": "2026-12-16T17:01:18Z",
@@ -1297,25 +1302,11 @@
      "link": "https://www.espn.com/soccer/story/_/id/50774340/usmnt-sullivan-hall-cherundolo-pochettino"
     },
     {
-     "titulo": "Sullivan scores twice as U.S. wins first game since Pochettino exit",
-     "resumen": "Cavan Sullivan scored a pair of goals to lead the United States to a 4-0 friendly win over Jamaica in Fort Lauderdale, Florida, on Sunday, its first game since the departure of manager Mauricio Pochettino.",
-     "fecha": "2026-12-13T23:56:40Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1213/r1759627_1296x729_16-9.jpg",
-     "link": "http://www.espn.com/soccer/report/_/gameId/401930977"
-    },
-    {
      "titulo": "USMNT player ratings: Cavan Sullivan gets 9 as USA's next gen thumps Jamaica",
      "resumen": "Cavan Sullivan was the star of the show as a youthful USMNT made light work of Jamaica in Fort Lauderdale on Sunday.",
      "fecha": "2026-12-13T23:19:54Z",
      "imagen": "https://a.espncdn.com/photo/2026/1213/r1759631_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/50773742/usmnt-player-ratings-sullivan-jamaica-next-generation"
-    },
-    {
-     "titulo": "Mauricio Pochettino gets a winning send-off from USMNT",
-     "resumen": "Jeff Carlisle breaks down Pochettino's final game as head coach with a 2-0 win over Haiti in the Concacaf Nations League quarterfinals.",
-     "fecha": "2026-11-18T14:15:24Z",
-     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1118/dm_261118_USMNT1117/dm_261118_USMNT1117.jpg",
-     "link": "https://www.espn.com/video/clip/_/id/50520502/mauricio-pochettino-gets-winning-send-usmnt"
     }
    ],
    "resultados": null,
@@ -1557,9 +1548,8 @@
      "posCorta": "G",
      "edad": 24,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg/330px-Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "231059",
@@ -1582,9 +1572,8 @@
      "posCorta": "D",
      "edad": 25,
      "pais": "Argentina",
-     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/15/Inter_Miami_CF_0-3_Orlando_City_SC_%2818_May_2025%29_134_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "231241",
@@ -1595,9 +1584,8 @@
      "posCorta": "D",
      "edad": 30,
      "pais": "Spain",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Sergio_Reguil%C3%B3n_2018.jpg/330px-Sergio_Reguil%C3%B3n_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "285473",
@@ -1608,9 +1596,8 @@
      "posCorta": "D",
      "edad": 27,
      "pais": "Argentina",
-     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/11/Facundo_Mura.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "402696",
@@ -1669,9 +1656,8 @@
      "posCorta": "D",
      "edad": 29,
      "pais": "Uruguay",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg/330px-Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "359239",
@@ -1682,9 +1668,8 @@
      "posCorta": "D",
      "edad": 21,
      "pais": "Dominican Republic",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg/330px-Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "401415",
@@ -1719,9 +1704,8 @@
      "posCorta": "M",
      "edad": 34,
      "pais": "Brazil",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Casemiro_Brazil_V_Morocco_13_June_2026-76_%28cropped%29.jpg/330px-Casemiro_Brazil_V_Morocco_13_June_2026-76_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "174466",
@@ -1930,6 +1914,20 @@
    ],
    "noticias": [
     {
+     "titulo": "Carlos Tevez & Lionel Messi score hat tricks in farewell match",
+     "resumen": "Carlos Tevez & Lionel Messi shine at La Bombonera as Tevez bids farewell to football.",
+     "fecha": "2026-12-21T01:45:21Z",
+     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_COM_SOC_Highlight_Carlos_Tevez_Lionel_Messi_score_hat_tricks_in_farewell_match__20261220_GLOBA/dm_261220_COM_SOC_Highlight_Carlos_Tevez_Lionel_Messi_score_hat_tricks_in_farewell_match__20261220_GLOBA.jpg",
+     "link": "https://www.espn.com/video/clip/_/id/50844118/carlos-tevez-lionel-messi-score-hat-tricks-farewell-match"
+    },
+    {
+     "titulo": "Lionel Messi assists his Inter Miami manager in Tevez farewell",
+     "resumen": "Lionel Messi gets an assist for Kily González in Carlos Tevez's farewell match at La Bombonera in Argentina.",
+     "fecha": "2026-12-21T00:25:21Z",
+     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_COM_SOC_Highlight_Lionel_Messi_assists_his_Inter_Miami_manager_in_Tevez_farewell_20261220_GLOBAL/dm_261220_COM_SOC_Highlight_Lionel_Messi_assists_his_Inter_Miami_manager_in_Tevez_farewell_20261220_GLOBAL.jpg",
+     "link": "https://www.espn.com/video/clip/_/id/50843217/lionel-messi-assists-inter-miami-manager-tevez-farewell"
+    },
+    {
      "titulo": "The Whitecaps win MLS Cup",
      "resumen": "Jeff Carlisle recaps the Whitecaps MLS Title match against the Revolution.",
      "fecha": "2026-12-19T20:48:56Z",
@@ -1956,20 +1954,6 @@
      "fecha": "2026-12-19T06:31:45Z",
      "imagen": "https://a.espncdn.com/photo/2026/1219/r1761872_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/50824869/matt-turner-mls-cup-final-saves-new-england-revolution-vancouver"
-    },
-    {
-     "titulo": "MLS Cup: All-time winners list, MVP and more stats to know",
-     "resumen": "MLS Cup is the league's championship game. Check out the all-time winners list, MVPs and more.",
-     "fecha": "2026-12-19T05:46:45Z",
-     "imagen": "https://a.espncdn.com/photo/2023/1208/r1263820_608x342_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/42777641/mls-cup-all-winners-list-mvp-more-stats-know"
-    },
-    {
-     "titulo": "Every eliminated MLS team: What worked and what didn't in 2026, what needs improving in 2027?",
-     "resumen": "After every team in MLS is eliminated from postseason contention, ESPN details the best and worst of their seasons, and their priorities for 2027.",
-     "fecha": "2026-12-19T05:04:19Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1219/r1761862_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50388883/every-eliminated-mls-team-worked-didnt-2026-needs-improving-2027"
     },
     {
      "titulo": "St. Louis GK Bürki stretchered off after collision in Open Cup final",

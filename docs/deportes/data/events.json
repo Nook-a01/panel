@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T18:05:22.256Z",
+ "actualizado": "2026-12-21T05:34:33.256Z",
  "timezone": "America/Argentina/Buenos_Aires",
  "feeds": [
   {
@@ -59,7 +59,7 @@
    "color": "#ff2d2d",
    "ruta": null,
    "liga": null,
-   "total": 6,
+   "total": 5,
    "proximos": 0
   },
   {
@@ -76,27 +76,6 @@
   }
  ],
  "eventos": [
-  {
-   "feedId": "f1",
-   "feedLabel": "Fórmula 1",
-   "sport": "f1",
-   "emoji": "🏎️",
-   "competicion": "Fórmula 1 2026 · Ronda 21",
-   "sede": "Las Vegas Strip Street Circuit, USA",
-   "local": null,
-   "visitante": null,
-   "logoLocal": null,
-   "logoVisitante": null,
-   "finalizado": true,
-   "marcador": null,
-   "horaConfirmada": true,
-   "id": "f1-2026-21-q",
-   "anio": 2026,
-   "ronda": "21",
-   "sesion": "Clasificación",
-   "titulo": "GP Las Vegas · Clasificación",
-   "inicio": "2026-11-21T04:00:00.000Z"
-  },
   {
    "id": "espn-600061665",
    "miLado": null,
