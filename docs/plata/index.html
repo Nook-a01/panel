@@ -18,7 +18,7 @@
    la app vieja. Si cambió, se recarga sola una vez. Subí el número acá Y en
    plata/version.txt cuando cambie esta página. */
 (function () {
-  var ESTA = "43";
+  var ESTA = "44";
   try { window.__plataVersion = ESTA; } catch (e) {}
   function revisar() {
     fetch("version.txt", { cache: "no-store" })
@@ -3650,7 +3650,12 @@ function diasEntreISO(a, b){
    de un mes a otro; el importe sí. Un fijo con `montoVariable` (los servicios)
    se acepta con cualquier importe; el resto pide que no se haya ido muy lejos,
    para que «Apple» no se lleve puesta cualquier compra de Apple. */
-const MP_DIAS_ALIAS = 35;        // el pago puede caer bastante lejos del día pactado
+/* La ventana no es simétrica. Un fijo se paga el día pactado o despues, nunca
+   un mes antes: si fuera simétrica, el alquiler pagado el 11/12 cruzaria con la
+   proyeccion del 10/01, que esta a 30 dias, y enero quedaria sin alquiler. Hacia
+   atras se permiten unos pocos dias, para el que paga adelantado. */
+const MP_DIAS_ALIAS_ANTES = 10;  // el pago puede adelantarse al día pactado
+const MP_DIAS_ALIAS_DESPUES = 35;// y atrasarse bastante mas
 const MP_DIF_ALIAS = 0.25;       // si el fijo no es de monto variable
 
 function recDeSrc(src){
@@ -3709,8 +3714,9 @@ function cruzarConMP(){
     pagos.forEach(g => {
       if(usados.has(g.id) || g.tipo !== p.tipo) return;
       if(!pegaAlias(g, alias)) return;
-      const dias = Math.abs(diasEntreISO(g.fecha, p.fecha));
-      if(dias > MP_DIAS_ALIAS) return;
+      const desfase = diasEntreISO(g.fecha, p.fecha);   // + si el pago es posterior
+      if(desfase < -MP_DIAS_ALIAS_ANTES || desfase > MP_DIAS_ALIAS_DESPUES) return;
+      const dias = Math.abs(desfase);
       const dif = Math.abs((Number(g.monto)||0) - monto);
       // Un servicio puede venir la mitad o el doble; una suscripción no.
       if(!(rec && rec.montoVariable) && dif > Math.max(500, monto * MP_DIF_ALIAS)) return;
