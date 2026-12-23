@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T07:12:41.898Z",
+ "actualizado": "2026-12-23T14:52:10.383Z",
  "feeds": {
   "boca": {
    "compitiendo": [
@@ -419,9 +419,8 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg/330px-Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "152706",
@@ -1028,8 +1027,9 @@
      "posCorta": "D",
      "edad": 38,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Nicolas_Otamendi_Argentina_v_Spain_19_July_2026-059_%28cropped%29.jpg/330px-Nicolas_Otamendi_Argentina_v_Spain_19_July_2026-059_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "249663",
@@ -1064,9 +1064,8 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg/330px-Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "174466",
@@ -1077,9 +1076,8 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg/330px-Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "320760",
@@ -1102,9 +1100,8 @@
      "posCorta": "M",
      "edad": 30,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Giovani_Lo_Celso_Argentina_v_Spain_19_July_2026-058.jpg/330px-Giovani_Lo_Celso_Argentina_v_Spain_19_July_2026-058.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "228393",
@@ -1242,6 +1239,13 @@
    ],
    "noticias": [
     {
+     "titulo": "Nigeria proud of Amaju Pinnick's 2030 FIFA World Cup appointment",
+     "resumen": "Chairman of Nigeria's National Sports Commission Shehu Dikko says the country is proud of the appointment of former NFF president Amaju Pinnick to the Advisory Council of the Morocco 2030 Foundation.",
+     "fecha": "2026-12-23T07:34:44Z",
+     "imagen": "https://a.espncdn.com/photo/2022/0413/r999053_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/espn/story/_/id/50865245/nigeria-proud-amaju-pinnick-2030-fifa-world-cup-appointment"
+    },
+    {
      "titulo": "Martínez hopes to continue the USMNT's 'great momentum'",
      "resumen": "Roberto Martínez speaks about facing Mexico in his first match in charge of the USMNT.",
      "fecha": "2026-12-22T09:36:38Z",
@@ -1282,13 +1286,6 @@
      "fecha": "2026-12-21T01:45:21Z",
      "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_COM_SOC_Highlight_Carlos_Tevez_Lionel_Messi_score_hat_tricks_in_farewell_match__20261220_GLOBA/dm_261220_COM_SOC_Highlight_Carlos_Tevez_Lionel_Messi_score_hat_tricks_in_farewell_match__20261220_GLOBA.jpg",
      "link": "https://www.espn.com/video/clip/_/id/50844118/carlos-tevez-lionel-messi-score-hat-tricks-farewell-match"
-    },
-    {
-     "titulo": "Burley doubts if Martinez is the correct head coach for USMNT",
-     "resumen": "The FC TV crew react to reports linking Roberto Martinez to the USMNT head coach position.",
-     "fecha": "2026-12-18T23:33:38Z",
-     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1218/dm_261218_COM_SOC_Analysis_Burley_doubts_if_Martinez_is_the_correct_head_coach_for_USMNT_GLOBAL_2026-12-18/dm_261218_COM_SOC_Analysis_Burley_doubts_if_Martinez_is_the_correct_head_coach_for_USMNT_GLOBAL_2026-12-18.jpg",
-     "link": "https://www.espn.com/video/clip/_/id/50821573/burley-doubts-martinez-correct-head-coach-usmnt"
     },
     {
      "titulo": "Tevez reveals how 'special' Messi told him he would play at farewell match",
@@ -1549,8 +1546,9 @@
      "posCorta": "G",
      "edad": 24,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg/330px-Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "231059",
@@ -1573,8 +1571,9 @@
      "posCorta": "D",
      "edad": 25,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/15/Inter_Miami_CF_0-3_Orlando_City_SC_%2818_May_2025%29_134_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "231241",
@@ -1585,8 +1584,9 @@
      "posCorta": "D",
      "edad": 30,
      "pais": "Spain",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Sergio_Reguil%C3%B3n_2018.jpg/330px-Sergio_Reguil%C3%B3n_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "285473",
@@ -1597,8 +1597,9 @@
      "posCorta": "D",
      "edad": 27,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/11/Facundo_Mura.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "402696",
@@ -1645,8 +1646,9 @@
      "posCorta": "D",
      "edad": 29,
      "pais": "Uruguay",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg/330px-Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "359239",
@@ -1657,8 +1659,9 @@
      "posCorta": "D",
      "edad": 21,
      "pais": "Dominican Republic",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg/330px-Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "401415",
@@ -1693,9 +1696,8 @@
      "posCorta": "M",
      "edad": 34,
      "pais": "Brazil",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Casemiro_Brazil_V_Morocco_13_June_2026-76_%28cropped%29.jpg/330px-Casemiro_Brazil_V_Morocco_13_June_2026-76_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "174466",
@@ -1706,9 +1708,8 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg/330px-Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "315594",
@@ -1917,6 +1918,20 @@
    ],
    "noticias": [
     {
+     "titulo": "Man United should sign Robert Lewandowski to avoid relegation - Paul Scholes",
+     "resumen": "Former Manchester United midfielder Paul Scholes has suggested that the club should attempt to sign Robert Lewandowski in the January transfer window.",
+     "fecha": "2026-12-23T09:17:42Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1129/r1752869_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50865573/man-united-robert-lewandowski-relegation-paul-scholes"
+    },
+    {
+     "titulo": "From Vancouver's glory to Messi's MVP three-peat: 2026 MLS season in review",
+     "resumen": "The 2026 MLS season ended with the Vancouver Whitecaps taking home the cup, though it has been a campaign to remember for a number of reasons.",
+     "fecha": "2026-12-23T09:11:46Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1222/r1763385_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50860188/mls-2026-messi-mvp-vancouver-whitecaps"
+    },
+    {
      "titulo": "Whitecaps win in MLS Cup nears 1.3M viewers, biggest audience in 4 years",
      "resumen": "The Vancouver Whitecaps win over the New England Revolution in last Friday's MLS Cup turned in the league's highest television audience in four years.",
      "fecha": "2026-12-23T02:15:19Z",
@@ -1943,20 +1958,6 @@
      "fecha": "2026-12-21T01:45:21Z",
      "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_COM_SOC_Highlight_Carlos_Tevez_Lionel_Messi_score_hat_tricks_in_farewell_match__20261220_GLOBA/dm_261220_COM_SOC_Highlight_Carlos_Tevez_Lionel_Messi_score_hat_tricks_in_farewell_match__20261220_GLOBA.jpg",
      "link": "https://www.espn.com/video/clip/_/id/50844118/carlos-tevez-lionel-messi-score-hat-tricks-farewell-match"
-    },
-    {
-     "titulo": "Thomas Müller says some MLS players 'wouldn't play here' if they worked harder",
-     "resumen": "Thomas Müller has once again criticized aspects of MLS, saying there are a number of players in the league who would be playing elsewhere if they worked harder.",
-     "fecha": "2026-12-19T20:29:50Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1219/r1762051_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50829342/thomas-muller-mls-players-work-cup-final-vancouver-whitecaps"
-    },
-    {
-     "titulo": "Müller celebrates 36th career title with Vancouver's MLS Cup",
-     "resumen": "Vancouver Whitecaps star Thomas Müller said the MLS Cup title the Canadian team lifted Friday holds a unique value alongside his 36 other career trophies because it's the 'first one for a whole city.",
-     "fecha": "2026-12-19T08:47:00Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1219/r1761875_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50825054/thomas-muller-celebrates-36th-career-title-vancouver-mls-cup"
     },
     {
      "titulo": "St. Louis GK Bürki stretchered off after collision in Open Cup final",
@@ -2085,10 +2086,9 @@
       "color": "#00D2BE",
       "numero": "12",
       "driverId": "antonelli",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/2026-08-23_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3010.jpg/330px-2026-08-23_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3010.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "foto": null,
       "logo": null,
-      "mio": false,
-      "fotoDeWiki": true
+      "mio": false
      },
      {
       "pos": 2,
@@ -2602,18 +2602,18 @@
    "plantel": null,
    "noticias": [
     {
+     "titulo": "Who will be Ferrari's next F1 boss? Rivola, Horner and the leading candidates",
+     "resumen": "From MotoGP champion Massimo Rivola to former Red Bull chief Christian Horner, ESPN assesses the contenders to replace Fred Vasseur at Ferrari.",
+     "fecha": "2026-12-23T07:37:46Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1218/r1761562_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/f1/story/_/id/50810720/ferrari-contenders-fred-vasseur-christian-horner"
+    },
+    {
      "titulo": "Were F1's 2026 rules a disaster? Or could they help shape the sport's future?",
      "resumen": "F1's 2026 rules had countless critics, and they'll be phased out in little more than three years, but did they contain a silver lining for the sport?",
      "fecha": "2026-12-23T07:12:02Z",
      "imagen": "https://a.espncdn.com/photo/2026/0408/r1640382_1296x729_16-9.jpg",
      "link": "https://www.espn.com/racing/f1/story/_/id/50849535/formula-1-2026-regulations"
-    },
-    {
-     "titulo": "Who will be Ferrari's next F1 boss? Rivola, Horner and the leading candidates",
-     "resumen": "From MotoGP champion Massimo Rivola to former Red Bull chief Christian Horner, ESPN assesses the contenders to replace Fred Vasseur at Ferrari.",
-     "fecha": "2026-12-22T07:31:38Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1218/r1761562_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/50810720/ferrari-contenders-fred-vasseur-christian-horner"
     },
     {
      "titulo": "Colapinto thanks Tevez after 'fulfilling dream' of playing in farewell match",
