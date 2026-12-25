@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T02:32:50.148Z",
+ "actualizado": "2026-12-25T10:26:14.229Z",
  "feeds": {
   "boca": {
    "compitiendo": [
@@ -238,8 +238,9 @@
      "posCorta": "G",
      "edad": 38,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Agustin-Marchesin.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "335580",
@@ -994,8 +995,9 @@
      "posCorta": "D",
      "edad": 29,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Gonzalo_Montiel_Argentina_v_Spain_19_July_2026-265.jpg/330px-Gonzalo_Montiel_Argentina_v_Spain_19_July_2026-265.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "233937",
@@ -1018,8 +1020,9 @@
      "posCorta": "D",
      "edad": 28,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg/330px-Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "119289",
@@ -1042,8 +1045,9 @@
      "posCorta": "D",
      "edad": 27,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Facundo_Medina_Argentina_v_Spain_19_July_2026-212_%28cropped%29.jpg/330px-Facundo_Medina_Argentina_v_Spain_19_July_2026-212_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "164826",
@@ -1054,8 +1058,9 @@
      "posCorta": "D",
      "edad": 28,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Nahuel_Molina_Argentina_v_Spain_19_July_2026-023.jpg/330px-Nahuel_Molina_Argentina_v_Spain_19_July_2026-023.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "153115",
@@ -1078,8 +1083,9 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg/330px-Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "320760",
@@ -1242,9 +1248,16 @@
     {
      "titulo": "Nigerian football needs saving, so here are five ways the NFF can do that",
      "resumen": "The appointment of a Normalization Committee by FIFA presents Nigerian football with perhaps the biggest opportunity ever to address a lot of the structural problems that have plagued the country's the game.",
-     "fecha": "2026-12-24T08:55:22Z",
+     "fecha": "2026-12-25T09:22:41Z",
      "imagen": "https://a.espncdn.com/photo/2025/1117/r1576686_1296x729_16-9.jpg",
      "link": "https://www.espn.com/espn/story/_/id/50871895/nigerian-football-needs-saving-here-five-ways-nff-do-that"
+    },
+    {
+     "titulo": "Roberto Martínez is a risky USMNT coach hire for these three reasons",
+     "resumen": "If Martinez is going to be a successful USMNT coach, he'll need do three things we've never seen him do before.",
+     "fecha": "2026-12-25T08:35:13Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1224/r1763808_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal"
     },
     {
      "titulo": "Nigeria proud of Amaju Pinnick's 2030 FIFA World Cup appointment",
@@ -1273,13 +1286,6 @@
      "fecha": "2026-12-21T14:51:21Z",
      "imagen": "https://a.espncdn.com/photo/2026/1221/r1762743_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/50846666/usmnt-roberto-martinez-pochettino-ussf-world-cup"
-    },
-    {
-     "titulo": "ESPN's (unofficial) South African Football Awards for 2026",
-     "resumen": "In terms of both club and international achievements, 2026 was an historic year for South African football.",
-     "fecha": "2026-12-21T10:22:30Z",
-     "imagen": "https://a.espncdn.com/photo/2026/0915/r1716929_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/espn/story/_/id/50847152/espn-unofficial-south-african-football-awards-2026"
     },
     {
      "titulo": "Lionel Messi assists his Inter Miami manager in Tevez farewell",
@@ -1716,8 +1722,9 @@
      "posCorta": "M",
      "edad": 32,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg/330px-Rodrigo_De_Paul_Argentina_v_Egypt_7_July_2026-238_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "315594",
@@ -2612,7 +2619,7 @@
     {
      "titulo": "Who will be Ferrari's next F1 boss? Rivola, Horner and the leading candidates",
      "resumen": "From MotoGP champion Massimo Rivola to former Red Bull chief Christian Horner, ESPN assesses the contenders to replace Fred Vasseur at Ferrari.",
-     "fecha": "2026-12-24T09:19:12Z",
+     "fecha": "2026-12-25T07:59:41Z",
      "imagen": "https://a.espncdn.com/photo/2026/1218/r1761562_1296x729_16-9.jpg",
      "link": "https://www.espn.com/f1/story/_/id/50810720/ferrari-contenders-fred-vasseur-christian-horner"
     },
