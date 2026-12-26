@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T08:48:45.812Z",
+ "actualizado": "2026-12-26T02:57:41.201Z",
  "timezone": "America/Argentina/Buenos_Aires",
  "feeds": [
   {
@@ -11,7 +11,7 @@
    "color": "#f2c400",
    "ruta": "soccer",
    "liga": "arg.1",
-   "total": 35,
+   "total": 34,
    "proximos": 31
   },
   {
@@ -71,33 +71,11 @@
    "color": "#ffb300",
    "ruta": "mma",
    "liga": "ufc",
-   "total": 11,
-   "proximos": 9
+   "total": 12,
+   "proximos": 10
   }
  ],
  "eventos": [
-  {
-   "id": "espn-401933757",
-   "miLado": "local",
-   "idEspn": "401933757",
-   "liga": "arg.1",
-   "ruta": "soccer",
-   "feedId": "boca",
-   "feedLabel": "Boca Juniors",
-   "sport": "futbol",
-   "emoji": "⚽",
-   "titulo": "Boca Juniors vs Independiente Rivadavia",
-   "inicio": "2026-11-26T00:00Z",
-   "horaConfirmada": true,
-   "competicion": "Argentine Liga Profesional de Fútbol",
-   "sede": "Alberto José Armando (La Bombonera)",
-   "local": "Boca Juniors",
-   "visitante": "Independiente Rivadavia",
-   "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
-   "logoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/9744.png",
-   "finalizado": true,
-   "marcador": "2 - 0"
-  },
   {
    "id": "espn-401933727",
    "miLado": "visitante",
@@ -751,6 +729,28 @@
    "visitante": "Inter Miami CF",
    "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/17606.png",
    "logoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/20232.png",
+   "finalizado": false,
+   "marcador": null
+  },
+  {
+   "id": "espn-600064100",
+   "miLado": null,
+   "idEspn": "600064100",
+   "liga": "ufc",
+   "ruta": "mma",
+   "feedId": "ufc",
+   "feedLabel": "UFC",
+   "sport": "ufc",
+   "emoji": "🥊",
+   "titulo": "UFC Fight Night: Vegas",
+   "inicio": "2027-03-06T22:00Z",
+   "horaConfirmada": true,
+   "competicion": "Ultimate Fighting Championship",
+   "sede": "Meta APEX",
+   "local": null,
+   "visitante": null,
+   "logoLocal": null,
+   "logoVisitante": null,
    "finalizado": false,
    "marcador": null
   },
