@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T02:57:41.201Z",
+ "actualizado": "2026-12-28T06:22:09.555Z",
  "timezone": "America/Argentina/Buenos_Aires",
  "feeds": [
   {
@@ -35,7 +35,7 @@
    "color": "#f7b5cd",
    "ruta": "soccer",
    "liga": "usa.1",
-   "total": 21,
+   "total": 20,
    "proximos": 19
   },
   {
@@ -76,28 +76,6 @@
   }
  ],
  "eventos": [
-  {
-   "id": "espn-401933727",
-   "miLado": "visitante",
-   "idEspn": "401933727",
-   "liga": "usa.1",
-   "ruta": "soccer",
-   "feedId": "intermiami",
-   "feedLabel": "Inter Miami",
-   "sport": "futbol",
-   "emoji": "🩷",
-   "titulo": "Columbus Crew vs Inter Miami CF",
-   "inicio": "2026-11-28T01:00Z",
-   "horaConfirmada": true,
-   "competicion": "MLS",
-   "sede": "ScottsMiracle-Gro Field",
-   "local": "Columbus Crew",
-   "visitante": "Inter Miami CF",
-   "logoLocal": "https://a.espncdn.com/i/teamlogos/soccer/500/183.png",
-   "logoVisitante": "https://a.espncdn.com/i/teamlogos/soccer/500/20232.png",
-   "finalizado": true,
-   "marcador": "1 - 0"
-  },
   {
    "feedId": "f1",
    "feedLabel": "Fórmula 1",
