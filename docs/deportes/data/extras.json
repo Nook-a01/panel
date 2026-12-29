@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T09:30:17.120Z",
+ "actualizado": "2026-12-29T17:57:58.244Z",
  "feeds": {
   "boca": {
    "compitiendo": [
@@ -238,9 +238,8 @@
      "posCorta": "G",
      "edad": 38,
      "pais": "Argentina",
-     "foto": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Agustin-Marchesin.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "335580",
@@ -611,8 +610,9 @@
      "posCorta": "F",
      "edad": 37,
      "pais": "Ecuador",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Enner_Valencia_Cote_D%27Ivoire_v_Ecuador_14_June_2026-95.jpg/330px-Enner_Valencia_Cote_D%27Ivoire_v_Ecuador_14_June_2026-95.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "260812",
@@ -1021,9 +1021,8 @@
      "posCorta": "D",
      "edad": 28,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg/330px-Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "119289",
@@ -1047,9 +1046,8 @@
      "posCorta": "D",
      "edad": 27,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Facundo_Medina_Argentina_v_Spain_19_July_2026-212_%28cropped%29.jpg/330px-Facundo_Medina_Argentina_v_Spain_19_July_2026-212_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "164826",
@@ -1216,9 +1214,8 @@
      "posCorta": "F",
      "edad": 24,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Giuliano_Simeone_Argentina_v_Spain_19_July_2026-268.jpg/330px-Giuliano_Simeone_Argentina_v_Spain_19_July_2026-268.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "311743",
@@ -1247,6 +1244,20 @@
    ],
    "noticias": [
     {
+     "titulo": "Mauricio Pochettino hints Balogun ban U-turn wasn't due to Trump",
+     "resumen": "Former USMNT coach Mauricio Pochettino suggested FIFA's decision to overturn Folarin Balogun's suspension during the World Cup was not caused by an intervention from President Donald Trump.",
+     "fecha": "2026-12-29T17:07:06Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1229/r1765228_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50909273/mauricio-pochettino-balogun-world-cup"
+    },
+    {
+     "titulo": "Pochettino: Balogun red card controversy impacted USMNT negatively",
+     "resumen": "Former USMNT head coach Mauricio Pochettino believes the controversy following Folarin Balogun's red card against Bosnia and Herzegovina in the 2026 FIFA World Cup Impacted the team 'negatively'.",
+     "fecha": "2026-12-29T15:19:45Z",
+     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1229/dm_261229_COM_SOC_Analysis_Pochettino3A_Balogun_red_card_controversy_impacted_USMNT_negatively_GLOBAL_2026-12/dm_261229_COM_SOC_Analysis_Pochettino3A_Balogun_red_card_controversy_impacted_USMNT_negatively_GLOBAL_2026-12.jpg",
+     "link": "https://www.espn.com/video/clip/_/id/50910019/balogun-red-card-controversy-impacted-usmnt-negatively"
+    },
+    {
      "titulo": "Ronaldo: 1,000 goals will be better than winning Ballon d'Or",
      "resumen": "Cristiano Ronaldo looks ahead to scoring the 1,000th competitive goal of his career.",
      "fecha": "2026-12-28T21:19:40Z",
@@ -1273,20 +1284,6 @@
      "fecha": "2026-12-26T23:59:37Z",
      "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/dm_261226_Fjortoft_It_would_be_a_risk_for_Vinicius_Junior_to_go_to_Arsenal/dm_261226_Fjortoft_It_would_be_a_risk_for_Vinicius_Junior_to_go_to_Arsenal.jpg",
      "link": "https://www.espn.com/video/clip/_/id/50887469/a-risk-vinicius-junior-go-arsenal"
-    },
-    {
-     "titulo": "How USMNT's Jack McGlynn bounced back after 'worst day of my life' World Cup snub",
-     "resumen": "Midfielder Jack McGlynn missed out on the USMNT's 2026 World Cup squad, but he tells ESPN how a move to Stoke City has reinvigorated his career.",
-     "fecha": "2026-12-26T11:57:09Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1218/r1761573_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship"
-    },
-    {
-     "titulo": "Roberto Martínez is a risky USMNT coach hire for these three reasons",
-     "resumen": "If Martinez is going to be a successful USMNT coach, he'll need do three things we've never seen him do before.",
-     "fecha": "2026-12-25T08:35:13Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1224/r1763808_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal"
     },
     {
      "titulo": "Martínez hopes to continue the USMNT's 'great momentum'",
@@ -1568,8 +1565,9 @@
      "posCorta": "G",
      "edad": 24,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg/330px-Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "231059",
@@ -1592,8 +1590,9 @@
      "posCorta": "D",
      "edad": 25,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/15/Inter_Miami_CF_0-3_Orlando_City_SC_%2818_May_2025%29_134_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "231241",
@@ -1604,8 +1603,9 @@
      "posCorta": "D",
      "edad": 30,
      "pais": "Spain",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Sergio_Reguil%C3%B3n_2018.jpg/330px-Sergio_Reguil%C3%B3n_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "285473",
@@ -1616,8 +1616,9 @@
      "posCorta": "D",
      "edad": 27,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/11/Facundo_Mura.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "402696",
@@ -1664,8 +1665,9 @@
      "posCorta": "D",
      "edad": 29,
      "pais": "Uruguay",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg/330px-Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "359239",
@@ -1676,8 +1678,9 @@
      "posCorta": "D",
      "edad": 21,
      "pais": "Dominican Republic",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg/330px-Inter_Miami_vs._Real_Salt_Lake_24_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "401415",
@@ -1934,6 +1937,13 @@
    ],
    "noticias": [
     {
+     "titulo": "Sporting KC appoints reigning Dutch coach of the year Dick Schreuder from NEC",
+     "resumen": "Sporting Kansas City has hired Dick Schreuder, the reigning coach of the year in the top Dutch league, from NEC Nijmegen.",
+     "fecha": "2026-12-29T17:31:38Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1229/r1765285_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50910773/mls-sporting-kansas-city-coach-dick-schreuder-nec-nijmegen"
+    },
+    {
      "titulo": "Man United should sign Robert Lewandowski to avoid relegation - Paul Scholes",
      "resumen": "Former Manchester United midfielder Paul Scholes has suggested that the club should attempt to sign Robert Lewandowski in the January transfer window.",
      "fecha": "2026-12-23T09:17:42Z",
@@ -1953,13 +1963,6 @@
      "fecha": "2026-12-23T02:15:19Z",
      "imagen": "https://a.espncdn.com/photo/2026/1219/r1761857_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/50862984/whitecaps-mls-cup-biggest-audience"
-    },
-    {
-     "titulo": "Lionel Messi assists his Inter Miami manager in Tevez farewell",
-     "resumen": "Lionel Messi gets an assist for Kily González in Carlos Tevez's farewell match at La Bombonera in Argentina.",
-     "fecha": "2026-12-21T08:48:35Z",
-     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_COM_SOC_Highlight_Lionel_Messi_assists_his_Inter_Miami_manager_in_Tevez_farewell_20261220_GLOBAL/dm_261220_COM_SOC_Highlight_Lionel_Messi_assists_his_Inter_Miami_manager_in_Tevez_farewell_20261220_GLOBAL.jpg",
-     "link": "https://www.espn.com/video/clip/_/id/50843217/messi-assists-inter-miami-manager-tevez-farewell"
     },
     {
      "titulo": "The MLS season is over. Now what? Inside the first days of the offseason",
@@ -2102,10 +2105,9 @@
       "color": "#00D2BE",
       "numero": "12",
       "driverId": "antonelli",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/2026-08-23_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3010.jpg/330px-2026-08-23_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3010.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "foto": null,
       "logo": null,
-      "mio": false,
-      "fotoDeWiki": true
+      "mio": false
      },
      {
       "pos": 2,
@@ -2199,10 +2201,9 @@
       "color": "#FF8700",
       "numero": "81",
       "driverId": "piastri",
-      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/2026_Chinese_GP_-_Oscar_Piastri_%28cropped%29.jpg/330px-2026_Chinese_GP_-_Oscar_Piastri_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "foto": null,
       "logo": null,
-      "mio": false,
-      "fotoDeWiki": true
+      "mio": false
      },
      {
       "pos": 8,
@@ -2677,6 +2678,13 @@
    "plantel": null,
    "noticias": [
     {
+     "titulo": "Alex Pereira earns another KO win to rise in men's P4P top 10",
+     "resumen": "How high did Alex Pereira rise in ESPN's P4P men's top 10 after earning his first UFC heavyweight win?",
+     "fecha": "2026-12-29T16:02:24Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1216/r1760763_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/mma/story/_/id/24067525/mma-pound-rankings-ko-win-alex-pereira"
+    },
+    {
      "titulo": "Retired UFC star Dustin Poirier says he has 'irreversible damage' to his brain",
      "resumen": "Retired UFC star Dustin Poirier says he has \"irreversible damage\" to his brain as a result of his MMA fighting career.",
      "fecha": "2026-12-23T19:32:40Z",
@@ -2696,13 +2704,6 @@
      "fecha": "2026-12-21T15:37:45Z",
      "imagen": "https://a.espncdn.com/photo/2026/1219/2026_mma_awards_1296x729.png",
      "link": "https://www.espn.com/mma/story/_/id/50842758/2026-mma-awards-justin-gaethje-kayla-harrison"
-    },
-    {
-     "titulo": "Alex Pereira earns another KO win to rise in men's P4P top 10",
-     "resumen": "How high did Alex Pereira rise in ESPN's P4P men's top 10 after earning his first UFC heavyweight win?",
-     "fecha": "2026-12-17T12:51:31Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1216/r1760763_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/mma/story/_/id/24067525/mma-pound-rankings-ko-win-alex-pereira"
     },
     {
      "titulo": "The fight life of Celtics coach Joe Mazzulla",

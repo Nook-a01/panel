@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T01:51:10.925Z",
+ "actualizado": "2026-12-29T17:57:58.244Z",
  "timezone": "America/Argentina/Buenos_Aires",
  "feeds": [
   {
@@ -59,7 +59,7 @@
    "color": "#ff2d2d",
    "ruta": null,
    "liga": null,
-   "total": 3,
+   "total": 2,
    "proximos": 0
   },
   {
@@ -76,27 +76,6 @@
   }
  ],
  "eventos": [
-  {
-   "feedId": "f1",
-   "feedLabel": "Fórmula 1",
-   "sport": "f1",
-   "emoji": "🏎️",
-   "competicion": "Fórmula 1 2026 · Ronda 22",
-   "sede": "Lusail International Circuit, Qatar",
-   "local": null,
-   "visitante": null,
-   "logoLocal": null,
-   "logoVisitante": null,
-   "finalizado": true,
-   "marcador": null,
-   "horaConfirmada": true,
-   "id": "f1-2026-22",
-   "anio": 2026,
-   "ronda": "22",
-   "sesion": "Carrera",
-   "titulo": "GP Qatar",
-   "inicio": "2026-11-29T16:00:00.000Z"
-  },
   {
    "id": "espn-401936657",
    "miLado": "local",
