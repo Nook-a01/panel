@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T15:04:19.653Z",
+ "actualizado": "2026-12-30T21:19:58.953Z",
  "feeds": {
   "boca": {
    "compitiendo": [
@@ -935,8 +935,9 @@
      "posCorta": "G",
      "edad": 32,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Juan_Musso_Argentina_v_Spain_19_July_2026-261.jpg/330px-Juan_Musso_Argentina_v_Spain_19_July_2026-261.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "167192",
@@ -959,8 +960,9 @@
      "posCorta": "G",
      "edad": 34,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Emiliano_Martinez_Argentina_v_Egypt_7_July_2026-093_%28cropped%29.jpg/330px-Emiliano_Martinez_Argentina_v_Egypt_7_July_2026-093_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "233945",
@@ -1019,8 +1021,9 @@
      "posCorta": "D",
      "edad": 28,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg/330px-Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "119289",
@@ -1031,8 +1034,9 @@
      "posCorta": "D",
      "edad": 38,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Nicolas_Otamendi_Argentina_v_Spain_19_July_2026-059_%28cropped%29.jpg/330px-Nicolas_Otamendi_Argentina_v_Spain_19_July_2026-059_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "249663",
@@ -1211,8 +1215,9 @@
      "posCorta": "F",
      "edad": 24,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Giuliano_Simeone_Argentina_v_Spain_19_July_2026-268.jpg/330px-Giuliano_Simeone_Argentina_v_Spain_19_July_2026-268.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "311743",
@@ -1569,8 +1574,9 @@
      "posCorta": "G",
      "edad": 24,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg/330px-Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "231059",
@@ -1605,8 +1611,9 @@
      "posCorta": "D",
      "edad": 30,
      "pais": "Spain",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Sergio_Reguil%C3%B3n_2018.jpg/330px-Sergio_Reguil%C3%B3n_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "285473",
@@ -1677,8 +1684,9 @@
      "posCorta": "D",
      "edad": 29,
      "pais": "Uruguay",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg/330px-Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "359239",
@@ -1935,6 +1943,13 @@
    ],
    "noticias": [
     {
+     "titulo": "LA Galaxy axe GM Will Kuntz after external review of struggling MLS club",
+     "resumen": "The LA Galaxy has announced the findings of a third-party audit of the club's soccer operations, with Will Kuntz exiting his role as general manager.",
+     "fecha": "2026-12-30T19:40:23Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1230/r1765752_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50921621/la-galaxy-general-manager-review-mls-kuntz"
+    },
+    {
      "titulo": "Sporting KC appoints reigning Dutch coach of the year Dick Schreuder from NEC",
      "resumen": "Sporting Kansas City has hired Dick Schreuder, the reigning coach of the year in the top Dutch league, from NEC Nijmegen.",
      "fecha": "2026-12-29T17:31:38Z",
@@ -1968,13 +1983,6 @@
      "fecha": "2026-12-21T08:38:11Z",
      "imagen": "https://a.espncdn.com/photo/2026/1220/r1762487_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/50840544/mls-cup-championship-offseason"
-    },
-    {
-     "titulo": "Carlos Tevez & Lionel Messi score hat tricks in farewell match",
-     "resumen": "Carlos Tevez & Lionel Messi shine at La Bombonera as Tevez bids farewell to football.",
-     "fecha": "2026-12-21T01:45:21Z",
-     "imagen": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_COM_SOC_Highlight_Carlos_Tevez_Lionel_Messi_score_hat_tricks_in_farewell_match__20261220_GLOBA/dm_261220_COM_SOC_Highlight_Carlos_Tevez_Lionel_Messi_score_hat_tricks_in_farewell_match__20261220_GLOBA.jpg",
-     "link": "https://www.espn.com/video/clip/_/id/50844118/carlos-tevez-lionel-messi-score-hat-tricks-farewell-match"
     },
     {
      "titulo": "St. Louis GK Bürki stretchered off after collision in Open Cup final",
@@ -2676,6 +2684,13 @@
    "plantel": null,
    "noticias": [
     {
+     "titulo": "Ronda Rousey announces she's expecting her third child, a son",
+     "resumen": "Rousey and her husband, Travis Browne, already have two daughters together.",
+     "fecha": "2026-12-30T19:56:38Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1230/r1765655_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/mma/story/_/id/50920787/ronda-rousey-travis-browne-pregnancy-son"
+    },
+    {
      "titulo": "Which fighters will hold the 11 UFC championships at the end of 2027?",
      "resumen": "Jeff Wagenheim makes his annual predictions on the UFC stars who will end 2027 wearing gold.",
      "fecha": "2026-12-30T13:14:12Z",
@@ -2709,13 +2724,6 @@
      "fecha": "2026-12-21T15:37:45Z",
      "imagen": "https://a.espncdn.com/photo/2026/1219/2026_mma_awards_1296x729.png",
      "link": "https://www.espn.com/mma/story/_/id/50842758/2026-mma-awards-justin-gaethje-kayla-harrison"
-    },
-    {
-     "titulo": "UFC confirms return of London event at O2 Arena for 2027",
-     "resumen": "The UFC has confirmed that its London event will return in March 2027 at The O2 Arena.",
-     "fecha": "2026-12-16T15:32:10Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1216/r1760716_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/ufc/story/_/id/50799271/ufc-london-mma-2027"
     }
    ],
    "resultados": [
