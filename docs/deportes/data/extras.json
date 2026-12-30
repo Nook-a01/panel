@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T06:17:37.626Z",
+ "actualizado": "2026-12-30T15:04:19.653Z",
  "feeds": {
   "boca": {
    "compitiendo": [
@@ -359,9 +359,8 @@
      "posCorta": "D",
      "edad": 20,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Jagger_Herrera.jpg/330px-Jagger_Herrera.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "403948",
@@ -1020,9 +1019,8 @@
      "posCorta": "D",
      "edad": 28,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg/330px-Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "119289",
@@ -1033,9 +1031,8 @@
      "posCorta": "D",
      "edad": 38,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Nicolas_Otamendi_Argentina_v_Spain_19_July_2026-059_%28cropped%29.jpg/330px-Nicolas_Otamendi_Argentina_v_Spain_19_July_2026-059_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "249663",
@@ -1243,6 +1240,13 @@
     }
    ],
    "noticias": [
+    {
+     "titulo": "Lautaro Martínez: World Cup winner vs. England will be remembered alongside Maradona",
+     "resumen": "Argentina striker Lautaro Martínez has compared his World Cup goal against England to a famous strike from Diego Maradona back in 1986.",
+     "fecha": "2026-12-30T10:30:08Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1230/r1765552_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50918646/lautaro-martinez-world-cup-winner-england-diego-maradona"
+    },
     {
      "titulo": "Mauricio Pochettino hints Balogun ban U-turn wasn't due to Trump",
      "resumen": "Former USMNT coach Mauricio Pochettino suggested FIFA's decision to overturn Folarin Balogun's suspension during the World Cup was not caused by an intervention from President Donald Trump.",
@@ -2615,6 +2619,13 @@
    "plantel": null,
    "noticias": [
     {
+     "titulo": "Christian Horner to Ferrari? What we know, obstacles and the Lewis Hamilton factor",
+     "resumen": "How realistic is Christian Horner's return to F1 with Ferrari? ESPN explores the obstacles to a deal and what his arrival could mean for Lewis Hamilton.",
+     "fecha": "2026-12-30T11:03:33Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1230/r1765550_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/f1/story/_/id/50918407/christian-horner-ferrari-lewis-hamilton"
+    },
+    {
      "titulo": "Who will be Ferrari's next F1 boss? Rivola, Horner and the leading candidates",
      "resumen": "From MotoGP champion Massimo Rivola to former Red Bull chief Christian Horner, ESPN assesses the contenders to replace Fred Vasseur at Ferrari.",
      "fecha": "2026-12-29T07:40:18Z",
@@ -2648,13 +2659,6 @@
      "fecha": "2026-12-18T10:45:51Z",
      "imagen": "https://a.espncdn.com/photo/2026/1218/r1761511_2_1296x729_16-9.jpg",
      "link": "https://www.espn.com/f1/story/_/id/50817001/ferrari-matteo-togninalli-fred-vasseur"
-    },
-    {
-     "titulo": "Ferrari want harmony and humility from next F1 boss. So, no Christian Horner?",
-     "resumen": "Ferrari's CEO has given no indication on who Fred Vasseur's replacement will be. Christian Horner, or someone else?",
-     "fecha": "2026-12-17T16:52:35Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1217/r1761201_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/50809147/ferrari-next-f1-boss-christian-horner"
     }
    ],
    "resultados": null,
@@ -2671,6 +2675,13 @@
    "posiciones": null,
    "plantel": null,
    "noticias": [
+    {
+     "titulo": "Which fighters will hold the 11 UFC championships at the end of 2027?",
+     "resumen": "Jeff Wagenheim makes his annual predictions on the UFC stars who will end 2027 wearing gold.",
+     "fecha": "2026-12-30T13:14:12Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1228/r1765016_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/mma/story/_/id/50902564/predicting-11-ufc-champions-end-2027"
+    },
     {
      "titulo": "Alex Pereira earns another KO win to rise in men's P4P top 10",
      "resumen": "How high did Alex Pereira rise in ESPN's P4P men's top 10 after earning his first UFC heavyweight win?",
@@ -2698,13 +2709,6 @@
      "fecha": "2026-12-21T15:37:45Z",
      "imagen": "https://a.espncdn.com/photo/2026/1219/2026_mma_awards_1296x729.png",
      "link": "https://www.espn.com/mma/story/_/id/50842758/2026-mma-awards-justin-gaethje-kayla-harrison"
-    },
-    {
-     "titulo": "The fight life of Celtics coach Joe Mazzulla",
-     "resumen": "Mazzulla's dedication to MMA is the perfect window into his quest to get better as an NBA coach.",
-     "fecha": "2026-12-16T23:46:59Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1211/261216_nba_joe-mazulla_16x9.jpg",
-     "link": "https://www.espn.com/nba/story/_/id/50792577/joe-mazzulla-boston-celtics-mma-ufc"
     },
     {
      "titulo": "UFC confirms return of London event at O2 Arena for 2027",
