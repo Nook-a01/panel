@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T10:48:56.748Z",
+ "actualizado": "2026-12-31T18:42:34.956Z",
  "feeds": {
   "boca": {
    "compitiendo": [
@@ -225,9 +225,8 @@
      "posCorta": "G",
      "edad": 31,
      "pais": "Colombia",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Alvaro_montero_in_2024.jpg/330px-Alvaro_montero_in_2024.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "195663",
@@ -238,9 +237,8 @@
      "posCorta": "G",
      "edad": 38,
      "pais": "Argentina",
-     "foto": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Agustin-Marchesin.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "335580",
@@ -923,9 +921,8 @@
      "posCorta": "G",
      "edad": 32,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Juan_Musso_Argentina_v_Spain_19_July_2026-261.jpg/330px-Juan_Musso_Argentina_v_Spain_19_July_2026-261.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "167192",
@@ -1233,18 +1230,18 @@
    ],
    "noticias": [
     {
+     "titulo": "USMNT's 2026 in review: A World Cup at home, Pochettino departs, new wave arrives",
+     "resumen": "A World Cup on home soil, a coaching change, and the arrival of a new generational talent: The USMNT had a lot to look back on in 2026.",
+     "fecha": "2026-12-31T12:10:55Z",
+     "imagen": "https://a.espncdn.com/photo/2026/0706/r1685300_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50910380/usmnt-2026-home-world-cup-mauricio-pochettino"
+    },
+    {
      "titulo": "African football was cinema in 2026 - ESPN's film-themed awards, from amazing to meh",
      "resumen": "After an extraordinary year of implausible plot twists, memorable comebacks, heroes and villains, ESPN rolls out the red carpet for its 2026 African football awards.",
      "fecha": "2026-12-31T10:07:36Z",
      "imagen": "https://a.espncdn.com/photo/2026/1027/r1736984_1296x729_16-9.jpg",
      "link": "https://www.espn.com/espn/story/_/id/50928020/african-football-cinema-2026-espn-film-themed-awards"
-    },
-    {
-     "titulo": "USMNT's 2026 in review: A World Cup at home, Pochettino departs, new wave arrives",
-     "resumen": "A World Cup on home soil, a coaching change, and the arrival of a new generational talent: The USMNT had a lot to look back on in 2026.",
-     "fecha": "2026-12-31T09:06:48Z",
-     "imagen": "https://a.espncdn.com/photo/2026/0706/r1685300_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50910380/usmnt-2026-home-world-cup-mauricio-pochettino"
     },
     {
      "titulo": "Lautaro Martínez: World Cup winner vs. England will be remembered alongside Maradona",
@@ -1561,8 +1558,9 @@
      "posCorta": "G",
      "edad": 24,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg/330px-Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "231059",
@@ -1585,8 +1583,9 @@
      "posCorta": "D",
      "edad": 25,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/15/Inter_Miami_CF_0-3_Orlando_City_SC_%2818_May_2025%29_134_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "231241",
@@ -1597,8 +1596,9 @@
      "posCorta": "D",
      "edad": 30,
      "pais": "Spain",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Sergio_Reguil%C3%B3n_2018.jpg/330px-Sergio_Reguil%C3%B3n_2018.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "285473",
@@ -1609,8 +1609,9 @@
      "posCorta": "D",
      "edad": 27,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/11/Facundo_Mura.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "402696",
@@ -1657,8 +1658,9 @@
      "posCorta": "D",
      "edad": 29,
      "pais": "Uruguay",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg/330px-Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "401415",
@@ -1915,6 +1917,13 @@
    ],
    "noticias": [
     {
+     "titulo": "Erling Haaland: I gave David Beckham a Man City shirt, 'he wasn't too happy'",
+     "resumen": "Erling Haaland has revealed that he met David Beckham and presented him with a Manchester City shirt -- but that it wasn't welcomed by the Manchester United legend.",
+     "fecha": "2026-12-31T16:22:17Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1231/r1766022_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50929948/erling-haaland-david-beckham-man-city"
+    },
+    {
      "titulo": "LA Galaxy axe GM Will Kuntz after external review of struggling MLS club",
      "resumen": "The LA Galaxy has announced the findings of a third-party audit of the club's soccer operations, with Will Kuntz exiting his role as general manager.",
      "fecha": "2026-12-30T19:40:23Z",
@@ -1948,13 +1957,6 @@
      "fecha": "2026-12-23T02:15:19Z",
      "imagen": "https://a.espncdn.com/photo/2026/1219/r1761857_1296x729_16-9.jpg",
      "link": "https://www.espn.com/soccer/story/_/id/50862984/whitecaps-mls-cup-biggest-audience"
-    },
-    {
-     "titulo": "The MLS season is over. Now what? Inside the first days of the offseason",
-     "resumen": "The 2026 MLS season just ended, but there's plenty of roster building to do before teams' front offices can leave for offseason vacations.",
-     "fecha": "2026-12-21T08:38:11Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1220/r1762487_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50840544/mls-cup-championship-offseason"
     },
     {
      "titulo": "St. Louis GK Bürki stretchered off after collision in Open Cup final",
@@ -2599,18 +2601,18 @@
    "plantel": null,
    "noticias": [
     {
+     "titulo": "2026 in sport: The biggest stories, defining stars and questions for 2027",
+     "resumen": "From the World Cup to the Winter Olympics, ESPN's writers across 16 sports and competitions reflect on the stories and stars that defined 2026 and pose their biggest questions for 2027.",
+     "fecha": "2026-12-31T10:49:13Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1231/r1765984_2_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/soccer/story/_/id/50919478/2026-sport-stories-stars-questions-2027"
+    },
+    {
      "titulo": "ESPN's F1 2026 awards: Best race, most improved driver and biggest flop",
      "resumen": "From Kimi Antonelli's Monza masterclass to Aston Martin's disastrous season, ESPN picks its winners and losers of F1 in 2026.",
      "fecha": "2026-12-31T10:39:46Z",
      "imagen": "https://a.espncdn.com/photo/2026/1129/r1753055_1296x729_16-9.jpg",
      "link": "https://www.espn.com/f1/story/_/id/50730896/formula-1-espn-2026-awards"
-    },
-    {
-     "titulo": "2026 in sport: The biggest stories, defining stars and questions for 2027",
-     "resumen": "From the World Cup to the Winter Olympics, ESPN's writers across 16 sports and competitions reflect on the stories and stars that defined 2026 and pose their biggest questions for 2027.",
-     "fecha": "2026-12-31T10:17:30Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1231/r1765984_2_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/soccer/story/_/id/50919478/2026-sport-stories-stars-questions-2027"
     },
     {
      "titulo": "New Year Honours: Lando Norris, Aaron Ramsey get MBEs, Jonny Bairstow awarded OBE",
