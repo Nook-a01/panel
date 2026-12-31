@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T21:19:58.953Z",
+ "actualizado": "2026-12-31T02:39:13.456Z",
  "feeds": {
   "boca": {
    "compitiendo": [
@@ -238,9 +238,8 @@
      "posCorta": "G",
      "edad": 38,
      "pais": "Argentina",
-     "foto": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Agustin-Marchesin.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "335580",
@@ -651,18 +650,6 @@
      "lesionado": false
     },
     {
-     "id": "193634",
-     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/par.png",
-     "nombre": "Ángel Romero",
-     "dorsal": "29",
-     "posicion": "Forward",
-     "posCorta": "F",
-     "edad": 34,
-     "pais": "Paraguay",
-     "foto": null,
-     "lesionado": false
-    },
-    {
      "id": "382976",
      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
      "nombre": "Juan Payal",
@@ -935,9 +922,8 @@
      "posCorta": "G",
      "edad": 32,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Juan_Musso_Argentina_v_Spain_19_July_2026-261.jpg/330px-Juan_Musso_Argentina_v_Spain_19_July_2026-261.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "167192",
@@ -1021,9 +1007,8 @@
      "posCorta": "D",
      "edad": 28,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg/330px-Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "119289",
@@ -1034,9 +1019,8 @@
      "posCorta": "D",
      "edad": 38,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Nicolas_Otamendi_Argentina_v_Spain_19_July_2026-059_%28cropped%29.jpg/330px-Nicolas_Otamendi_Argentina_v_Spain_19_July_2026-059_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "249663",
@@ -1167,8 +1151,9 @@
      "posCorta": "M",
      "edad": 25,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Enzo_Fernandez_Argentina_v_Spain_19_July_2026-161_%28cropped%29.jpg/330px-Enzo_Fernandez_Argentina_v_Spain_19_July_2026-161_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "277206",
@@ -1599,8 +1584,9 @@
      "posCorta": "D",
      "edad": 25,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/15/Inter_Miami_CF_0-3_Orlando_City_SC_%2818_May_2025%29_134_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "231241",
@@ -1624,8 +1610,9 @@
      "posCorta": "D",
      "edad": 27,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/11/Facundo_Mura.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "402696",
@@ -1652,18 +1639,6 @@
      "lesionado": false
     },
     {
-     "id": "199032",
-     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
-     "nombre": "Santiago Morales",
-     "dorsal": "20",
-     "posicion": "Defender",
-     "posCorta": "D",
-     "edad": 25,
-     "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
-    },
-    {
      "id": "364401",
      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
      "nombre": "Tyler Hall",
@@ -1687,18 +1662,6 @@
      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg/330px-Maximiliano_Falc%C3%B3n_Everton_v_Colo-Colo_20230806_04.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "lesionado": false,
      "fotoDeWiki": true
-    },
-    {
-     "id": "359239",
-     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/dom.png",
-     "nombre": "Israel Boatwright",
-     "dorsal": "62",
-     "posicion": "Defender",
-     "posCorta": "D",
-     "edad": 21,
-     "pais": "Dominican Republic",
-     "foto": null,
-     "lesionado": false
     },
     {
      "id": "401415",
@@ -1757,6 +1720,18 @@
      "posCorta": "M",
      "edad": 23,
      "pais": "Venezuela",
+     "foto": null,
+     "lesionado": false
+    },
+    {
+     "id": "199032",
+     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+     "nombre": "Santiago Morales",
+     "dorsal": "20",
+     "posicion": "Midfielder",
+     "posCorta": "M",
+     "edad": 19,
+     "pais": "USA",
      "foto": null,
      "lesionado": false
     },
@@ -2627,6 +2602,13 @@
    "plantel": null,
    "noticias": [
     {
+     "titulo": "New Year Honours: Lando Norris, Aaron Ramsey get MBEs, Jonny Bairstow awarded OBE",
+     "resumen": "F1 champion Lando Norris, former Wales captain Aaron Ramsey and England cricketers Jonny Bairstow and Chris Woakes among stars featured on the New Year Honours list.",
+     "fecha": "2026-12-30T22:31:10Z",
+     "imagen": "https://a.espncdn.com/photo/2026/1230/r1765643_1296x729_16-9.jpg",
+     "link": "https://www.espn.com/f1/story/_/id/50919545/2027-new-year-honours-sports"
+    },
+    {
      "titulo": "Christian Horner to Ferrari? What we know, obstacles and the Lewis Hamilton factor",
      "resumen": "How realistic is Christian Horner's return to F1 with Ferrari? ESPN explores the obstacles to a deal and what his arrival could mean for Lewis Hamilton.",
      "fecha": "2026-12-30T11:03:33Z",
@@ -2660,13 +2642,6 @@
      "fecha": "2026-12-21T17:44:26Z",
      "imagen": "https://a.espncdn.com/photo/2026/1129/r1753219_1296x729_16-9.jpg",
      "link": "https://www.espn.com/f1/story/_/id/50849441/f1-kimi-antonelli-pope-vatican"
-    },
-    {
-     "titulo": "Ferrari shaken by second senior exit after Fred Vasseur",
-     "resumen": "Ferrari's head of track engineering, Matteo Togninalli, has left the team, marking the second big departure this week after the resignation of team principal Fred Vasseur on Monday.",
-     "fecha": "2026-12-18T10:45:51Z",
-     "imagen": "https://a.espncdn.com/photo/2026/1218/r1761511_2_1296x729_16-9.jpg",
-     "link": "https://www.espn.com/f1/story/_/id/50817001/ferrari-matteo-togninalli-fred-vasseur"
     }
    ],
    "resultados": null,
