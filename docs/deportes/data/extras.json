@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T00:30:46.430Z",
+ "actualizado": "2027-01-01T08:14:01.784Z",
  "feeds": {
   "boca": {
    "compitiendo": [
@@ -420,9 +420,8 @@
      "posCorta": "G",
      "edad": 31,
      "pais": "Colombia",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Alvaro_montero_in_2024.jpg/330px-Alvaro_montero_in_2024.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "195663",
@@ -433,9 +432,8 @@
      "posCorta": "G",
      "edad": 38,
      "pais": "Argentina",
-     "foto": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Agustin-Marchesin.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "335580",
@@ -469,6 +467,18 @@
      "posicion": "Goalkeeper",
      "posCorta": "G",
      "edad": 22,
+     "pais": "Argentina",
+     "foto": null,
+     "lesionado": false
+    },
+    {
+     "id": "318083",
+     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
+     "nombre": "Agustín Lastra",
+     "dorsal": null,
+     "posicion": "Goalkeeper",
+     "posCorta": "G",
+     "edad": 25,
      "pais": "Argentina",
      "foto": null,
      "lesionado": false
@@ -602,6 +612,54 @@
      "posCorta": "D",
      "edad": 21,
      "pais": "Paraguay",
+     "foto": null,
+     "lesionado": false
+    },
+    {
+     "id": "241547",
+     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png",
+     "nombre": "Lucas Blondel",
+     "dorsal": null,
+     "posicion": "Defender",
+     "posCorta": "D",
+     "edad": 30,
+     "pais": "Switzerland",
+     "foto": null,
+     "lesionado": false
+    },
+    {
+     "id": "307598",
+     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
+     "nombre": "Renzo Giampaoli",
+     "dorsal": null,
+     "posicion": "Defender",
+     "posCorta": "D",
+     "edad": 26,
+     "pais": "Argentina",
+     "foto": null,
+     "lesionado": false
+    },
+    {
+     "id": "324039",
+     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
+     "nombre": "Balthazar Bernardi",
+     "dorsal": null,
+     "posicion": "Defender",
+     "posCorta": "D",
+     "edad": 25,
+     "pais": "Argentina",
+     "foto": null,
+     "lesionado": false
+    },
+    {
+     "id": "382974",
+     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
+     "nombre": "Mateo Mendia",
+     "dorsal": null,
+     "posicion": "Defender",
+     "posCorta": "D",
+     "edad": 22,
+     "pais": "Argentina",
      "foto": null,
      "lesionado": false
     },
@@ -786,6 +844,66 @@
      "lesionado": false
     },
     {
+     "id": "324035",
+     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
+     "nombre": "Simón Rivero",
+     "dorsal": null,
+     "posicion": "Midfielder",
+     "posCorta": "M",
+     "edad": 23,
+     "pais": "Argentina",
+     "foto": null,
+     "lesionado": false
+    },
+    {
+     "id": "351815",
+     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
+     "nombre": "Jabes Saralegui",
+     "dorsal": null,
+     "posicion": "Midfielder",
+     "posCorta": "M",
+     "edad": 23,
+     "pais": "Argentina",
+     "foto": null,
+     "lesionado": false
+    },
+    {
+     "id": "361618",
+     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
+     "nombre": "Román Rodríguez",
+     "dorsal": null,
+     "posicion": "Midfielder",
+     "posCorta": "M",
+     "edad": 23,
+     "pais": "Argentina",
+     "foto": null,
+     "lesionado": false
+    },
+    {
+     "id": "379466",
+     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
+     "nombre": "Julián Ceballos",
+     "dorsal": null,
+     "posicion": "Midfielder",
+     "posCorta": "M",
+     "edad": 22,
+     "pais": "Argentina",
+     "foto": null,
+     "lesionado": false
+    },
+    {
+     "id": "382979",
+     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
+     "nombre": "Santiago Dalmasso",
+     "dorsal": null,
+     "posicion": "Midfielder",
+     "posCorta": "M",
+     "edad": 22,
+     "pais": "Argentina",
+     "foto": null,
+     "lesionado": false
+    },
+    {
      "id": "310767",
      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
      "nombre": "Milton Gimenez",
@@ -964,6 +1082,90 @@
      "pais": "Argentina",
      "foto": null,
      "lesionado": false
+    },
+    {
+     "id": "105868",
+     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
+     "nombre": "Javier Morales",
+     "dorsal": null,
+     "posicion": "Forward",
+     "posCorta": "F",
+     "edad": 23,
+     "pais": "Argentina",
+     "foto": null,
+     "lesionado": false
+    },
+    {
+     "id": "240421",
+     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/arm.png",
+     "nombre": "Norberto Briasco",
+     "dorsal": null,
+     "posicion": "Forward",
+     "posCorta": "F",
+     "edad": 30,
+     "pais": "Armenia",
+     "foto": null,
+     "lesionado": false
+    },
+    {
+     "id": "269800",
+     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
+     "nombre": "Agustín Obando",
+     "dorsal": null,
+     "posicion": "Forward",
+     "posCorta": "F",
+     "edad": 26,
+     "pais": "Argentina",
+     "foto": null,
+     "lesionado": false
+    },
+    {
+     "id": "307925",
+     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
+     "nombre": "Maximiliano Zalazar",
+     "dorsal": null,
+     "posicion": "Forward",
+     "posCorta": "F",
+     "edad": 25,
+     "pais": "Argentina",
+     "foto": null,
+     "lesionado": false
+    },
+    {
+     "id": "309131",
+     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
+     "nombre": "Brian Aguirre",
+     "dorsal": null,
+     "posicion": "Forward",
+     "posCorta": "F",
+     "edad": 23,
+     "pais": "Argentina",
+     "foto": null,
+     "lesionado": false
+    },
+    {
+     "id": "359444",
+     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
+     "nombre": "Julian Carrasco",
+     "dorsal": null,
+     "posicion": "Forward",
+     "posCorta": "F",
+     "edad": 24,
+     "pais": "Argentina",
+     "foto": null,
+     "lesionado": false
+    },
+    {
+     "id": "382975",
+     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
+     "nombre": "Valentino Simoni",
+     "dorsal": null,
+     "posicion": "Forward",
+     "posCorta": "F",
+     "edad": 22,
+     "pais": "Argentina",
+     "foto": null,
+     "lesionado": false
     }
    ],
    "noticias": [
@@ -1061,8 +1263,9 @@
      "posCorta": "G",
      "edad": 32,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Juan_Musso_Argentina_v_Spain_19_July_2026-261.jpg/330px-Juan_Musso_Argentina_v_Spain_19_July_2026-261.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "167192",
@@ -1085,8 +1288,9 @@
      "posCorta": "G",
      "edad": 34,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Emiliano_Martinez_Argentina_v_Egypt_7_July_2026-093_%28cropped%29.jpg/330px-Emiliano_Martinez_Argentina_v_Egypt_7_July_2026-093_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "233945",
@@ -1119,7 +1323,7 @@
      "dorsal": "4",
      "posicion": "Defender",
      "posCorta": "D",
-     "edad": 29,
+     "edad": 30,
      "pais": "Argentina",
      "foto": null,
      "lesionado": false
@@ -1145,8 +1349,9 @@
      "posCorta": "D",
      "edad": 28,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg/330px-Cristian_Romero_Argentina_v_Egypt_7_July_2026-108.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "119289",
@@ -1157,8 +1362,9 @@
      "posCorta": "D",
      "edad": 38,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Nicolas_Otamendi_Argentina_v_Spain_19_July_2026-059_%28cropped%29.jpg/330px-Nicolas_Otamendi_Argentina_v_Spain_19_July_2026-059_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "249663",
@@ -1337,8 +1543,9 @@
      "posCorta": "F",
      "edad": 24,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Giuliano_Simeone_Argentina_v_Spain_19_July_2026-268.jpg/330px-Giuliano_Simeone_Argentina_v_Spain_19_July_2026-268.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "311743",
@@ -1695,9 +1902,8 @@
      "posCorta": "G",
      "edad": 24,
      "pais": "Argentina",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg/330px-Rocco_R%C3%ADos_Novo_NYCFC_Miami_24_Sep_2025-002_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-     "lesionado": false,
-     "fotoDeWiki": true
+     "foto": null,
+     "lesionado": false
     },
     {
      "id": "231059",
@@ -1720,8 +1926,9 @@
      "posCorta": "D",
      "edad": 25,
      "pais": "Argentina",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/15/Inter_Miami_CF_0-3_Orlando_City_SC_%2818_May_2025%29_134_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "231241",
@@ -1798,16 +2005,29 @@
      "lesionado": false
     },
     {
-     "id": "310279",
-     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/uru.png",
-     "nombre": "Maximiliano Falcón",
+     "id": "316344",
+     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/gre.png",
+     "nombre": "Noah Allen",
      "dorsal": null,
      "posicion": "Defender",
      "posCorta": "D",
-     "edad": 29,
-     "pais": "Uruguay",
-     "foto": null,
+     "edad": 22,
+     "pais": "Greece",
+     "foto": "https://a.espncdn.com/i/headshots/soccer/players/full/316344.png",
      "lesionado": false
+    },
+    {
+     "id": "358595",
+     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png",
+     "nombre": "Tomás Avilés",
+     "dorsal": null,
+     "posicion": "Defender",
+     "posCorta": "D",
+     "edad": 22,
+     "pais": "Argentina",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Entrenamiento_Argentina_Sub20_previo_al_mundial_-_BugWarp_%2822%29.jpg/330px-Entrenamiento_Argentina_Sub20_previo_al_mundial_-_BugWarp_%2822%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "402696",
@@ -1918,6 +2138,18 @@
      "lesionado": false
     },
     {
+     "id": "229289",
+     "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/hon.png",
+     "nombre": "David Ruiz",
+     "dorsal": null,
+     "posicion": "Midfielder",
+     "posCorta": "M",
+     "edad": 22,
+     "pais": "Honduras",
+     "foto": null,
+     "lesionado": false
+    },
+    {
      "id": "329025",
      "bandera": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png",
      "nombre": "Yannick Bright",
@@ -1926,8 +2158,9 @@
      "posCorta": "M",
      "edad": 25,
      "pais": "Italy",
-     "foto": null,
-     "lesionado": false
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Yannick_Bright_NYCFC_Miami_24_Sep_2025-010_%28cropped%29.jpg/330px-Yannick_Bright_NYCFC_Miami_24_Sep_2025-010_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "lesionado": false,
+     "fotoDeWiki": true
     },
     {
      "id": "125088",
